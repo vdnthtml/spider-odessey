@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-19",
+  "outcome": "idempotent",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-19",
+  "digest": "9c2d84a17885cc3d9387c84f793775f794ea0ff1cec5aa11e3aa73031793fa3f"
+}

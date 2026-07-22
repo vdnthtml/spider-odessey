@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "profile_url": "https://www.linkedin.com/in/vedantswami/",
+  "creator_analytics_source": {
+    "mode": "not_configured",
+    "workbook_url": "",
+    "local_import_required": true
+  },
+  "market_reference_extension": {
+    "name": "",
+    "review_status": "not_supplied",
+    "allow_automated_linkedin_access": false
+  },
+  "daily_radar": {
+    "timezone": "Asia/Kolkata",
+    "scheduled_time": "07:30",
+    "max_sources": 20,
+    "max_candidate_wedges": 8
+  },
+  "boundaries": {
+    "linkedin_scraping": false,
+    "private_endpoint_api": false,
+    "automated_engagement": false,
+    "automated_publishing": false,
+    "owner_analytics_requires_official_api_or_export": true
+  }
+}

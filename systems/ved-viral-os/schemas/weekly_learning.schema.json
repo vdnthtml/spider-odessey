@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WeeklyLearning",
+  "type": "object",
+  "required": ["period", "repeat", "kill", "rewrite", "next_10_variations"],
+  "properties": {
+    "period": {"type": "string"},
+    "top_posts": {"type": "array", "items": {"type": "object"}},
+    "worst_posts": {"type": "array", "items": {"type": "object"}},
+    "winning_hooks": {"type": "array", "items": {"type": "string"}},
+    "winning_phrases": {"type": "array", "items": {"type": "string"}},
+    "winning_pillars": {"type": "array", "items": {"type": "string"}},
+    "winning_platforms": {"type": "array", "items": {"type": "string"}},
+    "audience_questions": {"type": "array", "items": {"type": "string"}},
+    "signals_of_authority": {"type": "array", "items": {"type": "string"}},
+    "repeat": {"type": "array", "items": {"type": "string"}},
+    "kill": {"type": "array", "items": {"type": "string"}},
+    "rewrite": {"type": "array", "items": {"type": "string"}},
+    "next_10_variations": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": false
+}

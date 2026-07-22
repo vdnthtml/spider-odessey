@@ -1,0 +1,53 @@
+{
+  "captured_at": "2026-07-22",
+  "sources": [
+    {
+      "id": "XAI-ALG-2026",
+      "kind": "current_first_party_repository",
+      "url": "https://github.com/xai-org/x-algorithm/tree/0bfc2795d308f90032544322747caacd535f75ae",
+      "commit": "0bfc2795d308f90032544322747caacd535f75ae",
+      "local_path": "references/xai-x-algorithm",
+      "role": "Current architecture, sources, filters, modeled actions, and representative Phoenix code"
+    },
+    {
+      "id": "TW-ALG-LINEAGE",
+      "kind": "historical_first_party_repository",
+      "url": "https://github.com/twitter/the-algorithm/tree/c54bec0d4e029fe34926ef3258a86ccacc0d0182",
+      "commit": "c54bec0d4e029fe34926ef3258a86ccacc0d0182",
+      "local_path": "references/twitter-the-algorithm",
+      "role": "Mechanism lineage and historical signal inventory; not current live weights"
+    },
+    {
+      "id": "X-HELP-FOR-YOU",
+      "kind": "current_first_party_policy_explanation",
+      "url": "https://help.x.com/en/resources/recommender-systems/for-you-home-timeline-recommendations",
+      "role": "Current public explanation of network/out-of-network recommendation and interaction training"
+    },
+    {
+      "id": "X-API-ANALYTICS",
+      "kind": "current_first_party_api_documentation",
+      "url": "https://docs.x.com/x-api/posts/get-post-analytics",
+      "role": "Owner analytics endpoint and supported fields"
+    },
+    {
+      "id": "X-AUTOMATION-RULES",
+      "kind": "current_first_party_policy",
+      "url": "https://help.x.com/en/rules-and-policies/x-automation",
+      "role": "No non-API website scripting, spam, trend manipulation, or unsolicited automated replies"
+    },
+    {
+      "id": "X-AUTHENTICITY-RULES",
+      "kind": "current_first_party_policy",
+      "url": "https://help.x.com/en/rules-and-policies/authenticity",
+      "role": "No coordinated engagement, follow churn, indiscriminate following, or aggressive automated engagement"
+    }
+  ],
+  "non_claims": [
+    "No universal post cadence is exposed.",
+    "No universal reply or connection quota is exposed.",
+    "No stable numeric action weights are exposed.",
+    "No guaranteed format, hook, hashtag, or link rule is exposed.",
+    "The Grox banger threshold is not a public creator viral threshold."
+  ]
+}
+

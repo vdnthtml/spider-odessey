@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-08",
+  "outcome": "identity_conflict",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-08",
+  "digest": "94b463c6ee270438cbffb386b7e2401f52f502bb0ab25e5d83e2115c464498e4"
+}

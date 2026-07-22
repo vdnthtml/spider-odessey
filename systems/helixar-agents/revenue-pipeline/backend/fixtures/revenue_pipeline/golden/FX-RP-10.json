@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-10",
+  "outcome": "stale_version",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-10",
+  "digest": "2042c887261a56e669ae53e8eebcc13b0e0849f316d987f5f563d74aff34773d"
+}

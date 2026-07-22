@@ -1,0 +1,22 @@
+{
+  "title": "The learning loop is the product",
+  "origin": "dystopia_owner_evidence",
+  "thesis": "A content system compounds only when every post changes the next decision.",
+  "proof": "The LinkedIn V1 retained LP-001's outcome review and bound LP-002 to an immutable public identity before X expansion began.",
+  "implication": "X should inherit source, approval, measurement, and decision contracts—not LinkedIn's format assumptions.",
+  "tension": "Most AI content systems optimize generation and discard the evidence after publishing.",
+  "question": "What does your next post know about your last one?",
+  "audience": "founders and operators building agentic distribution systems",
+  "pillar": "agentic operating systems",
+  "voice_phrases": [
+    "The learning loop is the product.",
+    "Unknown stays unknown."
+  ],
+  "evidence_ids": [
+    "LI-V1-CONTRACT",
+    "LI-LP-001-REVIEW",
+    "LI-LP-002-PUBLICATION"
+  ],
+  "owner_approved": true
+}
+

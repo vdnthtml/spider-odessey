@@ -1,0 +1,7 @@
+import {render,screen} from '@testing-library/react';import userEvent from '@testing-library/user-event';import {MemoryRouter} from 'react-router-dom';import {App} from '../App';
+const data={runs:[],drafts:[],derivatives:[],approvals:[],receipts:[],fixtures:Array.from({length:20},(_,i)=>({fixture_id:`CD-F${String(i+1).padStart(2,'0')}`,state:i===0?'evidence_ready':'blocked',reason_codes:i===1?['UNSUPPORTED_MATERIAL_CLAIM']:[],counters:{}}))};
+beforeEach(()=>{vi.stubGlobal('fetch',vi.fn(()=>Promise.resolve({ok:true,json:()=>Promise.resolve(data)})));});
+afterEach(()=>vi.unstubAllGlobals());
+test('renders safety shell and fixture matrix',async()=>{render(<MemoryRouter><App/></MemoryRouter>);expect(screen.getByText(/FIXTURE MODE · NO AUTO-POSTING/)).toBeInTheDocument();expect(await screen.findByText('CD-F20')).toBeInTheDocument();expect(screen.getByText(/Network 0/)).toBeInTheDocument()});
+test('channel tabs are interactive',async()=>{render(<MemoryRouter initialEntries={['/derivatives/fixture']}><App/></MemoryRouter>);for(const name of ['WordPress','LinkedIn','X','YouTube','Newsletter'])expect(screen.getByRole('tab',{name})).toBeInTheDocument();await userEvent.click(screen.getByRole('tab',{name:'X'}));expect(screen.getByText(/Weighted count/)).toBeInTheDocument()});
+test('persona page shows isolation boundary',async()=>{render(<MemoryRouter initialEntries={['/settings/personas']}><App/></MemoryRouter>);expect(screen.getByText(/No shared-memory inheritance/)).toBeInTheDocument()});

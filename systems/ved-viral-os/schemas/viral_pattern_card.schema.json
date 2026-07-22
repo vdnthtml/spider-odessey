@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ViralPatternCard",
+  "type": "object",
+  "required": ["pattern_name", "pattern_type", "template", "works_because", "risks"],
+  "properties": {
+    "pattern_name": {"type": "string"},
+    "pattern_type": {"type": "string", "enum": ["hook", "structure", "retention", "CTA", "visual", "series", "platform_packaging"]},
+    "platforms": {"type": "array", "items": {"type": "string"}},
+    "template": {"type": "string"},
+    "works_because": {"type": "string"},
+    "emotional_trigger": {"type": "string"},
+    "identity_signal": {"type": "string"},
+    "best_used_for": {"type": "array", "items": {"type": "string"}},
+    "ved_examples": {"type": "array", "items": {"type": "string"}},
+    "risks": {"type": "array", "items": {"type": "string"}},
+    "do_not_use_when": {"type": "string"}
+  },
+  "additionalProperties": false
+}

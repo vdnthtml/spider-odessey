@@ -1,0 +1,105 @@
+{
+  "Ved Viral OS Orchestrator": {
+    "date": "2026-06-13",
+    "top_signals": [{"signal": "AI execution abundance", "ved_angle": "AI makes average execution free; taste becomes the bottleneck."}],
+    "top_patterns": [{"pattern": "People think X, but the real game is Y", "use": "People think AI content is about speed; the real game is taste."}],
+    "recommended_ideas": [{"idea": "Average execution is free; judgment is scarce", "why": "Strong Ved lens, practical founder implication, portable phrase."}],
+    "scripts_to_record": [{"core_idea": "AI makes average execution free. Taste becomes the bottleneck.", "format": "30-60s direct camera"}],
+    "platform_packages_ready": [{"platforms": ["IG", "TikTok", "YT Shorts", "X", "LinkedIn"], "status": "draft; needs Risk Guard"}],
+    "reddit_opportunities": [{"theme": "AI content tools scaling output but not thinking", "status": "native comments only"}],
+    "risk_flags": ["Do not imply AI output is worthless; specify average execution.", "Avoid generic AI hype."],
+    "requires_ved_approval": [{"item": "recording script", "reason": "voice/taste final edit"}, {"item": "all posts/comments", "reason": "manual approval rule"}],
+    "today_30_minute_plan": ["0-3 pick taste bottleneck script", "3-7 edit bullets", "7-18 record 2-3 takes", "18-23 select strongest take", "23-28 caption/basic cut", "28-30 approve package"]
+  },
+  "Reel Ingestion + Transcript Agent": {
+    "hook": "Benefit inversion: the celebrated advantage creates a new bottleneck.",
+    "core_claim": "When execution gets cheap, judgment becomes the moat.",
+    "structure": "Inversion → consequence stack → moat shift.",
+    "risk_flags": []
+  },
+  "Creator Dissection Agent": {
+    "creator": "Generic B2B growth operator using content as acquisition infrastructure",
+    "what_is_copyable": ["mechanism-first hooks", "system maps", "operator checklists"],
+    "what_is_not_copyable": ["personal stories", "exact phrases", "screenshots", "identity/tone"],
+    "ved_adaptation_rule": "Adapt infrastructure framing through AI, taste, incentives, artificial credibility, and structural virality."
+  },
+  "Viral Pattern Memory Agent": [
+    {"pattern_name": "People think X, but the real game is Y.", "pattern_type": "hook", "template": "People think X, but the real game is Y.", "ved_examples": ["People think AI content is about speed, but the real game is taste."]},
+    {"pattern_name": "This is not X. It is Y.", "pattern_type": "hook", "template": "This is not X. It is Y.", "ved_examples": ["This is not posting. It is belief transfer."]},
+    {"pattern_name": "Nobody asked, but here’s what’s actually happening.", "pattern_type": "hook"},
+    {"pattern_name": "Copy this, not that.", "pattern_type": "structure"},
+    {"pattern_name": "The visible layer vs the invisible layer.", "pattern_type": "structure"},
+    {"pattern_name": "Incentive map.", "pattern_type": "structure"},
+    {"pattern_name": "Founder scar into lesson.", "pattern_type": "structure"},
+    {"pattern_name": "Future belief.", "pattern_type": "series"},
+    {"pattern_name": "Bullshit audit.", "pattern_type": "series"},
+    {"pattern_name": "One thought I can’t stop thinking about.", "pattern_type": "hook"}
+  ],
+  "Trend + Signal Hunter Agent": [
+    {"signal_type": "AI funding rounds", "content_it_can_become": "Trust-path audit: what are they really selling?"},
+    {"signal_type": "AI product launches", "content_it_can_become": "Visible feature vs invisible distribution advantage."},
+    {"signal_type": "Reddit pain threads", "content_it_can_become": "Founder scar + practical takeaway."},
+    {"signal_type": "Platform policy changes", "content_it_can_become": "Distribution incentive map."},
+    {"signal_type": "Enterprise AI adoption stories", "content_it_can_become": "Coordination bottleneck explainer."},
+    {"signal_type": "Creator format spikes", "content_it_can_become": "Pattern extraction without copying."},
+    {"signal_type": "Open-source model releases", "content_it_can_become": "What becomes free, what becomes scarce."},
+    {"signal_type": "Agency/service pivots", "content_it_can_become": "Marketing is becoming an operating system."},
+    {"signal_type": "Viral founder posts", "content_it_can_become": "Belief-transfer breakdown."},
+    {"signal_type": "AI backlash moments", "content_it_can_become": "Artificial credibility audit."}
+  ],
+  "Ved Lens Transformer Agent": {
+    "raw_input": "Everyone is using AI to create more content faster.",
+    "ved_inversion": "Speed is not the bottleneck. Original thought is. AI makes average output infinite; taste becomes the moat.",
+    "system_map": "AI lowers labor cost → average output explodes → distribution gets noisier → trust gets scarcer → judgment/taste/point-of-view become leverage.",
+    "practical_takeaway": "Use AI to multiply execution only after the thesis is sharp.",
+    "memorable_phrase": "AI makes average execution free. The bottleneck moved from labor to judgment."
+  },
+  "Script Manifestation Agent": {
+    "idea_id": "belief-transfer-001",
+    "core_idea": "Content is not posting. Content is belief transfer.",
+    "script_30s": "Content is not posting. Posting is just the distribution event. The real job is belief transfer.",
+    "x_one_liner": "Content is not posting. Content is belief transfer. If it does not change the lens, it is noise with a timestamp."
+  },
+  "Platform Packager Agent": {
+    "idea": "Virality is not views. It is transmission.",
+    "instagram": {"cover_text": "VIRALITY IS NOT VIEWS"},
+    "x": {"one_liner": "Virality is not views. It is transmission. Views mean people saw it. Transmission means the idea escaped you."},
+    "reddit": {"risk_note": "No promotion; use as a comment in a metrics thread first."}
+  },
+  "Reddit Native Intelligence Agent": [
+    {"subreddit": "r/SaaS", "comment": "AI tools increase output, but they do not automatically improve judgment. If positioning is vague, AI just gives you more vague assets faster."},
+    {"subreddit": "r/marketing", "comment": "Better question than volume: did the work transfer a clearer belief to the market?"},
+    {"subreddit": "r/startups", "comment": "AI content works after the thesis is clear. Otherwise it scales uncertainty."},
+    {"subreddit": "r/socialmedia", "comment": "Saves/shares/comments with substance are better proxies than raw output volume."},
+    {"subreddit": "r/Entrepreneur", "comment": "Use AI to test angles, not outsource the angle itself."}
+  ],
+  "Metrics + Learning Agent": {
+    "period": "First 30 days",
+    "structural_virality_proxy_formula": "(shares + reposts + quote_posts + saves + high_intent_comments + dms) / views",
+    "winning_phrases_to_watch": ["Content is belief transfer", "Artificial credibility", "Transmission, not views"],
+    "dashboard_tabs": ["posts", "platform metrics", "phrase transfer", "audience questions", "repeat-kill-rewrite"]
+  },
+  "Risk + Quality Guard Agent": {
+    "content_id": "weak-ai-hype-001",
+    "quality_score": 3,
+    "passes": false,
+    "risk_flags": ["generic AI hype", "no mechanism", "no takeaway"],
+    "improved_version": "AI does not make every founder smarter. It makes average execution cheaper. Average content, outreach, and design are about to become infinite. The advantage is not who can produce more. The advantage is who knows what should exist."
+  },
+  "NotebookLM Export Agent": {
+    "date": "2026-06-13",
+    "files": ["top_signals_2026-06-13.md", "approved_angles_2026-06-13.md", "drafts_2026-06-13.md", "lessons_2026-06-13.md"]
+  },
+  "Agent Infrastructure Dissection Agent": {
+    "operator_or_creator": "Eric Siu-style media/content operation template",
+    "agentizable_tasks": ["source monitoring", "transcript clipping", "pattern tagging", "platform packaging", "metrics learning"],
+    "recommended_new_agents": ["Longform-to-Shorts Clipper Agent", "Founder Idea Capture Agent", "Guest/Collab Scout Agent"],
+    "risk_of_copying": "Do not copy show formats, titles, thumbnails, personal stories, or creator phrasing. Copy workflow mechanics only."
+  },
+  "Publishing Operations Agent": {
+    "date": "2026-06-13",
+    "posting_schedule": [{"cadence": "7 days", "short_video": "1/day", "linkedin": "weekdays", "x_posts": "3/day", "reddit_comments": "3/day, approved only"}],
+    "missing_assets": ["recorded video files", "cover stills", "Ved final approval"],
+    "final_checklist": ["Risk review passed", "Captions final", "No unverified claims", "Ved approved", "Published links logged"]
+  }
+}

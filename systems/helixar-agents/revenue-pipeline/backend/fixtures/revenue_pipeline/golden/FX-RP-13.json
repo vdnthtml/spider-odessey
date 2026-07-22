@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-13",
+  "outcome": "immutable_new_snapshot",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-13",
+  "digest": "08945888685d9c1e320eeb2b7f79e1c55c7203a17084effc28d5597fe0ead241"
+}

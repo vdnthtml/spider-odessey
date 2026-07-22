@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-14",
+  "outcome": "pipeline_only",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-14",
+  "digest": "cf8dbc9e593d2773a4a704f9aae8381407d447f42ab45dbb6ea8df46afdfca9f"
+}

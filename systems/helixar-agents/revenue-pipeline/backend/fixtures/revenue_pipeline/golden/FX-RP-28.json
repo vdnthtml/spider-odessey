@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-28",
+  "outcome": "partial_stale",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-28",
+  "digest": "37f2e2e8dac8fc394faf6e27cafdbec083700c854d054fa72f9a2bcb9f82d65f"
+}

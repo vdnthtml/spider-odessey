@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ScriptBundle",
+  "type": "object",
+  "required": ["idea_id", "core_idea", "script_30s", "script_45s", "script_60s"],
+  "properties": {
+    "idea_id": {"type": "string"},
+    "core_idea": {"type": "string"},
+    "series": {"type": "string"},
+    "hook_options": {"type": "array", "items": {"type": "string"}},
+    "script_30s": {"type": "string"},
+    "script_45s": {"type": "string"},
+    "script_60s": {"type": "string"},
+    "bullet_recording_version": {"type": "array", "items": {"type": "string"}},
+    "closing_line_options": {"type": "array", "items": {"type": "string"}},
+    "ig_caption": {"type": "string"},
+    "tiktok_caption": {"type": "string"},
+    "youtube_title": {"type": "string"},
+    "youtube_description": {"type": "string"},
+    "x_one_liner": {"type": "string"},
+    "x_thread": {"type": "array", "items": {"type": "string"}},
+    "linkedin_post": {"type": "string"},
+    "reddit_native_version": {"type": "string"},
+    "threads_bluesky_version": {"type": "string"},
+    "follow_up_ideas": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": false
+}

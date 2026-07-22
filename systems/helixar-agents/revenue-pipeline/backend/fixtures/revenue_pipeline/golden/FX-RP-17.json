@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-17",
+  "outcome": "insufficient_data",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-17",
+  "digest": "5d921ada69440d17af81a803e285facbbee1258bddea9f68320feb508d81dfde"
+}

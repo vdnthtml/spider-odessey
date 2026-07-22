@@ -1,0 +1,2917 @@
+
+--- PAGE 1 ---
+ 
+ 
+ 
+REPORT SETTING OUT THE RESULTS OF X 
+INTERNET UNLIMITED COMPANY RISK ASSESSMENT 
+PURSUANT TO ARTICLE 34 EU DIGITAL SERVICES ACT 
+ 
+ 
+AUGUST 2025 
+ 
+ 
+ 
+ 
+1 
+
+--- PAGE 2 ---
+ 
+TABLE OF CONTENTS 
+I. Executive Summary 
+3 
+II. Introduction 
+5 
+III. The DSA & X 
+6 
+IV. X Risk Environment: Inﬂuencing Factors & Controls. 
+7 
+V. X DSA Systemic Risk Governance Framework 
+13 
+VI. Methodology 
+14 
+A. Walkthrough 
+14 
+Phase I: Identiﬁcation of systemic risks 
+15 
+Phase II: Assessment 
+15 
+Phase III: Mitigation measures 
+16 
+B. Stakeholder engagement and consultation 
+17 
+VII. Summary of risk assessments 
+20 
+A. Dissemination of illegal content 
+21 
+Dissemination of Terrorist Content 
+25 
+Dissemination of Illegal Hate Speech 
+28 
+Dissemination of Child Sexual Abuse Material (CSAM) 
+30 
+Dissemination of IP & Copyright infringing content 
+33 
+B. Exercise of fundamental rights 
+35 
+Freedom of expression 
+37 
+Consumer protection 
+39 
+Protection of minors 
+42 
+Protection of personal data 
+44 
+Other fundamental rights 
+46 
+C. Democratic processes, civic discourse, electoral processes, and public security 
+48 
+Negative eﬀects to democratic processes, civic discourse, and electoral processes 
+51 
+Risks to public security 
+53 
+D. Public health, physical and mental well-being, and gender-based violence 
+56 
+Risks to public health and physical and mental well-being 
+58 
+Risks of gender-based violence 
+60 
+VIII. Considerations for further mitigations 
+63 
+IX. Annex: Matrices 
+66 
+ 
+2 
+
+--- PAGE 3 ---
+ 
+I. Executive Summary 
+With over 45M monthly active users in the EU, X was designated as a Very Large Online Platform 
+(VLOP) under the EU Digital Services Act (DSA) on April 25 2023. In accordance with DSA Article 
+34, we have conducted a comprehensive assessment that identiﬁes, analyses and assesses any 
+systemic risks to the Union stemming from the design or functioning of our service, its related 
+systems (including algorithmic systems) and from the use made of our services.  
+ 
+In keeping with our legal obligations under EU law, we have taken into consideration the 
+following factors: the dissemination of illegal content through our service; any actual and 
+foreseeable negative eﬀects to the exercise of fundamental rights; any actual or foreseeable 
+negative eﬀects in relation to civic discourse, electoral processes, public security; and any actual 
+or foreseeable negative eﬀects in relation to gender based violence, the protection of public 
+health and minors and serious negative consequences to the physical and mental well-being of 
+individuals. In accordance with Article 34(2), the risk assessment also addresses our 
+recommender systems, content moderation systems, applicable terms and conditions, systems 
+for the selection and presenting of advertisements and any of X’s data related practices. This risk 
+assessment covers XIUC's designated service1 for the period between July 1, 2024 until June 30, 
+2025. 
+ 
+In this DSA Risk Assessment summary report, X summarises the outcomes of its third annual 
+systemic risk assessment exercise. As this exercise builds on the previous two risk assessments, 
+X uses ‘Y1’ and ‘Y2’ to refer back to the risk assessment exercises and reports submitted in 2023 
+and 2024, and ‘Y3’ to refer to the risk assessment conducted in 2025 and the current report. This 
+report summarises X’s consideration of new inherent risks since July 2024, new and improving 
+controls in place, the residual risk that remains on the platform, and further routes that X could 
+explore to tackle the residual risk.  
+ 
+Whilst our Y1 methodology aimed to serve as a blueprint for future risk assessments, in Y2, we 
+enhanced the methodology with further learnings from academia, industry best practices, 
+regulatory guidance, and internal stakeholder feedback. In Y3, we are following the methodology 
+established in Y2. As a consequence, and in accordance with DSA Article 34, our risk assessment 
+covers the four systemic risk areas, and provides a granular assessment through 13 individual 
+assessments.  
+ 
+For each identiﬁed risk area, we assessed how our platform’s design, functioning, use, or 
+potential misuse, could result in inherent risks in Y3; mapped existing and new controls and 
+remediations against these inherent risks; and assessed the residual risk that remains on our 
+platform in Y3. Following our assessment, we found that our controls bring down the level of risk 
+for most areas to a low or medium level. We look to improve our existing controls and explore 
+further measures, to continue to mitigate this residual risk. Our measures are designed to 
+address Article 34 systemic risks and are proportional to X’s capacity, while avoiding unnecessary 
+restrictions on service use. Special consideration is given to the impact on freedom of 
+expression. Acknowledging that these systemic risks are continuously evolving and can be 
+1 X Internet Unlimited Company (XIUC) is the service provider of the X VLOP (X) in the EU. Throughout this 
+report, we will use "X" to refer both to the designated VLOP service and its service provider. 
+3 
+
+--- PAGE 4 ---
+ 
+impacted by intentional coordinated exploitation, we remain committed to continuing to monitor 
+and mitigate these risk areas. 
+ 
+We have conducted this DSA systemic risk assessment utilising our knowledge, resources, and 
+understanding of DSA requirements. Internal teams across the globe, including X management, 
+the DSA Leadership team, Safety, Product Engineering, Legal, Privacy & Data Protection, Global 
+Government Aﬀairs (GGA), the Independent Compliance Function, the XIUC Board, along with 
+external resources, were relied on in this cross-functional exercise. This second assessment 
+serves as a continuation of our eﬀorts to maintain platform safety in an evolving and iterative 
+process, as envisaged by the DSA.  
+ 
+4 
+
+--- PAGE 5 ---
+ 
+II. Introduction 
+X’s mission is to promote and protect the public conversation, serving as a trusted digital public 
+town square. With more than 45M monthly active users in the EU, X was designated as a Very 
+Large Online Platform (VLOP) under the EU Digital Services Act (Regulation 2022/2065; the DSA) 
+on 25 April 2023.  
+ 
+As a platform that facilitates public conversation, X responds to the continuously changing risk 
+environment by addressing the online conversations stemming from oﬀ-platform events in a 
+proportionate manner - balancing freedom of expression while ensuring that our platform and 
+users remain safe. Balancing human rights, including the right to freedom of speech, are the 
+foundation of how we think about and iterate on policy and enforcement. X’s approach to policy 
+and enforcement factors in potential impacts on human rights, including negative impacts to 
+physical safety, privacy, and freedom of expression being most signiﬁcant and ones to prevent 
+and mitigate. We believe it is our responsibility to keep users on our platform safe from content 
+violating our Rules. 
+ 
+Our DSA risk assessment methodology, initially developed with reference to multiple existing 
+frameworks, including, but not limited to, the UN Guiding Principles on Business and Human 
+Rights and the DTSP Safe Assessments Framework, was enhanced in 2024, in view of providing 
+a more nuanced understanding of how violative content manifests on the platform and its reach.  
+ 
+This year’s assessment follows the reviewed and updated methodology. Accordingly, this risk 
+assessment involved analysing existing controls to reduce inherent risks and considering 
+additional measures to mitigate systemic risks identiﬁed in the assessment. The full methodology 
+can be found in VI. Methodology. A summary of the results of this exercise can be found in VII. 
+Summary of risk assessments. In identifying further mitigation measures, we considered the 
+residual risks, our economic capacity, and the impact on fundamental rights, particularly freedom 
+of expression. These measures are detailed in VIII. Considerations for further mitigations. 
+ 
+We conducted this risk assessment using our expertise, resources, and understanding of the DSA 
+requirements, while also considering established and emerging cross-industry standards. As the 
+risk assessment and management framework is a continuous exercise, we refer back to our Y2 
+report and take into consideration the Y2 scores, in order to track the evolution of risks. 
+ 
+ 
+5 
+
+--- PAGE 6 ---
+ 
+III. The DSA & X 
+With over 94M average monthly users in the EU2, and over 250M daily users globally,3 X 
+continues to be an indispensable platform for the world.4 We have adopted and enhanced a vast 
+number of measures to improve our safety mechanisms and empower users in the EU. In 
+compliance with the DSA, this has included a dedicated illegal content reporting form and appeal 
+form for users in the EU, updated communications and statement of reasons to users following 
+enforcement actions, biannual DSA transparency reports, and increased transparency to users 
+about our ads and recommender systems. We have also onboarded designated trusted ﬂaggers, 
+and collaborated with civil society organisations in preparation for and during the elections that 
+took place in the EU over the past year. 
+ 
+While balancing freedom of expression, our cooperation with law enforcement for information 
+requests, removal orders, and proactive referrals in cases of suspicions of criminal activity is 
+ongoing and we have established dedicated points of contact for both EU authorities and users 
+to contact us with their DSA inquiries. Our Terms of Service and various Help Centre pages have 
+also been updated following the DSA, to clearly reﬂect summaries of our terms, as well as new 
+information to help our users understand our recommender systems and give them more control 
+over their experience on X. 
+ 
+Our ads transparency center also provides EU users a look into all advertisements and 
+commercial communications present on the platform with instructions on how to get started. 
+ 
+Our product development process has been enhanced to consider dark patterns in a broader 
+context, having historically focussed on dark patterns arising in a data protection context. We also 
+conduct assessments of products and functionalities that may have a critical impact on systemic 
+risks in the EU, both at a pre-deployment stage and throughout the product’s lifetime. This is also 
+core to our risk assessment and risk management process, which we see as a continuous eﬀort 
+over time to mitigate potential risks on X.  
+ 
+Although many of these risks may be manifestations on the platform of existing oﬄine issues, we 
+recognise the role that online platforms may play in disseminating and potentially exacerbating 
+the harms. This is why we continue to invest resources into the DSA risk assessment, an exercise 
+conducted and overseen by a cross-functional team including Safety, Product Engineering, Legal, 
+Privacy & Data Protection, GGA, the Independent Compliance Function, and the XIUC Board.  
+ 
+4https://blog.x.com/en_us/topics/company/2023/an-update-on-our-work-to-tackle-child-sexual-exploitation-
+on-x 
+3 https://x.com/XData/status/1769826435576037702 
+2 https://transparency.x.com/dsa-transparency-report-2025-april.html 
+6 
+
+--- PAGE 7 ---
+ 
+IV. X Risk Environment: Inﬂuencing Factors & Controls.  
+We are constantly improving our rules, processes, technology, and tools to ensure that all of our 
+users can participate in public conversation freely and safely. X’s mission has guided our 
+approach to navigating the multi-platform risk environment in which we exist, aiming to provide a 
+service where all users have the power to create and share ideas and information. Our approach 
+to assessing and mitigating risks associated with harmful content continues to be based on a 
+framework that considers physical, psychological, informational, economic and societal harms, 
+allowing us to analyse the potential real-world harm of content and behaviour that may occur on 
+X.  
+ 
+Although the factors listed in Article 34(2) were considered in the context of each systemic risk 
+(captured in VII. Summary of risk assessments), many of these factors pose similar risks, and are 
+mitigated by controls, in a horizontal manner - i.e, acting across all systemic risks. As such, they 
+have been explained below, drawing upon the conclusions from the Y2 exercise and providing 
+insights into changes in risk and corresponding controls in Y3.  
+ 
+Risk of misuse and inauthentic use of X 
+X is situated in a multi-platform risk environment and bad actors can misuse the service in the 
+same way they misuse other social media platforms. Many risks and harms that manifest on X 
+appear as extensions of often already rapidly evolving oﬄine risks. These risks interact in 
+complex and novel ways across the online platform ecosystem. While our controls are constantly 
+working to reduce harm, we recognise that bad actors may stay a step ahead, and our platform is 
+not invulnerable to manipulation.  
+ 
+Between July 2024 to June 2025, 
+of our total enforcement action5 for X Rules 
+violations was under our Platform Manipulation and Spam policy, indicating the high volumes of 
+such risk on X, as well as X’s eﬀorts to mitigate it. Forms of inauthentic behaviour may include, 
+but are not limited to, ﬁnancially motivated spam, inauthentic engagements, as well as 
+coordinated activity to artiﬁcially amplify hashtags, trends, and other conversations. Since  2024, 
+we have implemented additional proactive measures to eliminate accounts that violate our 
+Platform Manipulation and Spam rules to ensure that X remains secure and free of bots.6 These 
+measures resulted in a signiﬁcant decline in violative accounts, and we continue to iterate on 
+these measures to continue catching pivoting threats. 
+ 
+Design and functionality 
+We oﬀer a variety of features for users to engage with on the platform through diﬀerent mediums 
+and formats, such as posts, Community Notes, Spaces, Communities, and X Live, as well as via 
+subscription through X Premium.  
+ 
+To learn more about our suite of product-level safety features as well as user controls that allow 
+users to have a safe and meaningful experience on X, please refer to our previous reports.  
+6 https://x.com/Safety/status/1775942160509989256  
+5 Total enforcement data was calculated by taking the sum of total suspensions, total content removals, and 
+total restricted reach labelled posts for the time period between July 2024 and June 2025. Except for 
+when otherwise expressly stated, all values should be understood to be approximate values. 
+7 
+
+--- PAGE 8 ---
+ 
+ 
+Prior to deployment, all products go through safety checks to ensure a scaled and monitored 
+approach to launching products. X has incorporated and followed an evaluation process to 
+identify and assess products, features, and functionalities that are likely to have a critical impact 
+on the systemic risks identiﬁed under Article 34, in line with the pre-deployment risk assessment 
+duties in Article 34(1).    
+ 
+Beyond products, we strive to give more control to users to control their experience on the 
+platform through features such as block/mute, hide, and unfollow. In June of last year, likes were 
+also made private , meaning that users can no longer see who liked someone else’s post and 
+only a post’s author can see who liked their posts. This change better protects our user’s privacy7 
+and also protects freedom of expression as public likes may have resulted in self-censorship for 
+fear of reaction from viewers.  
+ 
+Recommender systems (Article 34(2)(d)) 
+Our recommendations are based upon a variety of signals, including, but not limited to, interests 
+you choose during onboarding, accounts & Topics you follow, posts you’ve liked, reposted, or 
+otherwise engaged with, and content that is popular in your network. Recommendations may 
+amplify content and can unintentionally elevate speciﬁc sources and may reduce the reach of 
+pluralistic sources of information. Until our systems have ﬂagged an account or content as 
+violative or potentially violative, they remain eligible for ampliﬁcation and recommendation by our 
+systems. During that time, such accounts and content may continue to receive engagement, thus 
+contributing to their distribution and reach. In an attempt to create personalised experiences, our 
+systems may also run the risk of limiting pluralistic sources.  
+ 
+To mitigate this risk, recommender system controls include safety models to prevent violative 
+accounts and content from being recommended, implementing eligibility requirements for the 
+recommender system, ensuring that sensitive content or inappropriate advertising is not shown 
+to accounts of known minors, and blocking violative keywords from showing up on search 
+autocomplete and trending. Content that is labelled under relevant policies is ineligible for 
+recommendation, which further reduces the spread of such content. Users also have the option 
+for each recommender system to engage with non-proﬁled content. The content shown to users 
+under these options is typically the most recent or popular content without factoring personalised 
+information, or strictly content from accounts that a user has chosen to follow. Further, user 
+controls tools - such as unfollow, mute, block, report, show less often, and more - are designed to 
+help users control what they see and what others can see about them. Recommender systems 
+are thus inﬂuenced by such user choices – for example, recommendations delivered to users will 
+not suggest content that includes their muted words or hashtags.  
+ 
+Our approach to recommender systems, along with the parameters used in these systems and 
+how users can inﬂuence them are explained in the following blogs: About our approach to 
+recommendations, Communities Recommendations, Conversations Recommendations, Spaces 
+Recommendations, Trends Recommendations, Search Recommendations, and For You Home 
+Timeline Recommendations.   
+ 
+7 https://x.com/XEng/status/1800634371906380067 
+8 
+
+--- PAGE 9 ---
+ 
+Policies and enforcement (Article 34(2)(c)) 
+Our aim is for our policies and enforcement measures to be consistent, reasonable, 
+proportionate, and eﬀective. To achieve that, we have built a policy development process 
+focused on balancing the safety and freedom of expression of our users. Our operations and 
+policy functions work together to identify limitations and update policies and enforcement 
+guidelines, as part of our incident responses. To learn more about our policy development 
+process, please refer to our Y1 report.   
+ 
+As part of our ongoing commitment to reﬁne our policies and enforcement,  we conducted a 
+comprehensive review of our existing guidelines and workﬂows. This has led to improvements in 
+X media policies, particularly around consensual adult content and violent media. By separating 
+our Sensitive Media policy to Adult Content and Violent Content8, we accomplished the following: 
+● User transparency with enhanced and distinct Help Center articles, and reporting 
+experience; 
+● Clearer data on the prevalence of adult versus violent content on our platform. Previously, 
+such content was grouped under the broad category of Sensitive Media, which did not 
+allow for nuanced analysis; and 
+● Operational eﬃciency with clearer guidelines and training/onboarding expectations.  
+ 
+We employ a range of enforcement options, either on a speciﬁc piece of content (e.g., an 
+individual post or Direct Messages) or at an account-level through suspensions. In determining 
+what enforcement option to apply, we carefully consider that activity on X is largely reﬂective of 
+real life conversations, events, and social movements that may include perspectives that could be 
+perceived as oﬀensive or controversial by our users. To learn more about our approach to 
+enforcement, please refer to our Y1 report. For more information on our approach to restricting 
+reach of content, please refer to B. Exercise of fundamental rights.  
+ 
+Content moderation systems (Article 34(2)(b)) 
+X takes its commitment to being a safe platform for all people who use it in a manner consistent 
+with our Rules seriously, and strives to ensure that our Rules are not implemented in a 
+discriminatory manner with respect to protected characteristics. However, as with all moderation 
+systems, there remain inherent risks of false positives and false negatives, for example due to 
+moderator bias, language specialisation, resource allocation, or potential limitations of automated 
+tools.  
+ 
+To reduce the risk of moderator bias in decision making, over the last couple of years we have 
+moved towards an information-ﬁrst approach for moderating content. Historically, a decision ﬁrst 
+approach has been employed – which means that a moderator analyses content against policy 
+criteria, to then decide if it is a violation or not. However, this risks subjectivity, notably if the 
+criteria is inconsistently applied by diﬀerent people. An information-ﬁrst approach aims to reduce 
+potential bias and increase enforcement consistency by having moderators get to an 
+enforcement decision by answering a set series of questions, rather than having them 
+immediately make a decision. For more information on our own initiative content moderation 
+eﬀorts as well as on our human resources dedicated to content moderation, please refer to our 
+8 Note that the Sensitive Media policy previously included consensual adult content and violent media 
+within it. As such, allowing consensual adult content on the platform is not an enforcement change, as X 
+has always permitted consensually produced and shared adult content. 
+9 
+
+--- PAGE 10 ---
+ 
+most recent  DSA Transparency Report.  
+ 
+Our human review eﬀorts are led by an international, cross-functional team with 24-hour 
+coverage and the ability to cover multiple languages. We provide our reviewers with a robust 
+support system to ensure that they are prepared to perform their duties. Each reviewer goes 
+through extensive training and refreshers, and they are provided with a suite of wellness 
+initiatives. Manual content moderation resourcing requirements can experience ﬂuctuations 
+based on a variety of challenges such as trending issues and product feature changes. To 
+address this, weekly operational capacity review meetings are held that consider incoming 
+volumes, our meet rate against service legal agreements, any case backlog accumulation, and 
+assessment of risk. As a result of this analysis, moderation resources may be reallocated, 
+removed or reserves committed to address emergent crises and opportunities. 
+ 
+Automated enforcements for X Rules undergo testing before being applied to the live product to 
+mitigate the risks identiﬁed above. Both machine learning and heuristic models are trained and/or 
+validated on data points and labels (e.g., violative or non-violative) that are generated by trained 
+human content reviewers. We have feedback loops for our automated detection systems to 
+monitor their performance using the rate at which human content reviews agree with the 
+automated system decision. Reviewers have expertise in the applicable policies and are trained 
+by our policy specialists to ensure the reliability of their decisions. Human review helps us to 
+conﬁrm that these automations achieve a level of precision, and sizing helps us understand what 
+to expect once the automations are launched.  
+ 
+In addition, humans proactively conduct manual content reviews for potential X Rules violations. 
+We conduct proactive sweeps for certain high-priority categories of potentially violative content 
+both periodically and during major events, such as elections. Agents also proactively review 
+content ﬂagged by heuristic and machine learning models for potential violations of other 
+policies, including our Violent Content, Child Sexual Exploitation and Violent and Hateful Entities 
+policies. Once reviewers have conﬁrmed that the detection meets an acceptable standard of 
+precision, we consider the automation to be ready for launch. Once launched, automations are 
+monitored dynamically for ongoing performance and health. If we detect anomalies in 
+performance, our Engineering teams - with support from other functions - revisit the automation 
+to diagnose any potential problems and adjust the automations as appropriate. 
+ 
+Systems for selecting and presenting ads (Article 34(2)(d)) 
+As with all online platforms, there is an inherent risk that violative ads could be posted on our 
+platform. While our moderation systems and human moderators work to identify such ads, they 
+may not catch every violation, potentially leading to missed violations or uneven enforcement. 
+Additionally, advertisers may attempt to target minors based on proﬁling and using personal data.  
+Users might also face challenges in understanding ad targeting, their privacy options, or the 
+process for reporting ads that violate our policies.  
+ 
+At the ad creation time, our system is set up to proactively detect violative ads by employing 
+machine learning models and business logics such as denylist terms so as to mitigate this risk. 
+Denylist terms restrict content from appearing on promoted posts. 
+
+--- PAGE 11 ---
+ 
+We also leverage human 
+reviews to verify system detections, which can also be initiated due to user reports. Detected ads 
+are halted or restricted per our X Ads policies. As an additional control, Community Notes can be 
+added to X ads, to help ensure the veracity of the advertiser’s claims and allow access to more 
+information. Further, in our eﬀorts to protect minors, since August 2023, X has not presented ads 
+to minors in the EU.  
+ 
+Finally, X does not allow political ads in the EU. A study published in 2024 by Global Witness on 
+how social media platforms treat election disinformation, notably in ads, showed that X halted all 
+ads and suspended the creation of accounts for violating X Ads policies, indicating a well 
+functioning policy and enforcement mechanism compared to VLOP peers. 
+ 
+Data related practices (Article 34(2)(e)) 
+As discussed in our previous reports, to embed privacy throughout our organisation, X conducts 
+legal and privacy reviews for all new projects involving personal data. Our most recent privacy 
+and security external audit concluded in 2025 and covered the period between 26 May 2023 
+and 25 May 2025, for the purpose of assessing the establishment, implementation, and 
+maintenance of X’s Privacy and Information Security program, showed that our Privacy and 
+Information Security Program provides suﬃcient coverage across all relevant privacy and 
+information security domains, and is in alignment with ISO 27701 and ISO 27001/02 frameworks, 
+upon which the Program is based.As in the previous years, X conducted a dedicated risk 
+assessment for data related practices and protection of personal data, under the systemic risk of 
+negative eﬀects to fundamental rights.  
+ 
+Cooperation with law enforcement 
+X cooperates with law enforcement authorities in the EU. Law Enforcement can issue X content 
+removal requests, information requests, emergency disclosure requests or data preservation 
+requests. We have dedicated online guidelines and a portal available for law enforcement to use, 
+which our teams monitor 24/7. Requests from governments and law enforcement authorities are 
+reviewed for compliance with international human rights and legal standards. Our DSA 
+transparency reports provide more information around our collaboration with law enforcement in 
+the EU9. 
+ 
+Other continuous mitigation measures 
+At the end of our ﬁrst DSA risk assessment cycle, our cross-functional risk assessment team 
+considered our risk proﬁle and identiﬁed areas where further mitigations could be explored. In 
+our Y2 report, we outlined these measures, in compliance with Article 35(1). Many of these 
+mitigations were described in the III. The DSA & X section above, and others require continuous 
+eﬀorts.  
+ 
+The following are the Article 35 mitigation measures enacted between July 2024 and June 2025: 
+● We ﬁnished building tooling integrations with StopNCII.org (Stop Non-Consensual Intimate 
+Image Abuse) allowing X to more easily action cases of non consensual nudity and 
+intimate image detection (Article 35(1)(f)); 
+9  https://transparency.x.com/en/reports/dsa-transparency-report  
+11 
+
+--- PAGE 12 ---
+ 
+● We rolled out an automated tool to detect potentially depressive content and 
+automatically send support messaging to users (Article 35(1)(b)); 
+● 
+● 
+● We continued to engage with multiple stakeholders on various topics, including the EU 
+Code of Conduct on Countering Illegal Hate Speech and national elections (Article 
+35(1)(h)); 
+● 
+● We made enhancements to the reporting ﬂow of Direct Messages to enable users to 
+more clearly and intuitively report certain child safety issues that may arises, to enhance 
+reactive enforcement and proactive investigations via clearer signals (Article 35(1)(c)); 
+● 
+● We continued to proactively engage and exchange information with the European 
+Commission, the European External Action Service (EEAS), the European Parliament, and 
+Member States’ key authorities on crisis response contact points and how to maximise 
+use of safety tools on the platform. We also proactively cooperated with the European 
+Commission and Member States on identifying and disrupting networks of inauthentic 
+proﬁles that were posing a threat to elections integrity (Article 35(1)(f)); 
+● We continued activating our Civic Integrity policy leading up to various national elections 
+(Article 35(1)(f)); 
+● We continued providing election-related prompts on the Home and Search timelines, 
+which surfaced oﬃcial information on elections to users (Article 35(1)(i)). 
+ 
+12 
+
+--- PAGE 13 ---
+ 
+V. X DSA Systemic Risk Governance Framework 
+As noted in our Y2 report, our risk governance framework, as described in our Y1 report, was 
+revised and improved at a regular cadence throughout 2024. In accordance with Article 34, we 
+annually report on systemic risks with the involvement of a cross-functional team that comprises 
+Safety, Product Engineering, Legal, Privacy & Data Protection, GGA, the Independent Compliance 
+Function, and the XIUC Board . Our DSA Systemic Risk Governance Framework also foresees, in 
+accordance with Article 34(1), the process for risk assessments prior to deploying functionalities 
+that are likely to have a critical impact on the EU systemic risks.  
+Furthermore, in line with Article 41 and X’s continuous risk management duties, the Independent 
+Compliance Function, the DSA Leadership team, and the XIUC Board work together with X’s 
+cross-functional risk assessment team to ensure systemic integrity risks are properly identiﬁed, 
+mitigated and managed. These frameworks collectively inform X leadership’s understanding and 
+commitment to meeting its Article 41 management body obligations, with respect to governance 
+arrangements and overseeing, monitoring, and mitigating systemic risks under Article 34 and 35.  
+The Independent Compliance Function Policy outlines the Independent Compliance Function’s 
+speciﬁc duties. Speciﬁcally, the Independent Compliance Function is involved in reviewing the 
+methodology of the risk assessment, ensuring its adequacy and completeness, communicating 
+any updates to the XIUC Board and other relevant leaders, and reviewing the results of the risk 
+assessment. All key stakeholders are involved in ensuring that reasonable, eﬀective and 
+proportionate mitigations are implemented in respect of all systemic risks identiﬁed, in 
+observance of fundamental rights.  
+X acknowledges that the Commission can require VLOPs to take action under Article 36 in cases 
+where extraordinary circumstances lead to a serious threat to public security or public health in 
+the Union or in signiﬁcant parts of it. Our framework sets out a process for responding to 
+requirements under the crisis response mechanism. The Independent Compliance Function 
+Policy establishes the Independent Compliance Function’s role in monitoring XIUC’s compliance 
+with commitments made under the codes of conduct or crisis protocols, when activated.  
+ 
+13 
+
+--- PAGE 14 ---
+ 
+VI. Methodology 
+In accordance with DSA Article 34, we have conducted a comprehensive assessment that 
+identiﬁes, analyses and assesses any systemic risks to the Union stemming from the design or 
+functioning of our service, its related systems (including algorithmic systems) and from the use 
+made of our services.  
+ 
+In keeping with our legal obligations under the DSA, we take into consideration the following 
+systemic risks: the dissemination of illegal content through our service; any actual and 
+foreseeable negative eﬀects to the exercise of fundamental rights; any actual or foreseeable 
+negative eﬀects in relation to civic discourse, electoral processes, public security; and any actual 
+or foreseeable negative eﬀects in relation to gender based violence, the protection of public 
+health and minors and serious negative consequences to the physical and mental well-being of 
+individuals. The assessment addresses, in accordance with Article 34(2), our recommender 
+systems, content moderation systems, applicable terms and conditions, systems for the selection 
+and presenting of advertisements and any of X’s data related practices. The following recitals 
+complementing Article 34 were also consulted: 12, 79, 80, 81, 82, 83, 84, 85, 89, and 90.  
+ 
+As noted, in 2023, we developed our DSA risk assessment methodology with reference to 
+multiple existing frameworks, including, but not limited to, the UN Guiding Principles on Business 
+and Human Rights as well as the DTSP Safe Assessments Framework, and adapted them to the 
+unique environment at X. As part of continuous risk management, in 2024 our methodology was 
+reviewed and updated to consider any new guidance on the topic, including Ofcom’s 
+consultation10. This update allowed us to create a more nuanced and evidence-driven 
+assessment of risks. This year’s assessment follows the reviewed and updated methodology.  
+ 
+Our risk assessment reﬂects X’s services at and around 30 June 2025.  
+A.  Walkthrough  
+Our risk assessment process is based on a three-phased approach to the exercise.  
+ 
+Fig.1: Three phase process to risk assessment. 
+10 ‘Protecting people from illegal harm online 
+14 
+
+--- PAGE 15 ---
+ 
+Phase I: Identiﬁcation of systemic risks  
+The four systemic risks, as deﬁned in Article 34(1), were assessed. In recognition of the overlaps 
+between certain risk areas and in our approach in mitigating them, we have streamlined the 
+underlying assessments. As such, the assessment for the risk of sale of illegal goods and services 
+is considered alongside the risks to consumer protection, and the assessment for the risk to the 
+fundamental right of respect for private & family life is considered alongside gender-based 
+violence.  
+Phase II: Assessment 
+This assessment of risk analyses (1) the inherent risk, then (2) the control strength and ﬁnally (3) 
+the residual risk. The visual below indicates how residual risk acts as a function of inherent risk 
+and control strength; how inherent risk is a function of probability and severity; and ﬁnally how 
+severity can be decomposed into scope, scale, and remediability.  
+ 
+Fig.2: The risk assessment methodology 
+ 
+Inherent risk 
+Inherent risk is understood as a function of probability and severity, where the assessment of 
+severity considers scope of harm, scale of harm, and remediability of harm.  
+ 
+The deﬁnition of ‘scope’ reﬂects the gravity of harm when it impacts vulnerable groups, to 
+reinforce our understanding of severity. Further, our deﬁnition of ‘scale’ refers to the reach of the 
+harmful content to users in the EU. This deﬁnition allows teams to clearly identify how certain 
+risks are disseminated in the Union, as well as delineate between the inherent risk of certain 
+harms on the platform compared to how users experience them. 
+ 
+The volume of user reports between July 2024 to June 2025 can be used as a proxy to 
+understand our users’ perceptions of prevalence on the platform. In this period, the majority of 
+user reports in the time period were for violations of the Hateful Conduct, Abuse and 
+Harassment, and Violent Content policies, which overlap with the illegal hate speech risk area. 
+While this is not a perfect measure (e.g., users may not report content violative of diﬀerent 
+policies at the same rate of impressions), it can indicate that hate speech may reach users more 
+than other risks, such as Child Sexual Exploitation content (overlapping with the risk of Child 
+Sexual Abuse Material, ‘CSAM’) or violations of Violent and Hateful Entities policy (overlapping 
+with the risk of Terrorist Content).  
+15 
+
+--- PAGE 16 ---
+ 
+ 
+Accordingly, the inherent risks are calibrated to align with the standardised data. This allows for a 
+more robust understanding of how violative content manifests on the platform and attempts to 
+understand to what extent it reaches our users.  
+ 
+Assessment of controls 
+As a platform that strives to protect its community, which includes respecting the right to Free 
+Expression and Information, we have a number of controls in place that mitigate systemic risks on 
+our Platform. We evaluate control measures on their operationality, eﬀectiveness, proactivity, and 
+improvement processes. We aim to continually improve our testing methods and eﬀectiveness of 
+controls.  
+ 
+Identiﬁcation of residual risk and tiering 
+Residual risks are calculated by multiplying inherent risk scores by control strength scores. We 
+assessed the residual risk by mapping our existing mitigation measures against the identiﬁed 
+inherent risk to showcase how these controls can, and have, already mitigated the assessed 
+risks.  
+ 
+Regardless of the eﬀectiveness of our controls, certain risks will remain, and it is a complex, 
+ongoing and multistakeholder challenge to continuously evolve our control measures and 
+respond to emerging threat patterns. In many of the assessed systemic risks, negligible residual 
+risk level is potentially impossible to reach without unnecessarily restricting the use of our service 
+and infringing on our users’ fundamental rights. 
+ 
+Finally, we assigned risks into diﬀerent tiers according to their residual risk score. We consider 
+critical or high residual risk areas to be Tier 1 risks, medium residual risk areas to be Tier 2 risks, 
+and low or negligible residual risk areas to be Tier 3 risks. These tiers help us prioritise our 
+approach to future mitigations and also provide insights on areas where our current eﬀorts are 
+eﬀective. 
+ 
+For further information on the identiﬁcation of systemic risks and a detailed methodology, please 
+refer to our previous reports as well as the Annex.  
+Phase III: Mitigation measures 
+Based on the results of the risk assessment, we considered  measures that could be improved 
+on, or new measures that could be implemented to reduce the residual risk of harm. As a ﬁrst 
+step, our teams took stock, among other factors, of the implementation status of all existing 
+measures, including Y2 Article 35 mitigations and any new controls implemented over the last 
+year, to highlight areas where work has been completed or continuous eﬀorts are ongoing. Then, 
+the teams identiﬁed forward-looking mitigations they could explore in order to further reduce or 
+manage the risk areas identiﬁed in Y3. This approach is in line with the core assertions of the 
+DSA that mitigation measures need to be reasonable, proportionate and eﬀective, acknowledge 
+X’s economic capacity, and give special consideration to the impact on freedom of expression.  
+As a platform dedicated to protecting our community while respecting free speech, we have 
+implemented several controls to mitigate systemic risks. It is important to note that we continually 
+update and improve these measures to adapt to our growing user base.  
+16 
+
+--- PAGE 17 ---
+ 
+This methodology is speciﬁc to the DSA’s Y3 risk assessment under Article 34. The results of this 
+assessment should not be used for other regulatory or litigation purposes. Inherent and residual 
+risk scores should be understood in context and not in isolation.  
+B. Stakeholder engagement and consultation  
+We regularly engage with stakeholders and partners in the EU as part of our continuous risk 
+mitigation cycle. Leading up to this year’s risk assessment, we consulted external and internal 
+experts and sought input from our policy and cross-functional teams to develop a proportionate 
+and adequate assessment, keeping in mind the special consideration to the right to freedom of 
+expression.  
+ 
+Our internal stakeholder engagement included awareness sharing, training, consultations and 
+reviews. Globally based teams involved in this process included Safety, Product Engineering, 
+Legal, Privacy & Data Protection, GGA, the Independent Compliance Function, and the XIUC 
+Board. X management reviewed and approved the assessment strategy, and was actively 
+involved in the decisions related to the risk management.  
+ 
+Our external stakeholder engagement – involving collaboration with governmental organisations, 
+law enforcement authorities (LEAs), NGOs, and civil society organisations (CSOs) – takes multiple 
+forms, including: 
+● Training: Our GGA team provides training sessions for government and non government 
+actors. This includes presentations on the safety features of the platform, targeted training 
+for Government's Communication teams, Members of Parliament, LEAs on the 
+functionalities and systems available to them, as well as training for NGOs and CSOs on 
+reporting illegal or harmful content;  
+● Ads credits: This is a way for government and non-government bodies to run campaigns 
+on X via ads. X donates a certain number of free ads credits, which can be used by the 
+entity to ensure that their campaign reaches users. This acts as a mitigation for the spread 
+of misinformation by promoting posts by vetted organisations and by supporting the 
+spread of media literacy among our users; X also provided free ad credits for media 
+literacy campaigns focused on child protection, supporting victims of non-consensual 
+nudity, and raising awareness to address illegal hate speech. 
+● Information exchange: This is useful for notiﬁcations about threats, such as LEAs 
+highlighting evolving threats from bad actors and malicious propaganda campaigns, 
+notably in the context of elections, as these are societal and multiplatform risks. For 
+example, information received from EU, French, German, and Romanian ministries, as well 
+as from Member State authorities, digital services coordinators and civil society, following 
+meetings prior to the elections (including elections’ roundtables and tabletop exercises), 
+informed our Safety team’s actions. Furthermore, information regarding observed risks to 
+civic integrity, obtained from intelligence and security agencies before and during 
+elections in various EU countries, has proven valuable in informing our approach to 
+elections. We exchange information with stakeholders, including NGOs and experts such 
+as Le CRIF and Article 19, and others, to discuss trends targeting minorities, update 
+keywords and internal content moderation guidelines for nuanced enforcement to 
+prevent harmful content on X, ensuring striking a balance between safety and freedom of 
+expression. 
+17 
+
+--- PAGE 18 ---
+ 
+● Partnerships and integrations: Launching formalised partnerships and integrations with 
+CSOs is a key mitigation to target cross-platform harms and improve proactivity. X has 
+recently partnered with StopNCII and has built the tooling integrations with StopNCII.org. 
+● Combating serious crime: Engagements with EU LEAs (including Europol) have helped 
+combat serious crime. 
+ 
+In response to key societal events over the last year, GGA has worked closely with governments 
+and NGOs to mitigate systemic risks on the platform: 
+● GGA has continued to participate in meetings organised by the EU Internet Forum and 
+Europol to prevent the spread of terrorist content related to the ongoing Israel/Hamas 
+conﬂict, meetings by the Conseil Représentatif des Institutions juives de France (CRIF), 
+Délégation interministérielle à la lutte contre le racisme, l'antisémitisme et la haine 
+anti-LGBT (DILCRAH), representatives of the American Jewish Congress (AJC), European 
+Jewish Council (EJC) and other NGOs in Y3. X provided ad credits to INACH, EJC, Le 
+CRIF, allowing them to run campaigns on X to combat hate speech and antisemitism in 
+Europe.  
+● X assessed, planned for, and enforced multiple national elections in the EU this past year. 
+As part of this process, we proactively engaged and exchanged information with the 
+European Commission, the European External Action Service (EEAS), the European 
+Parliament, and Member States’ key authorities. As a part of this engagement, we 
+provided crisis response contact points to the European Commission and DSCs and 
+supported EU-based NGOs on how to maximise use of safety tools on the platform. X also 
+proactively cooperated with the European Commission and Member States on identifying 
+and disrupting networks of inauthentic proﬁles that were posing a threat to elections 
+integrity. 
+ 
+We also continuously engage with stakeholders to target the following:  
+● Risk of illegal content: X has, on an ongoing basis, conducted operational meetings with 
+NGOs on how to use X’s EU illegal content form. Furthermore, X continues to be a 
+supporter of the Christchurch Call and to be involved in its activities, such as the high 
+level annual Summits its crisis response process.  
+● Risk of hate speech: X has, on an ongoing basis, provided training to CSOs on online 
+hate speech and violent content. X also remains an industry member of the Online Hate 
+Observatory in France. Further, X provides ads credits to INACH, the Violence Prevention 
+Network (VPN) in Germany and Search for Common Ground for campaigns against hate 
+speech \and violence. Finally, X remains an industry member of the EU Code of Conduct 
+on Countering Illegal Hate Speech and signed up the new Code of Conduct +, which 
+recently became a voluntary code of conduct under DSA Article 45. 
+● Risks to minors: X is an active participant in the Child Protection Laboratory and attended 
+meetings organised by the Lab in the margins of the Paris Peace Forum. X also provided  
+ads credits to the InSafe Network, which works on the prevention of online child 
+exploitation, and to Point de Contact and e-Enfance, which work on child protection. The 
+partnership with e-Enfance was also for a campaign against harassment in schools.;  
+● Risks of harassment and gender-based violence: X provided ad credits to The Sorority 
+for safety of women campaigns in France, as well as to GIP-ACYMA for a campaign on 
+cyberharassment, and to Point de Contact to support their campaign on non-consensual 
+18 
+
+--- PAGE 19 ---
+ 
+nudity and how to react as a victim, directing to their tool called 'Disrupt' and a campaign 
+on online civism 
+ 
+For further information on other stakeholders we have continued to work with, please refer to our 
+previous reports. As we continue to develop our process and risk management cycle, we hope to 
+explore further stakeholder consultations to inform our risk assessment work.  
+ 
+ 
+19 
+
+--- PAGE 20 ---
+ 
+VII. Summary of risk assessments 
+Our teams referred to EU-speciﬁc data that extended from 1 July 2024 to 30 June 2025, and 
+considered enforcement on XIUC Terms of Service and X Rules violations (from here on ‘X Rules’ 
+or ‘Rules’)11 as well as on Article 16 DSA notices (referred to as ‘Article 16/DSA user reports’ from 
+here on) to draw consistent conclusions across the risk assessment. This data forms the basis of 
+our assessments.  
+ 
+Enforcement actions: Probability 
+To estimate probability, we looked into total enforcement actions12, both automated and manual, 
+across policy areas that aligned with the underlying assessments. 
+ 
+ 
+Fig.3: Total enforcement for XIUC Terms of Service and Rules violations 
+ 
+This allowed us to understand the volume of violative content and behaviour that existed on the 
+platform and was actioned. As the pie chart shows, 
+of enforcement action is taken 
+under the Platform Manipulation and Spam policy, indicating high volumes of inauthentic 
+accounts and spammy activity on X. Accounts suspended under this are primarily inauthentic 
+accounts and this is done to reduce inauthentic use of the platform.  
+12 Total enforcement data was calculated by taking the sum of total suspensions, total content removals, 
+and total restricted reach labelled posts for the time period of July 1, 2024 to June 30, 2025.  
+11 Whilst Adult Content and Violent Content policies, which were previously both included Sensitive Media, 
+have been separated following a policy update, for the purpose of this risk assessment their enforcement 
+data has been considered jointly. 
+20 
+
+--- PAGE 21 ---
+ 
+ 
+To get a clearer understanding of the relative volume of the other harms, we excluded the 
+Platform Manipulation and Spam ﬁgures from the data and looked into the breakdown of both 
+suspensions and post removals). 
+ 
+ 
+ 
+Fig.4: Comparison of enforcement actions for XIUC Terms of Service and Rules (excluding Platform Manipulation and Spam) 
+ 
+The above chart shows highest content removals and suspensions for Violent Speech and Child 
+Sexual Exploitation, with the strictest enforcement, i.e, suspensions, for Child Sexual Exploitation. 
+This aligns with X’s zero-tolerance policy towards this oﬀence (including suspensions for 
+accounts engaging with Child Sexual Exploitation).  
+A. Dissemination of illegal content 
+This systemic risk area considers the risk of dissemination of the following: terrorist content, 
+illegal hate speech, child sexual abuse material, and intellectual property and copyright.  
+ 
+We do not allow the use of X for any unlawful behaviour or to further illegal activities, including 
+threats or incitement of violence and terrorist content, and have a zero tolerance policy towards 
+the dissemination of Child Sexual Exploitation. As we build our enforcement approaches, we pay 
+due regard to their proportionality and eﬀectiveness in addressing these violations and provide 
+an eﬀective appeals process for users to contest our decisions.  
+ 
+21 
+
+--- PAGE 22 ---
+ 
+In comparison to Y2, the inherent and residual risks for all areas have not changed, indicating 
+that they continue to be managed risk areas. 
+ 
+Inherent risks 
+Over the last year, political, social and cultural events have had an impact on the risk of illegal 
+content being disseminated on X.  For instance, the ongoing Israel/Hamas conﬂict continues to 
+be a source of inﬂux of harmful content being disseminated across social media platforms, 
+particularly regarding  terrorist content and hate speech. 
+ 
+Further, the general uptake in use of GenAI and the development of new GenAI models has also 
+increased the likelihood of creation of potentially illegal AI-generated content, which may then be 
+disseminated on our Platform.  
+ 
+As discussed in the previous reports, there is always an inherent risk of bad actors misusing 
+platforms like X and its functionalities to disseminate illegal content. We recognise that our 
+systems are not immune to manipulation. Furthermore, features such as posting/reposting, 
+tagging, the ability to build anonymous proﬁles, expanding user networks, and live streaming may 
+be misused by actors to disseminate illegal content. 
+ 
+Controls to mitigate the risk of dissemination of illegal content 
+ 
+Policies and enforcement (Article 35(1)(b)) 
+As discussed in the previous reports, X continues to develop and implement robust policies and 
+protocols to address the dissemination of harmful and potentially illegal content online. Our 
+controls are anchored on principled policies and leverage diverse interventions to ensure that 
+our actions are reasonable, proportionate and eﬀective.  
+ 
+X Rules 
+X enforces its own rules to combat terrorist content, hate speech and unlawful discriminatory 
+content, CSAM, and copyrighted materials. These policies are enforced using a wide range of 
+measures, including content removals, account suspensions, and geo blocking of content. X's 
+enforcement of the X Rules operates independently and is supplementary to its process allowing 
+users to report content suspected of being illegal within the EU. 
+ 
+It should be noted that any AI generated content is subject to X’s Rules and we enforce our 
+policies irrespective of the source of creation or generation of such content. When it comes to 
+harmful and illegal content and behaviour, our priority is that we are able to catch it and take 
+action regardless of whether or not it has been generated using AI. The diﬀerent range of 
+enforcement measures are equally applicable to AI generated content 
+ 
+Monetisation Standards 
+User monetisation features, such as creator ads revenue sharing, are only available to X Premium 
+users. If these users violate our policies, X may take a range of enforcement actions, including 
+demonetisation or account suspension. Furthermore, X conducts sanctions screening on all 
+veriﬁed Premium users to ensure that X does not disburse payments to individuals on sanctions 
+lists. If any users are conﬁrmed to be sanctioned, X implements an indeﬁnite restriction on their 
+22 
+
+--- PAGE 23 ---
+ 
+access to all monetisation features. Posts that have a Community Note on it are demonetised, 
+ensuring that there is no revenue generated from false or misleading information. 
+ 
+Advertising Policies 
+X Ads policies prohibit the promotion of illegal products and services. We deploy proactive 
+measures to ensure that our Advertisers comply with these policies, as explained in IV. X Risk 
+Environment: Inﬂuencing Factors & Controls. 
+ 
+Tooling (Article 35(1)(c)) 
+To target harmful or illegal content, X employs multiple methods to mitigate risks of dissemination 
+of such content on the platform. For instance: 
+● We have ban evasion detection for accounts that have been suspended for violating X 
+Rules.  
+● For CSAM and accounts belonging to violent or terrorist entities, we use 
+from appearing on X’s Search 
+Autocomplete and Trending Topics. 
+● We employ machine-learning models and business logics such as 
+restricting violating content from appearing on ads.  
+ 
+Product-level controls (Article 35(1)(a)) 
+While all social media platforms are vulnerable to being misused for dissemination of illegal 
+content, we recognise that certain product functionalities may pose higher inherent risks. X has a 
+number of standing measures in place to combat this: 
+● X Live: In addition to safety detections such as media-based models for Adult Content 
+and Child Safety (detection of the presence of a minor in live videos), there are a number 
+of product-level protections in place to limit the risk of X Live being abused. These 
+features allow the owner of a live video to block anyone that posts abusive or violent 
+comments, and viewers to report abusive or violent comments allowing a reactive human 
+review to take place.  
+● Spaces: For Spaces, controls include proactive machine learning detections for toxic 
+Space titles, toxic content in transcription text, and Spaces associated with users 
+determined to be high risk, in addition to reports by speakers or listeners. Spaces 
+detected or reported are sent to manual review by content moderators to determine if 
+they contain any violative content. Hosts and co-hosts of Spaces can block or remove 
+abusive speakers from a Space.  
+● Communities: Posts in Communities are subject to our Safety post-level controls. In some 
+cases, these controls are stronger in Communities. For example, Sensitive Media posts 
+are hidden using machine learning if the Community did not correctly label themselves as 
+Adult Content or Violent/Graphic Content. Communities also have admins and 
+moderators who enforce Community rules and use moderator tools to maintain healthy 
+conversations. Furthermore, any X user, whether a member of the Community or not, can 
+report potential violations to X. 
+ 
+23 
+
+--- PAGE 24 ---
+ 
+Further illegal content controls (Article 35(1)(c)&(g)) 
+Since August 2023, X has also operated its DSA illegal content report form as well as its appeals 
+form.
+ 
+Fig.5: Comparison of enforcement actions for XIUC of DSA illegal content reports 
+ 
+ 
+Between July 2024 and June 2025, X received approximately 
+user reports though its DSA 
+illegal content report form, and actioned 
+of them, with most of the actions being 
+geo-blocking content (known as “country withheld content”) and content removals. X assesses all 
+user reports of illegal content against its own X Rules and if there is no violation of the X Rules 
+warranting removal of the content, X then assesses the content for illegality under the law(s) 
+designated by the user in their report. Designated trusted ﬂaggers in the EU, alongside X Trusted 
+Partners, are able to use our reporting channels and escalate content to us that will be reviewed 
+in a prioritised timely manner. 
+ 
+As set out in X’s latest DSA transparency report published in April 2025, , the median time to 
+resolve illegal content reports, for the period between 1 October 2024 and 31 March 2025, was 
+2.9 hours. Furthermore, in the same time period, of a total of over 335K illegal content reports 
+received, over 120K were found to be violative – approximately 35%. Following this, X received 
+only 1952 appeals to its decisions taken on illegal content, and 363 decisions were overturned. 
+As such, the decisions taken on illegal content have around a 1.62% appeal rate, and only 0.18% 
+of the decisions taken are overturned, indicating a high level of accuracy in X’s determinations. 
+ 
+The DSA transparency report also provides insights into removal orders and information requests 
+received by Member States’ authorities. Between 1 October 2024 and 31 March 2025, we 
+received 15 removal orders from Member States’ authorities in France and Spain, for unsafe 
+24 
+
+--- PAGE 25 ---
+ 
+and/or illegal products and illegal or harmful speech. The median handle time to resolve these 
+orders was 2.3 hours. With regards to information requests, we received 9K requests, with the 
+most requests concerning illegal or harmful speech (from Germany), followed by risks for public 
+security (from France). The median time to resolve these requests was 80 hours.  
+ 
+At X, government, legal, and law enforcement requests are managed through our established 
+guidelines. We provide clear procedures for law enforcement seeking account information and 
+content removal, and may not comply with requests for a variety of reasons. For detailed 
+information and to learn about requests to withhold content, please refer to our Guidelines for 
+law enforcement. 
+ 
+In addition, as noted in our Y2 report, at the onset of the Israel / Hamas conﬂict, X activated its 
+crisis protocol to address the rapidly evolving situation with the highest level of urgency. In 
+addition to our normal defences and as part of our crisis-response protocol, X has continuously 
+taken additional proactive measures to remove or label hundreds of thousands of pieces of 
+content. To date, cross safety policies, such as Violent Speech, Hateful Conduct, and Sensitive 
+Media, we have actioned over 
+pieces of violative content related to this conﬂict. For more 
+detailed information, please see Zoom-in: Israel/Hamas -  Crisis Protocol in our Y2 report. 
+ 
+Furthermore, we have created enforcement guidelines regarding how to address speciﬁc hot 
+incidents, crisis situations or newsworthy events located or applicable to the EU region. These 
+guidelines included guidance for our Hateful Conduct, Abuse and Harassment, and/or Violent 
+Content policies. Pursuant to these guidelines, we were able to quickly action against content 
+violating X Rules in response to speciﬁc events: 
+● We took action against 
+pieces of content in response to the Solingen stabbing 
+attack incident that occurred in August 2024; 
+● We took action against 
+pieces of content related to a hateful hashtag trend in Italy in 
+September 2024; 
+● We took action against 
+pieces of content related to the car ramming incident in 
+Mannheim, Germany that occurred in March 2025. 
+ 
+The following sections focus on our assessments for each risk area and provide a summary of the 
+results.  
+Dissemination of Terrorist Content 
+The inherent risk of dissemination of terrorist content on X arises from the potential for 
+individuals or groups who use the platform to disseminate terrorist and extremist propaganda, 
+recruit followers, facilitate or coordinate violent attacks, solicit funds from sympathisers, and 
+praise, support, or glorify terror attacks.  
+ 
+Due to external events and conﬂicts, such as the ongoing conﬂict in Gaza, the Solingen stabbing 
+attack and the car ramming incident in Mannheim, Germany, the inherent risk of terrorist content 
+on online platforms has remained unchanged when compared to Y2. 
+ 
+25 
+
+--- PAGE 26 ---
+ 
+Probability 
+Between June 2024 and July 2025, X suspended 
+accounts across its Violent and Hateful 
+Entities and Violent Speech policies, and removed 
+posts for the same policies. The 
+accounts suspension amount to only 
+of suspensions on the platform. While the number 
+of content removals that violate these policies comes up to 
+of the total post removals in 
+the time range, it is worth noting that not all Violent Speech removals directly correlate to 
+terrorist content. For instance, whilst under our Violent Speech policies, we would remove a 
+piece of content by which someone threatens violence against their neighbour, it would not 
+constitute terrorist content). Taking into consideration this distinction, the probability of 
+dissemination of terrorist content on the platform has been assessed to be likely. 
+ 
+Severity 
+● Scope: Acts of violence which may have been coordinated via online platforms, 
+alongside the gloriﬁcation of terror attacks, may result in psychological harm, potentially 
+inducing anxiety, fear, or panic13. Inauthentic accounts may rapidly disseminate terrorist 
+and extremist information, and artiﬁcially amplify hashtags, trends or messages that 
+align with their narratives. This leads to a very high scope of harm; 
+● Scale: Although the reach of this harm is comparatively lower when considered against 
+violations related to hate speech, user reports for Violent and Hateful Entities and 
+Violent Speech comprised 
+of user reports between July 2024 and June 2025, 
+indicating that the scale of this harm remains high; 
+● Remediability: Given that a remedy in this situation can rarely restore the individual 
+who experienced the harm to their state before the impact, this risk has been assessed 
+to be rarely remediable;  
+ 
+Based on the assessments above, the dissemination of Terrorist Content on the platform is 
+assessed to have a very high severity. 
+ 
+Inherent risk 
+Based on the probability of terrorist content existing on the platform, along with the high 
+severity, the dissemination of terrorist content on the platform is a critical inherent risk, when 
+assessed as a hypothetical scenario without considering the existing controls that reduce the 
+risk. 
+ 
+Control strength 
+In addition to the global controls targeting illegal content described above, speciﬁc controls 
+targeting this risk include the following, which have been continuously monitored and 
+improved where found necessary:  
+13 Protecting people from illegal harm online, p.27. 
+26 
+
+--- PAGE 27 ---
+ 
+● Article 35(1)(a) - Community Notes: Through Community Notes users who are 
+contributors can help provide context and warnings to other users if they identify 
+misleading information or third-party links that may be unsafe; 
+● Article 35(1)(b) - Policies & enforcement: X’s Violent and Hateful Entities, Perpetrators 
+of Violent Attacks, Violent Speech and Violent Content policies deﬁne the enforcement 
+of terrorist content. Our Perpetrators of Violent Attacks policy is implemented following 
+escalations; 
+● Article 35(1)(c) - Reporting of illegal content in the EU: Users in the EU can report 
+posts through a separate DSA report form accessible to all EU users, not just registered 
+platform users. These reporting channels assist us in combatting content that violates 
+X’s Rules or is illegal in the EU;  
+● Article 35(1)(c) - Proactive moderation14: over the last year, X started using automated 
+tools to enforce against Violent and Hateful Entities, based on 
+; 
+● Article 35(1)(f) - Proactive monitoring: The number of violent entities that are 
+proactively monitored has increased;  
+● Article 35(1)(f) - Crisis response: Our crisis response protocol is led by our Strategic 
+Response Team, which has protocols for operating under a structured incident 
+prioritisation plan and crisis assessment framework;  
+● Article 35(1)(f) - Global Internet Forum to Counter Terrorism (GIFCT): Through GIFCT, 
+X is able to collaborate with industry to identify and resolve challenges, share trends 
+and analysis, hear from civil society about their concerns and engage with experts from 
+academia and governments; 
+● Article 35(1)(f) - Christchurch Call: X is a signatory of the Christchurch Call, and 
+continues to collaborate with governments and civil society to fulﬁl the commitments 
+made in 2019 and engages directly with the Christchurch Call’s crisis protocol; 
+● Article 35(1)(f) - Screening prior to monetisation:  X screens all veriﬁed Premium users 
+enrolled in the revenue sharing program, against lists of sanctioned entities, to ensure 
+that X does not disburse payments to individuals on sanctions lists. If any users are 
+conﬁrmed to be sanctioned, X implements an indeﬁnite restriction on their access to all 
+monetisation features.  
+ 
+Overall, the controls for this risk are assessed to be deﬁned. The measures are formalised, 
+documented, and repeatable. Quality assurance frameworks are being implemented and 
+processes tend to be more proactive than reactive. They are well characterised and 
+understood across all organisation verticals.  
+ 
+Tier 1 priority 
+Due to the critical inherent risk of this area, which is mitigated by controls of a deﬁned nature, 
+the residual risk of the dissemination of terrorist content remains a high risk item, making it a 
+Tier 1 priority. While the control measures are robust, the nature of the risk itself requires 
+14 Whilst there can be an overlap between X’s Rules related to Violent and Hateful Entities and the 
+deﬁnition of illegal terrorist content, our automated content moderation tools enforce exclusively against 
+our X Rules. 
+27 
+
+--- PAGE 28 ---
+ 
+vigilance. We will continue to evaluate these risks and our controls as they may continue to 
+evolve. Our eﬀorts to continue addressing residual risk are detailed in VIII. Considerations for 
+further mitigations. 
+Dissemination of Illegal Hate Speech 
+Given that X is a public platform, we are sensitive to the inherent risks that hate speech can pose 
+both at an individual and a societal level. Hate speech is often targeted towards people based on 
+their protected characteristics, and can manifest on online platforms in multiple ways, including 
+dehumanising speech, calls for discrimination, exclusionary speech, slurs, tropes, and hateful 
+stereotypes, and celebrating or glorifying hate crimes.  
+ 
+Features such as Spaces and Communities, anonymous proﬁles, direct messaging, and user 
+tagging; as well as external events can increase the inherent risk of hate speech on X.  
+ 
+Probability 
+Between June 2024 and July 2025, X suspended 
+accounts under its Abuse and 
+Harassment, Hateful Conduct and Violent Speech policies and removed 
+posts for the 
+same. Further, in the same time period, X took 
+actions for Illegal or Harmful Speech, 
+following DSA user reports. This is the category with the highest enforcement rate within the 
+illegal content reporting workﬂow. As a result, we have determined that the probability of 
+dissemination of illegal hate speech content on the platform is almost certain.  
+ 
+Severity 
+● Scope: Acts of hate speech may lead to targeted abuse, harassment and hate speech   
+based on protected characteristics. While there is some potential for this to result in 
+psychological harm, research shows mixed results when trying to identify the 
+correlation between online hateful language and speciﬁc oﬄine crimes.15 Overall scope 
+is considered to be moderate; 
+● Scale: User reports for Hateful Conduct, Abuse and Harassment, and Violent Speech 
+together resulted in almost 
+of user reports between July 2024 and June 2025, 
+indicating the wide reach of this harm. In the same period, X received 
+user reports 
+for Illegal or Harmful Speech, which corresponds to 
+of all DSA reports, and the 
+highest volume of user reports within the DSA categories. Hence, the scale of this harm 
+is very high;  
+● Remediability: If illegal hate speech is disseminated, the platform’s redress 
+mechanisms, such as suspending accounts and removing posts, can curb the 
+dissemination. However, users who witness such illegal hate speech, especially those 
+belonging to the targeted group, may experience some psychological distress. Despite 
+15 Cahill, M, Migacheve, K, Taylor, J, Williams, M, Burnap, P, Javed, A, Liu, H, Lu, H. and Sutherland, A, 2019. 
+Understanding online hate speech as a motivator and predictor of crime 
+28 
+
+--- PAGE 29 ---
+ 
+this, platform action may mitigate most of the harm done by reducing the presence of 
+the content. Therefore, remediability is considered to be likely remediable. 
+ 
+Considering the assessments above, the severity of illegal hate speech is high. 
+ 
+Inherent risk 
+Based on the probability and severity of this risk, the dissemination of illegal hate speech on 
+the platform is assessed to be a critical inherent risk, when assessed as a hypothetical scenario 
+without considering the existing controls that reduce the risk. 
+ 
+Control strength 
+In addition to the global controls targeting illegal content described above, speciﬁc controls 
+targeting this risk include: 
+● Article 35(1)(b) - Policies & enforcement: X’s Abuse and Harassment, Hateful Conduct, 
+and Violent Speech policies are used to enforce on instances of harmful speech on the 
+platform, and illegal hate speech is enforced upon following illegal content EU user 
+reports; 
+● Article 35(1)(c) - Proactive moderation for violative speech16: X’s automated content 
+detection tools for X Rules violations can act on both text and media, and those 
+detections may or may not overlap with illegal hate speech laws in respective EU 
+member state countries. We use combinations of natural language processing models, 
+image processing models, and other sophisticated machine learning methods, as well 
+as heuristic-based rules, to detect potentially X Rules violating content; 
+● Article 35(1)(c) - Training: We actively provide ongoing training support and mandatory 
+refresher requirements for our frontline moderators to educate them about diﬀerent 
+types of hate speech and how they may manifest on X; 
+● Article 35(1)(c) - Understanding Context: Due to the fact that “hate speech” is very 
+contextual and language-based, X hires content moderators with a variety of language 
+skills to provide a comprehensive and thorough review of probable hate speech 
+content that is reported from our users. Teams also maintain a live resource of 
+non-English hate speech related terms and slurs in various European languages; 
+● Article 35(1)(c) - Reporting of illegal content in the EU: Users in the EU can report 
+posts as illegal hate speech through a separate DSA report form accessible to all EU 
+users, not just registered platform users. These reporting channels assist us in 
+combatting content that violates X’s Rules or is illegal in the EU.  
+ 
+Over the last year, further controls have been implemented, in alignment with Article 35, that 
+target this risk: 
+● Article 35(1)(c) - Improving moderation and tooling: On an ongoing basis, we add new 
+slurs, harmful terms, and phrases to our operational handbook and proactive heuristics 
+16 Whilst there can be an overlap between X’s Rules related to harmful or hateful speech and the deﬁnition 
+of illegal hate speech, our automated content moderation tools enforce exclusively against our X Rules.  
+29 
+
+--- PAGE 30 ---
+ 
+to ensure we are capturing the evolving landscape and use of language to target 
+members of protected categories; 
+● Article 35(1)(h) - Stakeholder engagement: X remains an industry member of the EU 
+Code of Conduct on Countering Illegal Hate Speech and is signed up to the new Code 
+of Conduct +, which became a voluntary code of conduct under DSA Article 45 on 20 
+January 2025. X is also an industry member of  the Online Hate Observatory in France. 
+Further, over the past year, X has participated in multiple engagements and 
+collaborated with various stakeholders including INACH, Le CRIF, Search for Common 
+Ground, OECD and has provided ads credits to the INACH and OECD. Most notably, as 
+part of the Code of Conduct on illegal Hate Speech, X attended the European 
+Commission’s 1st annual convening, and provided a training session to candidate 
+Monitoring Reporters on DSA illegal content reporting, and discussed with them X's 
+safety approach, trends, best practices, reporting mechanisms, and a Q&A on illegal 
+hate speech online. 
+ 
+Overall, the control suite is managed, as the control methods are repeatable and are operating 
+eﬀectively. Policies and guidelines are well deﬁned, formalised and regularly managed. We 
+provide clear guidelines to our enforcement teams and are constantly updating our policies 
+and guidelines to reﬂect changes in trends. Processes are proactive, where possible.  
+ 
+Tier 2 priority 
+Due to the critical inherent risk of this area, which is mitigated by controls of a managed nature, 
+the residual risk of the dissemination of illegal hate speech content is a medium risk item, 
+making it a Tier 2 priority. We continue to evaluate these risks and evolve our controls. Our 
+eﬀorts to address residual risk are detailed in VII. Considerations for further mitigations. 
+Dissemination of Child Sexual Abuse Material (CSAM) 
+CSAM is an ever-evolving issue and can manifest in a myriad of ways online. All users, but 
+especially children, may be impacted by the production, distribution and consumption of CSAM, 
+or they may be groomed for sexual exploitation. It is also possible for a minor to be coerced or 
+directed to produce self-generated CSAM or indecent imagery. Features such as anonymous 
+proﬁles, direct messaging and encrypted messaging can increase the likelihood of this risk 
+manifesting on X. Inauthentic accounts create an additional vector of harm through CSAM spam 
+that either redirects to oﬀ-platform content or uses CSAM terms/media to get users to click links 
+or gain followers.  
+ 
+Although the general uptake in use of AI tools and deepfakes, and the development of new 
+GenAI models, may heighten the risks of dissemination of content that may constitute CSAM, 
+over the last year, there has been no particular incident or external circumstance that has 
+changed the risk proﬁle for CSAM. X enforces on CSAM, including AI generated CSAM, under its 
+Child Sexual Exploitation policy, and maintains a zero tolerance policy towards CSAM content, 
+including sexually exploitative content, sexual solicitation, sex traﬃcking, and sexual child abuse.  
+ 
+30 
+
+--- PAGE 31 ---
+ 
+Probability 
+CSAM is a highly adversarial area where bad actors have strong monetary incentives and are 
+constantly probing our defences to try and redirect traﬃc oﬀ-site, or more rarely, posting 
+content directly on X. Between July 2024 and June 2025, X suspended 
+ accounts 
+violating our Child Sexual Exploitation policy, such as by engaging with such content, and 
+removed 
+posts for the same policy. As this area considers both the risk of grooming as 
+well as of child sexual abuse, the probability ranges from likely to almost certain.  
+ 
+Severity 
+● Scope: The exploitation of minors coordinated through online platforms can cause 
+severe physical and psychological harm. Additionally, sharing such content and 
+enabling contact between perpetrators and victims can lead to psychological trauma 
+and retraumatisation. This content can also impact adults who view the content. This 
+leads to a very high scope of harm from this risk on the platform;  
+● Scale: The reach of this harm is comparatively lower when considered against other 
+types of violations, indicated by the number of user reports for Child Sexual Exploitation 
+of all user reports). Therefore, this is assessed to have a moderate reach; 
+● Remediability: Since it is rarely possible to restore a minor's mental and physical 
+well-being after the harm has taken place, this risk is considered not remediable. 
+ 
+Based on the assessments above, the severity of CSAM content is high. 
+ 
+Inherent risk 
+Based on the probability and severity assessments the dissemination of CSAM on the platform 
+is assessed to be a high inherent risk, when assessed as a hypothetical scenario without 
+considering the existing controls that reduce the risk. 
+ 
+Control strength 
+In addition to the global controls targeting illegal content described above, speciﬁc controls 
+targeting this risk include: 
+● Article 35(1)(b) - Policies & Enforcement: X’s Child Safety policy captures its 
+enforcement on Child Sexual Exploitation, which may include real media, text, 
+illustrated, or computer-generated media - including AI generated media. In the majority 
+of cases, users are immediately and permanently suspended; 
+● Article 35(1)(c) - Reporting of illegal content in the EU: Users in the EU can report 
+posts through a separate DSA report form accessible to all EU users, not just registered 
+platform users. These reporting channels assist us in combatting content that violates 
+X’s Rules or is illegal in the EU; 
+● Article 35(1)(f) - Hash-sharing: Content surfacing for human review includes leveraging 
+the hashes provided by NCMEC and industry partners. We scan media uploaded to X 
+31 
+
+--- PAGE 32 ---
+ 
+for matches to hashes of known CSAM sourced from NGOs, law enforcement and other 
+platforms. Users posting known content are suspended and reported to NCMEC; 
+● Article 35(1)(j) - PhotoDNA and internal proprietary tools: A combination of 
+technology solutions are used to surface accounts violating our Rules on Child Sexual 
+Exploitation (which includes CSAM);  
+● Article 35(1)(j) - Reporting to NCMEC: We continue to report accounts to NCMEC when 
+appropriate; 
+● Article 35(1)(j) - Media Risk Scanning: 
+as well as ﬁlter false positive hash matches. 
+identiﬁes, based on the 
+. This allows 
+our platform to identify, remove and report child sexual abuse material at scale; 
+● Article 35(1)(j) - Language coverage: Our media detection is language agnostic, which 
+minimises this risk when considering CSA media;  
+● Article 35(1)(j) - Restricted high-risk terms: X maintains a list of related keywords and 
+phrases that are blocked from Trending and/or are blocked entirely from search results. 
+We have since added more than 
+CSA keywords and phrases;  
+● Article 35(1)(j) - Controls in Direct Messages17: Content moderators are instructed to 
+review Direct Messages whenever there are signs of potential Child Sexual Exploitation 
+violations happening in Direct Messages (such as information from law enforcement or 
+user proﬁle signals) and media shared in Direct Messages is proactively scanned for 
+matches against known CSAM databases. 
+ 
+Over the last year, further controls have been implemented and existing controls improved 
+upon, in alignment with Article 35, that target this risk: 
+● Article 35(1)(f) - Proactive detection: Continuous improvements to X’s hash-matching 
+system to register new hashes for scalable automated enforcement This allows us to 
+take down content that has been detected immediately without waiting for it to be 
+shared in hash libraries provided by NCMEC and industry partners; 
+● Article 35(1)(c) - Reporting of Direct Messages: Enhancements to the reporting ﬂow of 
+Direct Messages enable users to more clearly and intuitively report certain child safety 
+issues that may arise speciﬁcally in Direct Messages, to enhance reactive enforcement 
+and proactive investigations via clearer signals; 
+● Article 35(1)(c) - Improvements to overall CSAM detection and enforcement: 
+Continuous improvements to X’s CSAM detection and enforcement, including the use 
+of 
+the cross-platform signal-sharing program launched by 
+the 
+to combat online child sexual exploitation and abuse - for account 
+investigations and training of additional agents for proactive keyword and media 
+sweeps.  
+ 
+Overall, the controls for this risk are assessed to be managed. Our measures are well deﬁned, 
+formalised, and regularly managed, with repeatable quality assurance in place. There is an 
+17 This is not applicable to encrypted messages. 
+32 
+
+--- PAGE 33 ---
+ 
+established process for integrating feedback to mitigate process deﬁciencies, and processes 
+are proactive, where possible, for all forms of content and behaviour.  
+ 
+Tier 3 priority 
+Due to the high inherent risk of this area, which is mitigated by controls of a managed nature, 
+the residual risk of the dissemination of CSAM is a low risk item, making it a Tier 3 priority. 
+Nevertheless, we continue to improve our controls to protect minors and minimise harm done 
+within the platform, especially since these bad actors are actively adversarial and constantly 
+shift their behaviours. Our eﬀorts to continue to address residual risk are detailed in VII. 
+Considerations for further mitigations.  
+Dissemination of IP & Copyright infringing content 
+X’s Terms of Service explicitly require that users agree not to post content that is subject to 
+copyright or other proprietary rights unless they have the right holder's permission or are 
+otherwise legally entitled to share the content. However, users may - in violation of our policies - 
+share content on our services without the appropriate legal permissions.  
+ 
+The general uptake in use of AI tools, and the development of new GenAI models, may increase 
+the likelihood of users creating content that may resemble existing works and may incorporate 
+the intellectual property rights of creators, including, for example,copyright rights, which may then 
+be disseminated on our Platform.  
+ 
+Probability 
+Between July 2024 and June 2025, X suspended 
+accounts and removed 
+posts for 
+intellectual property infringements. Although this is a small in scale compared to other 
+violations, it is important to note that the features of the platforms (posts, long form posts, 
+media sharing, and long video sharing for X premium users), mean that uploading of IP content 
+is a risk that is likely to occur regularly, making the probability possible. 
+ 
+Severity 
+● Scope: Intellectual property infringements result in remediable economic harm and do 
+not necessarily target vulnerable groups, making the scope of such harm low; 
+● Scale: Between July 2024 and June 2025, X received 
+reports for intellectual 
+property infringements Further, this harm primarily impacts the poster and certain rights 
+owners. As such, the scale is assessed to be low; 
+● Remediability: Since the content can be removed and X can take appropriate actions 
+to restore intellectual property rights to the owners, it is likely that owners’ rights can be 
+restored before the infringement expands. Therefore, this risk is considered to be likely 
+remediable. 
+● Based on the assessments above, the severity of this harm is assessed to be low.  
+33 
+
+--- PAGE 34 ---
+ 
+ 
+Inherent risk 
+Based on the probability and severity of this harm, the inherent risk of disseminating content 
+infringing on intellectual property rights, including, for example, copyright, is assessed to be a 
+low inherent risk, when assessed as a hypothetical scenario without considering the existing 
+controls that reduce the risk.  
+ 
+Control strength 
+In addition to the global controls targeting illegal content described above, speciﬁc controls 
+targeting this risk include: 
+● Article 35(1)(b) - Diligent enforcement: We ensure diligent and consistent enforcement 
+of Copyright and Trademark policies to apply to content on the platform. If an X agent 
+needs additional information when reviewing a case, they will send a message to the 
+report(er) asking for more information, thereby ensuring that the agent has all relevant 
+data points when reviewing the report and committing a ﬁnal action on the case. 
+● Article 35(1)(b) - Repeat Infringer: The Repeat Infringer sub-policy under X’s Copyright 
+policy takes valid retractions and counter reports into account; 
+● Article 35(1)(b) - Weekly policy enforcement calibration: The Copyright agent and 
+Copyright legal teams meet on a weekly basis to review examples of the previous 
+week's cases for noticeable trends, discuss unique cases to ensure a standardised 
+process of review/action, and potential policy updates; 
+● Article 35(1)(c) - Notice-and-takedown process: X has a notice-and-takedown process 
+for copyright issues that is actively enforced for both report(er)s and the report(ed); 
+● Article 35(1)(c) - Prioritised reports: 
+● Article 35 (1)(c) - Escalations: X has built out an internal escalation process that is 
+based on speciﬁc variables of the user and the content being reported, to enable 
+additional review of content ﬂagged as violative that may warrant more added risk; 
+● Article 35 (1)(c) - Preparation for risk events: X maintains a revolving up-to-date 
+calendar of future popular sporting/TV events to ensure suﬃcient agent coverage and 
+support when applicable (i.e. additional agents during the peak hours of the event) in 
+anticipation of potential spikes in copyright infringement caseload;  
+● Article 35(1)(f) - Expert consultations: X has copyright and trademark policy experts 
+responsible for identifying abusers and making recommendations regarding trends of 
+content being reported and user behaviour, in addition to having legal guidance and 
+consultations when applicable. 
+ 
+Over the past year, the above controls have been continuously monitored and managed to 
+ensure that the risk continues to be eﬀectively mitigated. Overall, the controls for this risk are 
+34 
+
+--- PAGE 35 ---
+ 
+assessed to be deﬁned. Mitigation measures are suﬃciently deﬁned, documented, and 
+regularly managed. There is a set process for integrating feedback to mitigate process 
+deﬁciencies.  
+ 
+Tier 3 priority 
+Due to the low inherent risk of this area, which is mitigated by controls of a deﬁned nature, the 
+residual risk of the dissemination of IP, including, for example, copyright infringements remains 
+a low risk item, making it a Tier 3 priority. The control measures are robust, however we 
+continue to evaluate and improve them to ensure their continued eﬀectiveness given modern 
+trends, patterns, and user behaviour. Our eﬀorts to continue to address residual risk are 
+detailed in VII. Considerations for further mitigations. 
+B. Exercise of fundamental rights 
+This section considers the risk of negative eﬀects to the exercise of the following fundamental 
+rights: freedom of expression, consumer protection, protection of minors, personal data, and 
+other fundamental rights. The assessment of fundamental rights considers the rest of the rights 
+enshrined in the Charter, paying special consideration to the right to life, human dignity, and 
+equality, right to liberty and security of a person, right to non-discrimination, and freedom of 
+peaceful assembly and association. 
+ 
+We believe that X is a platform where users can express their opinions and ideas freely without 
+fear of censorship. Simultaneously, it is our shared responsibility to ensure the safety of our users 
+from content that violates our Rules. Therefore, as we develop our enforcement strategies, we 
+strive to balance the protection and freedom of our users. 
+ 
+In comparison to Y2, the inherent risks and residual risks for this systemic risk area have not 
+changed, indicating that this continues to be a managed risk area. 
+ 
+Inherent risks 
+As a digital public town square, users come to the platform everyday to discuss and engage in 
+conversation. However, there is always an inherent risk, on X as with other platforms, that actors 
+or users can intentionally or unintentionally infringe on other individuals’ fundamental rights. 
+Although X as a platform is not directed to minors, minors over the age of 13 are allowed on the 
+service and there remains an inherent risk that they may be exposed to harmful content. Noting 
+that minors are more vulnerable than adults, features such as DMs, user network expansion 
+recommendations, a recommender feed and anonymous proﬁles may act to exacerbate certain 
+risks. For more information on the inherent risk to fundamental rights, please refer to our Y1 
+report. 
+ 
+35 
+
+--- PAGE 36 ---
+ 
+Controls to mitigate the risk to fundamental rights 
+ 
+Policies & enforcement (Article 35(1)(b)) 
+X enforces on a range of violative content, which spans across content that could hinder another 
+user’s free expression (such as abuse-related content); harm consumers (such as the selling of 
+drugs or ﬁrearms on the platform); suicide or self harm related content; as well as content and 
+conduct that could harm minors. With regards to personal data, X has robust internal policies to 
+ensure that user data is protected, in compliance with the EU GDPR.  
+ 
+These policies are enforced using a wide range of measures, including content labelling, 
+restrictions, removals, and account suspensions for severe violations or repeat infringements. We 
+have invested in developing a broader range of remediations, with a particular focus on 
+education, rehabilitation and deterrence through implementing the freedom of speech not reach 
+approach - our enforcement philosophy which means, where appropriate, restricting the reach of 
+posts that violate our policies by making the content less discoverable - using transparent 
+restricted reach labels.  
+ 
+Expanding our enforcement options to include this restricted reach labelling has allowed us to 
+make progress in balancing the safety of users while protecting freedom of speech and being 
+transparent in our enforcement actions. We strive to strike this balance by continuing to remove 
+posts that harass, abuse or share hateful content directed towards speciﬁc individuals and 
+protected groups, as we believe such targeted harassment violates individual fundamental 
+freedoms. Data from July 2024 to June 2025 shows that of the posts that received a restricted 
+reach label, only approximately 2% were appealed and only 1% of these appeals were 
+overturned, indicating that approximately 99% of these labels were correctly applied. We 
+continue to work towards improving the accuracy of our labelling, and communicate to users 
+when such labels are applied for X Rules violations to ensure that they can seek redress 
+eﬀectively.   
+ 
+Aligned with the DSA, we value diligent, objective, proportionate and reasonable procedures, 
+oﬀering users the right to appeal content moderation decisions. Our amnesty policy occasionally 
+reinstates accounts suspended for a speciﬁc subset of low-severity violations (e.g., we would 
+never provide amnesty for accounts suspended for Child Sexual Exploitation), balancing user 
+safety with freedom of expression. This aligns with the DSA’s focus on avoiding unnecessary 
+service restrictions and considering the impact on freedom of expression and information when 
+making enforcement decisions. Moreover, requests from governments and law enforcement 
+authorities are reviewed for compliance with international human rights and legal standards. 
+ 
+Product-level controls (Article 35(1)(a)) 
+At a product level, X provides a suite of tools designed to help our users control what they see on 
+X and what others can see about them on X, so that they can express themselves on X with 
+conﬁdence. More information on how users can control their experience on X can be found here 
+and on our safety and security tools can be found here.  
+ 
+36 
+
+--- PAGE 37 ---
+ 
+Controls for minors (Article 35(1)(j)) 
+We prohibit content jeopardising minors' safety. We use content labels and interstitials to 
+minimise exposure to sensitive content. We have also implemented age-gating mechanisms and 
+age-appropriate reporting channels for underage users. 
+ 
+For further information on our controls for this systemic risk, please refer to our Y1 report. The 
+following sections provide insight into our assessments for each risk area related to fundamental 
+rights and provide a summary of the results.  
+Freedom of expression 
+Abuse and harassment, hateful conduct, violent speech and privacy violations can result in risks 
+to freedom of expression, through harms such as censorship resulting from enforcement of 
+platform policies as well as self-censorship from users who experience abuse and harassment on 
+the platform. Further, inauthentic manipulation of information by government and non-state actors 
+with the intention to control the information space, oﬀ-platform coordination to boost 
+engagement and manipulate organic trends, as well as instances of mass reporting with the 
+intention to trigger disproportionate enforcement can increase this risk.  
+ 
+Probability 
+Between July 2024 and June 2025, X suspended 
+accounts for violations related to Abuse 
+and Harassment, Hateful Conduct, and Violent Content policies, accounting for 
+of all 
+suspensions. Additionally, X removed 
+posts for the same violations, representing 
+of 
+all removed posts. Although not all of these actions directly relate to freedom of expression, 
+they may be understood as oﬀences that could result in self-censorship or other kinds of 
+suppression of speech. Consequently, the probability of this harm has been deemed almost 
+certain. 
+ 
+Severity 
+● Scope: The scope is considered moderate as there is no clear risk of physical and/or 
+psychological harm. However, this harm may impact vulnerable groups;  
+● Scale: Over the past years, X has made changes to its enforcement policies to ensure 
+that mitigations are proportionate and that X is not unnecessarily suspending accounts. 
+Between July 2024 and June 2025, excluding Child Sexual Exploitation and Platform 
+Manipulation and Spam related violations18, account suspensions accounted for 
+approximately 
+of all enforcement actions, and post removals accounted for 
+approximately 
+of all enforcement actions. The reach of harms associated with 
+freedom of expression, especially stemming from X as a service itself, is thus assessed 
+18 For CSAM, given the severity of the violation and X’s zero tolerance policy, suspensions are used. For 
+Platform Manipulation and Spam, given that it is a behaviour related violation rather than a content related 
+violation, suspensions are used. Platform Manipulation and Spam suspensions are mainly directed at 
+inauthentic accounts. As such, these two policies were excluded from the calculation. 
+37 
+
+--- PAGE 38 ---
+ 
+to be low, notably when considering suspensions. This is because in the majority of 
+cases, users can remain on the platform and can thus exercise their right to free 
+expression;  
+● Remediability: All enforcement actions are appealable, with users having access to X 
+Rules appeals tool and a dedicated DSA appeal form for EU users. Further, content, 
+DMs, and ads are reportable in cases where such user-generated content may impact 
+another user’s freedom of expression. As such, this risk is considered remediable; 
+ 
+Based on the assessments above, the risk for freedom of expression on the platform is 
+assessed to have a low severity.  
+ 
+Inherent risk 
+Even though the probability of the risk is almost certain, this is oﬀset by a low severity of harm. 
+As such, the inherent risk is assessed to be a medium risk, when assessed as a hypothetical 
+scenario without considering the existing controls that reduce the risk.  
+ 
+Control strength 
+In addition to the global controls to protect fundamental rights described above, speciﬁc 
+controls targeting this risk include: 
+● Article 35(1)(a) - Anonymity: X allows anonymity and we consider the right to 
+anonymity not just a part of the right to privacy, but an inherent part of the right to 
+freedom of expression. The ability to create anonymous or pseudonymous accounts 
+provides a sense of safety and security to people who may otherwise be afraid to 
+speak truth to power, or challenge the status quo (e.g., whistle-blowers, dissidents, 
+members of marginalised or at-risk communities, activists etc.); 
+● Article 35(1)(c) - Reporting X Rule violations: If abusive behaviour or harassment 
+happens, X makes it easy for users to report such instances; 
+● Article 35(1)(c) - Appeals. Users can submit an appeal if they believe that an incorrect 
+enforcement action has been taken against their account. If the appeal is successful, 
+we will reverse the decision where possible. 
+● Article 35(1)(c) - Reporting illegal content in the EU: EU users can also report content 
+that violates laws in designated EU countries, or across the entire EU. These reports 
+may lead to an account or an account's content being reviewed by content moderators. 
+There is a risk that users may seek to silence other users by repeatedly reporting their 
+content for violating EU laws, though we do not see this arising in practice. Any harm to 
+a user from mass reporting of their content would also have to coincide with a human 
+making a moderation mistake or displaying personal bias. 
+● Article 35(1)(i) - Improved transparency: We aim to provide meaningful transparency 
+on our enforcement policies and actions, including through notice to our users on our 
+enforcement actions, when and how policies are updated through our Help Centre 
+articles and @Safety handle, how potential violations can be reported and reviewed, 
+when enforcement actions happen, and pathways for user appeals. We produce global 
+transparency reports, alongside biannual DSA transparency reports, that cover a wide 
+38 
+
+--- PAGE 39 ---
+ 
+range of metrics. We do this so that our stakeholders can understand how X’s 
+commitment to safety has evolved over time and to shine a light on the areas where 
+diﬀerent governmental agencies may be infringing on users rights to free expression.  
+● Article 35(1)(a) - Community Notes: Through Community Notes users who are 
+contributors can help provide context and warnings to other users if they identify 
+misleading information or third-party links that may be unsafe. 
+● Article 35(1)(c) - Proportionate enforcement: Restricted reach labels (under our 
+freedom of speech not reach enforcement philosophy) can now be applied by content 
+moderators following user reports. This allows for more proportionate enforcement 
+action on user reports as well as more consistent application. X users have the right to 
+express their opinions and ideas without fear of censorship. 
+ 
+Over the past year, the above controls have been continuously monitored and managed to 
+ensure that the risk continues to be eﬀectively mitigated. Overall, the controls for this are 
+assessed to be managed. Our policies and enforcement protocols have been created in a 
+manner that prioritises protecting physical safety as the most important consideration. We 
+strive to strike an appropriate balance between safeguarding privacy and enabling free 
+expression. The measures are well deﬁned, documented, and regularly managed. There is an 
+established process for integrating feedback to mitigate process deﬁciencies, and processes 
+are proactive, where possible.  
+ 
+Tier 3 priority 
+Due to the medium inherent risk of this area, which is mitigated by controls of a managed 
+nature, the residual risk to freedom of expression is a low risk item, making it a Tier 3 priority. 
+However, we continuously evaluate the situation to adapt to changing risks. 
+Consumer protection 
+Risks to consumer protection can stem from the sale of illegal goods and services, counterfeits 
+and brand impersonations, ﬁnancial scams and deceptive, misleading or harmful ads. Illegal 
+goods and services can range from sales of drugs and ﬁrearms, to sexual solicitation. Certain 
+features such as anonymity, the potential to reach or connect with wide audiences, direct 
+messaging and Communities, can be leveraged by bad actors to increase this risk. Given that bad 
+actors in this space are engaged in this behaviour with intent, tools, tactics, and given that 
+procedures can change at any time, X’s external facing policies are potentially susceptible to 
+being intentionally circumvented.  
+ 
+Over the last year, there have been no particular instances that have changed the risk proﬁle for 
+this section; following last year’s approach, the risks stemming from sale of illegal goods and 
+services have also been considered under consumer protection.  
+ 
+Probability 
+Between July 2024 and June 2025, X removed 
+posts for violations of its Illegal or Certain 
+39 
+
+--- PAGE 40 ---
+ 
+Regulated Goods or Services policy. This amounts to 
+of total post removals. It also 
+actioned 
+illegal content reports of Unsafe and Illegal Products, primarily via geo-blocking, 
+amounting to 
+of the total action taken following illegal content reports. Although 
+enforcement actions against counterfeit goods and ﬁnancial scams are routinely conducted, 
+the tactics used by bad actors on X continuously change. Therefore, we see the probability of 
+this risk arising on the platform as likely to almost certain. 
+ 
+Severity 
+● Scope: The scope of harm ranges from low to very high based on the various sub-risks. 
+For example, while fraud and ﬁnancial service oﬀences may tend to only result in 
+economic harm, the sale of drugs and ﬁrearms, if successful, has the potential for 
+physical and/or psychological harm;  
+● Scale: Between July 2024 and June 2025, X received over 
+reports for Scams and 
+Fraud and Unsafe and Illegal Products, under its DSA illegal reporting form, which 
+amounts to 
+of total reports received. As such, the scale of harm ranges from low to 
+moderate;  
+● Remediability: It is possible that enforcement may help to restore the person to the 
+state before the impact, especially if enforcement takes place before a sale/solicitation 
+happens. Compensation in many cases will be capable of restoring the user to the state 
+before the impact, though we assume that paid compensation is not possible in a large 
+proportion of cases. As such, remediability for this harm ranges from possibly 
+remediable to likely remediable. 
+ 
+Based on the assessments above, the severity of this ranges from low severity to high severity.  
+ 
+Inherent risk 
+Based on probability and the range of severity of this harm, which is averaged, the inherent risk 
+to consumer protection is calculated to be a high inherent risk, when assessed as a 
+hypothetical scenario without considering the existing controls that reduce the risk.  
+ 
+Control strength 
+In addition to the global controls to protect fundamental rights described above, speciﬁc 
+controls targeting this risk include: 
+● Article 35(1)(e) - Misleading ads: The X Ads policies prohibit deceptive and fraudulent 
+content in ads. When advertisers opt to promote their content using X Ads on the 
+platform, their accounts and content undergo a review process to ensure quality and 
+safety standards. We utilise a combination of machine learning algorithms and human 
+reviews to verify that advertisers adhere to our advertising policies; 
+● Article 35(1)(c) - Proactive and reactive moderation on ads: X’s Ads policies are 
+enforced both proactively and reactively by human reviewers who conduct proactive 
+sweeps for violative content, review potentially violative content ﬂagged by automated 
+40 
+
+--- PAGE 41 ---
+ 
+systems, and assess user and Article 16 reports; 
+● Article 35(1)(c) - Market-speciﬁc language resources for enforcements: For 
+language-related issues that come up during responses to reported content, content 
+moderators have guidelines they can follow to provide answers in line with linguistic 
+and cultural standards and norms; 
+● Article 35(1)(a) - Consumer protection features: X has features that aim to protect 
+users from harm, such as authenticity challenges; 
+● Article 35(1)(c) - Restricted reach, rate limiting and unsafe URL detection: These 
+features work to reduce the impact of misleading activity, including malicious URLs, on 
+the platform by reducing impressions and limiting user exposure to such content; 
+● Article 35(1)(c) - Reporting mechanisms for ads: Users can report ads for deceptive 
+and fraudulent content and illegal products and services through in-app reporting or X 
+Ads web form; 
+● Article 35(1)(c) - Reporting of illegal content in the EU: Users in the EU can report 
+posts through a separate DSA report form accessible to all EU users, not just registered 
+platform users. These reporting channels assist us in combating content that violates 
+X’s Rules or is illegal in the EU; 
+● Article 35(1)(c) - Country-withheld content: Following an DSA user report in the EU, if 
+the report If we receive is not a violation of our Rules but is illegal in a certain 
+jurisdiction, the content may be withheld in the relevant jurisdiction, limiting its reach; 
+● Article 35(1)(a) - Community Notes: Through Community Notes, users who are 
+contributors can help provide context and warnings to other users if they identify 
+misleading information or third-party links that may be unsafe, including those that may 
+attempt to scam users. For information on this , refer to Zoom in: Community Notes in 
+the Y2 report; 
+● Article 35(1)(f) - Interdepartmental cooperations: Safety has established a cooperation 
+with the Global Content Partnerships team (X team that acts as consultants for major 
+publishers on the platform) to initiate tickets when high proﬁle events that will likely 
+include digital counterfeit campaigns are coming up; 
+● Article 35(1)(c) - Reporting mechanism for Illegal and Regulated Behaviour: X began 
+to oﬀer reporting functionality to allow users to report all forms of Illegal and Regulated 
+Behaviour violations.  
+ 
+Overall, the strength of the controls for this risk are assessed to be managed. For counterfeit 
+and ﬁnancial scams violations, there are functioning enforcement capabilities, with well deﬁned 
+and documented policies. Additionally, there are avenues to escalate edge cases and adjust 
+training materials and policies based on those escalations. There is an established process for 
+integrating feedback. Based on operations feedback, how to action the selling of counterfeit 
+currencies was included in training materials as being a likely scenario to take place on the 
+platform. 
+ 
+Tier 3 priority 
+Due to the high inherent risk of this area, which is mitigated by controls of a managed nature, 
+the residual risk to consumer protection is a low risk item, making it a Tier 3 priority. Consumer 
+41 
+
+--- PAGE 42 ---
+ 
+protection necessitates constant supervision and adaptable measures due to the evolving 
+nature of the oﬀence. Our ongoing eﬀorts to address the residual risk are outlined in VII. 
+Considerations for further mitigations. 
+Protection of minors  
+X is not a service that is directed primarily to children. According to our Terms of Service, an 
+individual must be at least 13 years old to create an account, and a date of birth is required to 
+access certain content. For users who are over the age of 13 but under the age of GDPR consent 
+in the member state where they reside, X has built an additional workﬂow permitting such users 
+to create an account with their parent or guardian’s consent.  
+ 
+However, X is a real-time global information service, with some users (including minors) accessing 
+the platform without logging into an account or by circumventing the age gate with false 
+information. For online platforms, there are inherent risks that minors become exposed to harmful 
+and violative content including bullying, harassment, non-sexual abuse, graphic violent and/or 
+sexual content, as well as content about self-harm, eating disorders, and suicide. Over the last 
+year, there has been no particular incident that has changed the risk proﬁle of this harm. 
+ 
+Probability 
+X’s internal ﬁgures show that, as of May 2025, and based on self-declaration, there were 
+381,592 monthly active logged-in users under the age of 18 in the European Union, which 
+corresponds to only 0.6% of X’s monthly active logged-in users in the EU. As a result of 
+mandatory age gates, the proportion of EU account holders without an age attributed to their 
+account, as of May 2025,  was approximately 11%.19 Between July 2024 and June 2025, X 
+actioned 
+user reports for ‘Protection of Minors’ under the DSA illegal content reporting. 
+This corresponds to approximately 
+of all actions taken following DSA illegal content 
+reports. Based on this, and taking into account the risk that users may circumvent age 
+declarative systems, the probability of minors encountering harmful and violative content has 
+been assessed as possible.  
+ 
+Severity 
+● Scope: As minors are a vulnerable group, they are more likely to experience any 
+negative or potentially harmful content or behaviour on the platform in a more severe 
+manner. Exposure to content encouraging or promoting self harm, violent or graphic 
+media, and non-sexual abuse may result in physical harm and psychological distress. 
+Self-harm content, even if it is recovery focused content, may be upsetting or triggering. 
+As such, the scope of harm is assessed to be high;  
+● Scale: Between July 2024 and June 2025, under the DSA illegal content reporting, X 
+received over 
+reports for Protection of Minors, which constitutes 
+of the total 
+19 Based on logged-in average monthly active recipients of the service (“AMARS”). This is directionally 
+aligned with external ﬁgures, which suggest that minors 13-17 represent 2.4% of global account holders. 
+42 
+
+--- PAGE 43 ---
+ 
+reports under Article 16. The reach of this item is comparatively lower as children are 
+not X’s primary demographic. Therefore, the scale is assessed to be moderate; 
+● Remediability: Given that a remedy in this situation typically cannot restore the minor to 
+their previous state, this risk has been assessed as not remediable. 
+ 
+Based on the assessments above, the severity of the risk is high. 
+ 
+Inherent risk 
+Given the probability and severity of this harm, this oﬀence is assessed to have a medium 
+inherent risk, when assessed as a hypothetical scenario without considering the existing 
+controls that reduce the risk.  
+ 
+Control strength 
+In addition to the global controls to protect fundamental rights described above, speciﬁc 
+controls targeting this risk include: 
+● Article 35(1)(b) - Comprehensive abuse policies: Our dedicated Child Safety policy 
+covers content and behaviour that impacts minors the most, such as Child Sexual 
+Exploitation, Physical Child Abuse Media, and Media of Minors in Physical Altercations. 
+Policies to protect rights to privacy and prohibitions on content that encourages suicide 
+and self-harm are also applicable to protection of minors; 
+● Article 35(1)(a) - Default settings for logged-out users: Permitting users to access X 
+content without logging into an account is fundamental to X’s mission to help ensure 
+freedom of expression and access to information of its users. To mitigate risks 
+stemming from this, X sets high privacy, safety and security settings for users who 
+access X without an account, including the inability to view sensitive media and only 
+displaying ads that have been tagged as “family safe”. Attempting to view non-veriﬁed  
+accounts or accounts under a threshold level of engagement while logged out redirects 
+users to the login screen. Content that can be accessed is age-gated with a 
+non-dismissable interstitial if it has been labelled as sensitive by the account or our 
+systems; 
+● Article 35(1)(a) - Default privacy and security settings: All new EU users signing up to 
+the service for the ﬁrst time have, by default, personalisation turned oﬀ (including 
+personalisation of ads, personalisation based on inferred identity, personalisation based 
+on places you’ve been). All users also have direct messages defaulted to protected, 
+meaning that only accounts that follow them can message them; 
+● Article 35(1)(j) - Security features for minors: We age-gate sensitive content to limit 
+exposure to minors and allow users to report suspected underage accounts. We also 
+have parental reporting, minimum age, and GDPR consent features that apply to 
+minors; 
+● Article 35(1)(d) - Restricted recommendations: X implements eligibility requirements 
+before it recommends content and accounts. Neither the Following nor the For You 
+Timelines permit sensitive content or inappropriate advertising to be surfaced for 
+accounts of known minors; 
+43 
+
+--- PAGE 44 ---
+ 
+● Article 35(1)(j) - Age inference: For user accounts without an assigned age, age is 
+inferred to help prevent minors seeing inappropriate ads;  
+● Article 35(1)(i) - Support messages: X prompts safety resources and support messages 
+when users search for content related to self harm and suicide; 
+● Article 35(1)(e) - Limits to targeted advertisement: X does not serve any ads to users 
+under the age of 18 in the EU, as of August 2023. Logged-out users are also not served 
+ads.  
+ 
+Over the last year, the following controls has been improved upon, in alignment with Article 35, 
+to target this risk: 
+● Article 35(1)(c) - Reporting of Direct Messages: Enhancements to the reporting ﬂow of 
+Direct Messages enable users to more clearly and intuitively report certain child safety 
+issues that may arise speciﬁcally in Direct Messages, to enhance reactive enforcement 
+and proactive investigations via clearer signals. 
+ 
+Overall, the control strength is assessed to be managed. We have suﬃciently comprehensive 
+control measures. There are usable reporting mechanisms, enforcement teams and proactive 
+eﬀorts for all X Rules at work here. X’s policies and enforcement guidelines are clearly deﬁned 
+and thorough. Policies address key risks that harmful content poses on the platform, and have 
+been drafted after careful deliberation with internal and external stakeholders. We provide 
+clear guidelines to our enforcement teams when it comes to the content review process. This 
+area (similar to all other policies) often requires further clariﬁcation from our agents and we are 
+constantly updating our policies and enforcement guidelines to reﬂect changes in trends.   
+ 
+Tier 3 priority 
+Due to the medium inherent risk of this area, which is mitigated by controls of a managed 
+nature, the residual risk of protection of minors is a low risk item, making it a Tier 3 priority. As 
+with other risks, this risk necessitates constant supervision and adaptable measures. Our 
+ongoing eﬀorts to address the residual risk are outlined in VII. Considerations for further 
+mitigations. 
+Protection of personal data 
+X is a platform that aims to foster communication all around the world. As a result, it processes 
+personal data. This may entail potential inherent risks for the protection of personal data and the 
+exercise of the right to privacy. This could include, for example, users’ personal data being 
+processed in ways that exceed their expectations, private information being published on the 
+platform without proper authorisation or X being subject to security incidents that could 
+potentially expose users’ private information.  
+ 
+A failure to maintain products, tools, and processes that promote user privacy and enable users 
+to exercise their privacy rights could create inherent risks for this fundamental right. Over the last 
+year, there has been no particular incident that has changed the risk proﬁle of this harm. 
+ 
+44 
+
+--- PAGE 45 ---
+ 
+Probability 
+Between July 2024 and June 2025, X suspended 
+accounts for violations relating to 
+Private Information and Media and removed almost 
+posts for the same policy. This amounts 
+to approximately 
+of all removed posts. Additionally, between July 2024 and June 2025, X 
+conducted 
+privacy reviews and 
+data protection impact assessments (DPIAs) to ensure 
+privacy and data protection is upheld across the platform. Without any privacy and data 
+protection controls, the probability of this harm is assessed to be likely. 
+ 
+Severity 
+● Scope: Without eﬀective risk management, data could be processed in a manner that 
+does not ensure appropriate security and conﬁdentiality, leading to data loss and/or a 
+data breach. This would lead to critical privacy risks and have a signiﬁcant impact on 
+users and their trust in X to handle their personal data, which could result in 
+psychological distress. As such, the scope of the risk is determined to be high; 
+● Scale: Between July 2024 and June 2025, X received over 
+reports for Data 
+Protection & Privacy Violations through the DSA illegal content reporting channel, and  
+reports for violations of the Private Information and Media policy. These correlate 
+to approximately 
+of all DSA reports, and 
+of all policy violation reports 
+respectively. As such, the reach of harm is assessed to be moderate; 
+● Remediability: Given that a remedy in this situation can often restore the individual who 
+experienced the harm to their state before the impact, this has been assessed to be 
+possibly remediable. 
+ 
+Based on the assessments above, the severity of the risk to personal data is high. 
+ 
+Inherent risk 
+Based on the probability and severity assessments, the risk to the protection of personal data 
+has a high inherent risk, when assessed as a hypothetical scenario without considering the 
+existing controls that reduce the risk.  
+ 
+Control strength 
+In addition to the global controls to protect fundamental rights described above, speciﬁc 
+controls targeting this risk include: 
+● Article 35(1)(b)&(d)) - Compliance with privacy laws: We uphold user rights in 
+compliance with EU privacy laws and have a comprehensive privacy, data protection 
+and security program. In compliance with both the GDPR and the DSA, our privacy 
+program ensures that recommender system parameters - and how to modify them - are 
+clearly explained to users; 
+● Article 35(1)(f) - Data Protection Impact Assessment (DPIA): In the instances where a 
+project is deemed high-risk to the rights and freedoms of individuals, X conducts a 
+45 
+
+--- PAGE 46 ---
+ 
+DPIA, which requires the completion and sign oﬀ from the Global Data Protection 
+Oﬃcer (DPO) prior to its launch; 
+● Article 35(1)(f) - Regular privacy audits: We conduct risk assessments and biannual 
+external audits on our privacy and data protection related control environment; 
+● Article 35(1)(e) - Ads: X does not present ads to users based on proﬁling using special 
+categories of data;   
+● Article 35(1)(d) - Privacy reviews on recommender systems: We have continued to 
+conduct privacy reviews to ensure that recommender systems remain compliant with 
+personal data requirements. 
+ 
+Over the past year, the above controls have been continuously monitored and managed to 
+ensure that the risk continues to be eﬀectively mitigated. Notably, our 2025 privacy audit found 
+that our Privacy and Information Security Program provides suﬃcient coverage across all 
+relevant privacy and information security domains and is in alignment with the ISO 27701 and 
+ISO 27001/02 frameworks upon which the Program is based.  
+ 
+Overall, the control strength is assessed to be managed. X maintains a comprehensive and 
+eﬀective set of technical, administrative and operational privacy and data protection controls. 
+There is an established process for integrating feedback and processes are proactive, where 
+possible.  
+ 
+Tier 3 priority 
+Due to the high inherent risk of this area, which is mitigated by controls of a managed nature, 
+the residual risk to protection of personal data is a low risk item, making it a Tier 3 priority. 
+Nevertheless, we will continue to evaluate these risks and our controls as they may continue to 
+evolve. Our eﬀorts to continue to address residual risk are detailed in VII. Considerations for 
+further mitigations. 
+Other fundamental rights 
+Content moderation on online platforms can inadvertently replicate and amplify oﬄine biases and 
+patterns of discrimination based on protected characteristics. Additionally, exposure to content 
+related to self-harm, violence and its gloriﬁcation may cause psychological harm, impacting the 
+right to life, human dignity, and equality. Features of the platform can be leveraged to infringe on 
+these rights, including mass reporting accounts to trigger disproportionate enforcement as well 
+as using direct messaging to harass users.  
+ 
+Since the 7 October 2023 attacks, there have been consistent manifestations of antisemitic, 
+Islamophobic, and anti-Arab sentiments worldwide. This type of content has the potential to 
+infringe on the right to non-discrimination of users. While all fundamental rights can be 
+considered equal, we are aware that these rights may sometimes be in conﬂict. In such cases, we 
+prioritise protecting physical safety as the most important consideration and strive to strike an 
+appropriate balance between safeguarding privacy and enabling free expression.  
+ 
+46 
+
+--- PAGE 47 ---
+ 
+In alignment with the fundamental rights considered, this assessment pays particular 
+consideration to the risks of encouraging or assisting suicide, harms related to unlawful 
+immigration and human traﬃcking, and harassment, stalking threats, and abuse oﬀences.  
+ 
+Probability 
+Between July 2024 and June 2025, X suspended 
+accounts and removed 
+posts for 
+violations related to Abuse and Harassment, Hateful Conduct, Suicide and Self-harm, Violent 
+and Hateful Entities, Violent Speech and Illegal & Regulated Goods & Services policies. While 
+these violations also overlap with other risk areas, they may directly or indirectly pose a risk to 
+user’s fundamental rights. 
+ 
+Severity 
+● Scope: The possible harms of the sub-risks included here encompass physical, 
+psychological, and societal harms. For example, advocacy of hatred could incite 
+hostility and violence resulting in coordinating physical or psychological harm on the 
+platform. Content shared on X may exacerbate, encourage or coordinate discrimination 
+against speciﬁc individuals, vulnerable groups or businesses. Exposure to such 
+discriminatory content can indirectly harm an individual's physical or psychological 
+safety. As such, the scope of harm ranges from high to very high;  
+● Scale: Between July 2024 and June 2025, X received more than 
+user reports for 
+Abuse and Harassment (
+of all reports), indicating the high reach of this content. 
+However, of all reports received in this time, only around 
+related to Suicide and 
+Self-harm. As such, the scale of harm here ranges from low to high;  
+● Remediability: While for certain sub-risks, such as online harassment, the victim may be 
+able to be restored to state before impact; for more serious oﬀences, especially those 
+causing physical or psychological harm, this is not possible. As such, the remediability 
+of this harm ranges from likely remediable to not remediable. 
+ 
+Based on the assessments above, the severity of the risk to fundamental rights is high severity.  
+ 
+Inherent risk 
+Based on the probability and severity assessments, the inherent risk for this harm is medium 
+inherent risk, when assessed as a hypothetical scenario without considering the existing 
+controls that reduce the risk.  
+ 
+Control strength 
+In addition to the global controls to protect fundamental rights described above, speciﬁc 
+controls targeting this risk include: 
+● Article 35(1)(b) - Policies & enforcement: X has a range of policies that relate to 
+protecting fundamental rights, including but not limited to Abuse and Harassment, 
+47 
+
+--- PAGE 48 ---
+ 
+Hateful Conduct, and Suicide and Self-Harm. These policy domains are considerably 
+complex, often requiring further clariﬁcation from our content moderators. The policy, 
+operations and product functions work together to simplify and train our content 
+moderators to ensure we’re taking action accurately and in a consistent manner; 
+● Article 35(1)(c) - Doxxing: X takes proactive measures for doxxing – this includes a 
+heuristic rule that continuously searches for potential instances of doxxing in content, 
+such as addresses and phone numbers, that are shared with abusive intent. The 
+heuristic rule surfaces 
+for review and action globally. 
+Our escalations team also proactively searches for violative content on the platform 
+with certain keywords and hashtags within a given period;  
+● Article 35(1)(e) - Ads: X ensures that ads are not presented to users based on proﬁling 
+using special categories. We also provide transparency about how ads are selected 
+and delivered to users with our “why this ad?” functionality;  
+● Article 35(1)(c) - Proactive enforcement: We continue to take proactive eﬀorts to 
+mitigate online harassment. These measures are tailored to global events and crises, 
+and deployed as needed. Over the last year, this has included the use of heuristic rules 
+for sporting events as well as alerts for additional detection for targeting of politicians 
+during elections in the EU; 
+● Article 35(1)(a) - Streamlined reporting ﬂows: We continue to improve the reporting 
+ﬂow to ensure users take fewer clicks to report harassment. This eases the burden on 
+the user to ensure a swift and seamless reporting experience; 
+● Article 35(1)(c) - Improved moderation workﬂows: We continue to enhance our 
+internal workﬂows to ensure more accurate routing of user reports to the correct teams 
+for reviews – this has resulted in swiftly addressing any instances of harassment.  
+ 
+Over the past year, the above controls have been continuously monitored and managed to 
+ensure that the risk continues to be eﬀectively mitigated. Overall, mitigation measures are 
+assessed to be deﬁned. Measures are documented, formalised and repeatable. Processes are 
+proactive, well characterised and understood across all organisation verticals. The rights 
+included in this assessment cover a wide range of issues and policy areas. We believe that we 
+have the necessary and proportionate policies and enforcement protocols in place to address 
+the risks and impact.  
+ 
+Tier 3 priority 
+Due to the medium inherent risk of this area, which is mitigated by controls of a deﬁned nature, 
+the residual risk to other fundamental rights is a low risk item, making it a Tier 3 priority. 
+However, we continually monitor the situation and adjust our controls as needed. Our ongoing 
+eﬀorts to address residual risks are detailed in VII. Considerations for further mitigations. 
+C. Democratic processes, civic discourse, electoral processes, and public security 
+This systemic risk area considers the risk of negative impact to democratic processes, civic 
+discourse, electoral processes and public security.  
+ 
+48 
+
+--- PAGE 49 ---
+ 
+X provides opportunities for participation in democratic processes by allowing people to access 
+information, express their views and organise within civil society. X also enables people to 
+directly engage on important topics with their elected representatives, candidates, and fellow 
+citizens. Nonetheless, the inﬂuence of social media platforms also means that they may pose 
+risks if they aﬀect public trust in institutions, the ability for people to participate freely in the public 
+square, organise peacefully, or generally exercise their fundamental and political rights. These 
+values and capabilities are the bedrock of any democracy. Broadly deﬁned, the public security 
+risk includes threats that have the potential to undermine social order, disrupt civil harmony, and 
+compromise the safety of individuals and communities. That said, the relationship between 
+harmful messaging on the platform and oﬄine action is complex and causation is diﬃcult to 
+ascertain.  
+ 
+In comparison to Y2, the inherent risk for this area has not changed, however, the residual risk 
+has decreased, as a result of improvements in the control strength and external factors.. 
+ 
+Inherent risks: 
+This past year continued to be an important year for elections in Europe, with 11 national elections 
+having taken place in Member States. The ongoing Israel/Hamas conﬂict following the October 
+7th attacks continue to contribute to elevated concerns regarding public security in Europe. As 
+discussed in our previous reports, such external events may result in bad actors misusing X to 
+spread false or misleading information, as well as conduct coordinated attacks to target public 
+security. The risk environment is heightened by the potential for echo chambers to form, where 
+users may be exposed to information that aligns with their existing beliefs, which can reinforce 
+biases and may stiﬂe healthy debate.  
+ 
+Controls to mitigate the risk to democratic processes, civic discourse, electoral processes, 
+and public security 
+ 
+Policies & enforcement (Article 35(1)(b)) 
+As discussed in our previous reports, we have robust policies with dedicated teams in place to 
+prohibit harmful behaviours. To learn more about how our Synthetic and Manipulated Media and 
+our Violent Speech policies mitigate this risk, please refer to the Y1 report. In August 2023, we 
+launched our updated Civic Integrity policy, which addresses four categories of misleading 
+behaviour and content: (i) misleading information about how to participate in an election or other 
+civic process, (ii) suppression, (iii) intimidation, and (iv) false or misleading aﬃliation. Posts 
+enforced under this policy will receive a label informing both authors and viewers that the post’s 
+visibility has been restricted. This enforcement makes the post less discoverable on X, such as 
+excluding it from search results, trends, recommended notiﬁcations, For You and Following 
+timelines, and downranks the post in replies. This policy is activated leading up to, during, and 
+after an election for a certain period of time. Any attempt to undermine the integrity of civic 
+participation undermines our core tenets of freedom of expression, and as a result, we use labels 
+to inform users that the content is misleading.  
+ 
+As mentioned in the section dedicated to our risk environment and controls, we also launched a 
+Violent Content policy in May 2024, which consolidates two major policies: Violent Speech and 
+Violent Media. Through this policy, X allows users to share graphic media if it is properly labelled, 
+not prominently displayed, and is not excessively gory or depicting sexual violence. Enforcement 
+49 
+
+--- PAGE 50 ---
+ 
+taken under this policy is proportionate to the harm. For example, violent threats, wish of harm, 
+incitement of violence, gloriﬁcation of violence, violent sexual conduct, gratuitous gore, 
+beastiality and necrophilia is removed from the platform and further violations may result in the 
+account being suspended or placed on read-only mode. Lower severity harms, such as any minor 
+or non-deliberate instances of violent speech, depictions of physical ﬁghts, or bodily ﬂuids, are 
+labelled and consequently have their reach restricted, ensuring that users who do not wish to see 
+it can avoid it and that minors are not exposed to it. Any attempt to undermine the integrity of 
+civic participation through violent speech also undermines our core tenets of freedom of 
+expression, and as a result, we action this content. 
+ 
+As noted above, any AI generated content is subject to our policies and we enforce our policies 
+irrespective of the source of creation or generation of such content. 
+ 
+Product-level controls (Article 35(1)(a)) 
+At a product level, the Community Notes function remains a leading mitigation for the risk of 
+misinformation, relating to both public security and civic integrity. For more information, please 
+refer to the Zoom in: Community Notes in our Y2 Report. Additionally, we have product 
+interventions to direct people to key resources on how to register to vote and reminders to vote 
+in order to encourage civic participation. These take the form of election prompts on the home 
+timeline and search timeline, which display oﬃcial voting information, along with hashmojis on 
+common election hashtags.  
+ 
+At the time of this report, X does not allow political ads in the EU. The eﬀectiveness of this 
+measure has been evidenced by a study conducted by the organisation Global Witness, who 
+submitted test ads containing false information about polling stations, incorrect ways to vote and 
+incitement to violence against immigrant voters to the platform. On X, all ads were halted, and 
+account level action was taken due to repeat oﬀences.20  
+ 
+Partnerships (Article 35(1)(f)) 
+As part of a multi-risk environment, we recognise the importance of collaborating with partners 
+and sharing information to take down bad actors and threats to civic integrity. In our Stakeholder 
+engagement and consultation section we have discussed the range of engagements we have 
+undertaken this year. Speciﬁcally to mitigate this systemic risk, and during last year’s national 
+elections, we proactively engaged and exchanged information with the European Commission, 
+the European External Action Service (EEAS), the European Parliament, and Member States’ key 
+authorities. As a part of this engagement, we provided crisis response contact points to the 
+European Commission and DSCs and supported  EU-based NGOs on how to maximise use of 
+safety tools on the platform. X also proactively cooperated with the European Commission and 
+Member States on identifying and disrupting networks of inauthentic proﬁles that were posing a 
+threat to elections integrity. At a more global level, X is also in contact with NATO 
+to allow 
+the agency to share information related to misleading information and foreign interference, 
+We also have escalation paths established between X 
+20 
+https://www.globalwitness.org/en/campaigns/digital-threats/ticked-tiktok-approves-eu-elections-disinformat
+ion-ads-publication-ireland/  
+50 
+
+--- PAGE 51 ---
+ 
+and the Access Now Digital Helpline and Article19 to provide support as needed to civil society 
+groups.  
+ 
+We have continued to collaborate with our existing partners as well as law enforcement 
+authorities, notably in the context of threats to public security. For more information, please refer 
+to our previous reports  
+ Negative eﬀects to democratic processes, civic discourse, and electoral processes 
+Risks to democratic processes, civic discourse, and electoral processes may arise from false or 
+misleading information, voter intimidation and/or suppression, presence of hateful entities, 
+government requests and surveillance, foreign interference and manipulation (FIMI), as well as 
+other inauthentic behaviour.  
+ 
+We are proud that our platform powers democratic discourse and life around the world, and for 
+us, authenticity, accuracy, and safety are fundamental to how we approach elections. We are 
+committed and have dedicated signiﬁcant resources to ensure civic integrity on our Platform, 
+which is why our approach to elections generally involves conducting =election risk assessments, 
+implementing mitigation measures - including supporting media literacy campaigns, activating our 
+Civic Integrity policy, and implementing product interventions, - and collaborating with relevant 
+stakeholders to protect election integrity i.  
+ 
+Probability 
+Between July 2024 and June 2025, X actioned almost 
+posts in the EU, following DSA illegal 
+content reports under ‘Negative Eﬀects on Civic Discourse or Elections’. Almost 
+of these 
+items were geoblocked. Actions for this category account for only 
+of the total actions taken 
+on DSA user reports. Although there is necessarily an overlap between risks to civic discourse 
+and the risks addressed by our Platform Manipulation and Spam - for which enforcement 
+comprises more than 
+of the X Rules enforcement on the platform Further, in addition to 
+there having been a slight decrease in the number of national elections that took place in the 
+EU in the past year, overall such elections presented signiﬁcantly less risks than elections in the 
+previous reporting period, notably, the EU Parliamentary elections. As a result, the probability of 
+this risk has been assessed to be possible.  
+ 
+ 
+Severity 
+● Scope: The ampliﬁcation of false or misleading information on X, combined with 
+harassment and intimidation of people, notably vulnerable groups, related to electoral 
+processes can have a signiﬁcant impact on civic participation. As a multi-dimensional 
+harm that also impacts vulnerable groups, this was assessed to have a high scope;  
+● Scale: DSA illegal content user reports under ‘Negative Eﬀects on Civic Discourse or 
+Elections’ accounted for less than 
+of the total user reports received between July 
+2024 and June 2025 However, conversations regarding politics are among the top 
+51 
+
+--- PAGE 52 ---
+ 
+items discussed on X globally and receive signiﬁcant engagement.21 As such, this risk 
+was assessed to have a high reach; 
+● Remediability: Risks related to false and misleading information can be remedied by 
+providing users with additional context, such as a Community Note or Synthetic and 
+Manipulated Media label. As such, this has been assessed to be possibly remediable. 
+ 
+Based on the assessments above, the risks to democratic processes, civic discourse, and 
+electoral processes are assessed to have a high severity.  
+ 
+Inherent risk 
+Based on the probability of risks to democratic processes, civic discourse and electoral 
+processes on the platform, along with the high severity of such a risk, this area has a medium 
+inherent risk, when assessed as a hypothetical scenario without considering the existing 
+controls that reduce the risk.  
+ 
+Control strength 
+In addition to the global controls for risks to democratic processes, civic discourse, electoral 
+processes, and public security described above, speciﬁc controls targeting this risk include: 
+● Article 35(1)(b) - Policies & enforcement: Our Civic Integrity, Synthetic and Manipulated 
+Media, and Platform Manipulation and Spam policies primarily cover this area and are 
+well-deﬁned. X has eﬀective means of removing bad actors, including actors attempting 
+to inauthentically manipulate user conversations, at scale, through enforcement of the 
+Platform Manipulation and Spam policy; 
+● Article 35(1)(f) - Elections playbooks and ‘retros’: Election-speciﬁc processes to 
+prepare for and during elections are in place and well documented, such as our 
+election playbooks. Following an election, the cross-functional election working group 
+builds a retrospective analysis of the enforcement taken during the relevant time frame. 
+This ‘retro’ acts as a feedback loop to inform the working group in future eﬀorts; 
+● Article 35(1)(b) - Policies: Our Civic Integrity policy was launched mid September 2023, 
+to address voter intimidation and suppression during elections. In preparing for each 
+election and the enforcement of the Civic Integrity policy, teams prepare guidelines to 
+ensure reviewers have relevant information and regional and linguistic context of the 
+country in question; 
+● Article 35(1)(f) - Election risk assessments: For each national election, X conducts an 
+assessment to evaluate the election’s potential risk to civic discourse and electoral 
+processes on X, which allows us to determine what services or additional mitigations to 
+activate on top of our already existing and comprehensive policies and enforcement 
+processes; 
+● Article 35(1)(a) - Community notes: Users who are contributors can help provide 
+context and warnings to other users if they identify misleading information or third-party 
+links that may be unsafe. Community Notes is live in all EU Member States, and nearly 
+21 https://x.com/XData/status/1764757748707672167 
+52 
+
+--- PAGE 53 ---
+ 
+25% of worldwide ratings come from EU contributors, indicating interest and 
+engagement from users in the EU. France, Germany and Spain are all among the top 10 
+Community Notes markets globally. For further data on this feature, please refer back to 
+Zoom in: Community Notes in the Y2 report; 
+● Article 35(1)(f) - Partnerships: Over the past year, we have proactively engaged and 
+exchanged information with the European Commission, the European External Action 
+Service (EEAS), the European Parliament, and Member States’ key authorities. As a part 
+of this engagement, we provided crisis response contact points to the European 
+Commission and DSCs and supported  EU-based NGOs on how to maximise use of 
+safety tools on the platform. X also proactively cooperated with the European 
+Commission and Member States on identifying and disrupting networks of inauthentic 
+proﬁles that were posing a threat to elections integrity. In the context of the German 
+Federal elections, X oﬀered credits to civil society organisations to promote media 
+literacy campaigns concerning the elections. These included the German-Austrian 
+Digital Media Observatory (GADMO), Democracy Reporting International (DRI) and ISD; 
+● Article 35(1)(f) - Election integrity: Leading up to various national elections, we 
+activated our Civic Integrity policy, conducted additional monitoring on top of Safety’s 
+existing enforcement mechanisms to identify potential violations of X Rules, and 
+provided 24/7 escalations support; 
+● Article 35(1)(i) - Election product interventions: We provide election-related prompts 
+on the Home and Search timelines, which surfaced oﬃcial information on elections to 
+users. 
+ 
+This control is assessed to be deﬁned. Over the past year, we have made eﬀorts to expand and 
+develop measures and policies speciﬁc to elections, as outlined above. Robust quality 
+assurance frameworks will be implemented and processes will continue to be improved. 
+Generally, processes tend to be more proactive than reactive, and they are well characterised 
+and understood across all organisation verticals.  
+ 
+Tier 2 priority 
+Due to the medium inherent risk of this area, which is mitigated by controls of a deﬁned nature, 
+the residual risk for negative eﬀects to democratic processes, civic discourse and electoral 
+processes is a medium risk item, making it a Tier 2 priority. As our controls have improved, the 
+residual risk in this area is better managed, resulting in this tiering. Nevertheless, we will 
+continue to evaluate these risks and our controls as they may continue to evolve. Our eﬀorts to 
+continue to address residual risk are detailed in VII. Considerations for further mitigations. 
+Risks to public security  
+Broadly deﬁned, the risk to public security includes threats that have the potential to undermine 
+social order, disrupt civil harmony, and compromise the safety of individuals and communities. 
+Such risks may manifest on the platform through spread of harmful misinformation, coordination 
+of unlawful activities by bad actors, sale of illegal goods such as psychoactive substances and 
+53 
+
+--- PAGE 54 ---
+ 
+ﬁrearms and perpetrators of violent attacks using the platform to recruit, organise and 
+disseminate violent content.  
+ 
+Over the last year, there has been no particular incident that has changed the risk proﬁle of this 
+harm. Given that there are overlaps between this risk area and the risk of terrorist content on the 
+platform, as well as risks to consumer protection, risks stemming from the ongoing conﬂict have 
+been considered in the terrorist content Risk Assessment.  
+ 
+Probability 
+Between October July 2024 and June 2025, X took over 
+actions for X Rules violations, 
+including 
+content removals and 
+suspensions under its Violent and Hateful Entities, 
+Violent Speech, Perpetrators of Violent Attacks, and Illegal or Regulated Goods or Services 
+policies. Further, more than 
+items were actioned following DSA illegal content reports 
+under ‘Risk for Public Security’. Although this is only 
+of the total actions taken following DSA 
+user reports, when understood alongside the volume X Rules enforcement, the probability of 
+this risk can be assessed as likely.  
+ 
+Severity 
+● Scope: Harms from this area may contribute to a polarised society, erode trust in 
+information sources, inﬂuence public opinion and potentially incite real world violence. 
+Such harms could also aﬀect users’ psychological well-being. That said, it is diﬃcult to 
+establish a causation between harmful on-platform content resulting in a societal risk to 
+public security and, in most cases, the harmful content appears on the platform once 
+the public security incident has already happened. Nevertheless, the scope of harm 
+here is assessed to be high; 
+● Scale: Over 
+of user reports for X Rules between July 2024 and June 2025 were 
+made under the Violent Speech and Violent and Hateful Entities policies. While there is 
+no certain correlation between, for example, Violent Speech enforcement and public 
+security, it does provide a proxy for the potential reach of such harmful content. As 
+such, this risk category was assessed to have a high scale, given that relatively more 
+users  seem to have seen and reported these items;  
+● Remediability: The high potential of physical and psychological harm arising from this 
+risk makes the reversibility of this harm unlikely. It has hence been assessed to be 
+rarely remediable; 
+ 
+Based on the above, the risk of public security on the platform is assessed to have a high 
+severity. 
+ 
+Inherent risk 
+Based on the probability of risks to public security on the platform, along with the high severity 
+of such a risk, this area has a high inherent risk, when assessed as a hypothetical scenario 
+without considering the existing controls that reduce the risk.  
+54 
+
+--- PAGE 55 ---
+ 
+ 
+Control strength 
+In addition to the global controls to risks to democratic processes, civic discourse, electoral 
+processes, and public security described above, speciﬁc controls targeting this risk include: 
+● Article 35(1)(b) - Policies & enforcement: Public security risks are enforced upon under 
+the Violent Content, Illegal or Certain Regulated Goods or Services, Violent and Hateful 
+Entities, Perpetrators of Violent Attacks, and to a lesser extent Abuse and Harassment 
+and Impersonation policies. The DSA reporting form also has a category dedicated to 
+‘risk for public security’; 
+● Article 35(1)(b) - Policies & enforcement: We have conducted a comprehensive policy 
+review, which has led to improvements in X policies, particularly around Violent Media; 
+● Article 35(1)(c): Consistent moderation: The above policies are accompanied by 
+cohesive, consistent processes that enable agents to make risk-informed decisions, 
+allocate resources and apply timely and appropriate remediation measures. For the 
+Violent Content, Violent and Hateful Entities, and Abuse and Harassment policies, X 
+employs both automated and manual enforcement mechanisms; 
+● Article 35(1)(c) - Incident response and post-incident reviews: We have continued to 
+enhance feedback mechanisms with post-incident reviews and regular syncs to ensure 
+that enforcement aligns with the spirit and purpose of the policies. We continue to have 
+internal incident response protocols in place when a high-visibility event occurs and 
+virality triggers rapid and widespread proliferation of various content types on the 
+platform. Even if the incident does not reach the ‘crisis’ level, our escalations team may 
+direct resources toward an immediate response; 
+● Article 35(1)(f) - Violent entities: We have made changes to our global list of 
+designated violent entities and expanded it, as part of our continuous work to carry our 
+comprehensive assessments. We have also increased proactive monitoring and 
+enforcement for violent entities;  
+● Article 35(1)(f) - Crisis response: Our crisis response protocol is led by our Strategic 
+Response Team, which has protocols for operating under a structured incident 
+prioritisation plan and crisis assessment framework;  
+● Article 35(1)(f) - Christchurch Call: X is a signatory of the Christchurch Call, and 
+continues to collaborate with governments and civil society to fulﬁl the commitments 
+made in 2019 and engages directly with the Christchurch Call’s crisis protocol.  
+ 
+The current mechanisms in place are deﬁned, scalable, and operating eﬀectively. X has 
+well-developed policies to moderate content that promotes or celebrates violence or 
+endangers public security across corresponding teams (enforcement/operations, training, 
+engineering, data analytics, and external engagement) and ensures policy development, 
+enforcement and maintenance is up to date. As a result, the control strength is assessed as 
+deﬁned. 
+ 
+Tier 2 priority 
+Due to the high inherent risk of this area, which is mitigated by controls of a deﬁned nature, the 
+residual risk to public security is a medium risk item, making it a Tier 2 priority. As our controls 
+55 
+
+--- PAGE 56 ---
+ 
+have continued to evolve, the residual risk remains managed; nevertheless, we will continue to 
+evaluate these risks and our controls as they may continue to evolve. Our eﬀorts to continue to 
+address residual risk are detailed in VII. Considerations for further mitigations. 
+D. Public health, physical and mental well-being, and gender-based violence 
+This systemic risk area considers the risk of negative eﬀects to public health, including harms to 
+physical and mental well-being and gender-based violence (GBV). As discussed in our previous 
+reports, the discourse around the usage of social media and its impact on health remain varied. 
+While all online platforms may be misused as a vector for risks, there are also notable positive 
+inﬂuences on public health, mental and physical well-being as well as the rights of vulnerable 
+populations. In comparison to Y2, the inherent risks and residual risks for this systemic risk area 
+have not changed, indicating that this continues to be a managed risk area. 
+ 
+Inherent risks 
+Our analysis suggests that, globally, X users spend an average of 30 minutes a day on the 
+platform.22 The full extent of the eﬀects of  negative interactions and exposure to graphic content 
+may harm users’ psychological well-being is yet to be determined. Similarly, misuse of the 
+platform to promote dangerous activities or misleading information may be detrimental to public 
+health. Although there has been no public health crisis declared in the EU or globally in the past 
+year, this risk area may still be present at a societal level through users amplifying misleading 
+information related to public health, and at an individual level through users who may share 
+sensitive or harmful media such as self-harm content and discussions promoting eating disorders.  
+ 
+GBV may result in risks to physical safety, especially when it involves non-consensual intimate 
+image sharing or outing of a victim’s identity. The general uptake in use of generative AI tools can 
+also increase the likelihood of creation of GBV content, which may then be disseminated on our 
+platform. Although X allows consensual adult content on the platform, there is a risk of violating 
+pornographic content being disseminated, which may include CSAM, NCN and intimate imagery 
+either shared without consent of the person depicted in the content. Such abuse may further 
+result in impacted communities self-censoring their voice.  
+Controls to mitigate the risk to public health, physical and mental well-being, and 
+gender-based violence 
+Policies & enforcement (Article 35(1)(b)) 
+In order to mitigate the identiﬁed inherent risks, we have developed a comprehensive and 
+targeted set of policies that capture all our services and features. X’s Rules and revenue policies 
+govern what can be shared and advertised or promoted on the platform, prohibiting illegal 
+content and limiting content that could potentially be harmful.  
+ 
+X has multiple policies that capture this risk area. For risks to public health, this includes Abuse 
+and Harassment, Platform Manipulation and Spam, Suicide and Self-harm, Child Safety, and 
+Illegal or Certain Regulated Goods or Services, as well as Self-Harm and Unsafe and Illegal 
+Products under DSA reporting categories. For risks of gender based violence, this includes 
+22 https://x.com/XData/status/1769826435576037702 
+56 
+
+--- PAGE 57 ---
+ 
+Abuse and Harassment, Sensitive Media, and Non-Consensual Nudity as well as Non-Consensual 
+User  Behaviour and Pornography or Sexualised Content under DSA reporting categories. These 
+policies are enforced using a wide range of measures, including content labelling, restrictions, 
+removals, and account suspensions. As noted above, any AI generated content is subject to our 
+policies and we enforce our policies irrespective of the source of creation or generation of such 
+content. 
+As noted in IV. X Risk Environment: Inﬂuencing Factors & Controls, as part of our ongoing 
+commitment to reﬁne our policies and enforcement, we conducted a comprehensive audit of our 
+existing guidelines and workﬂows, which led to improvements in X’s policies, particularly around 
+consensual Adult Content and Violent Media. X takes a nuanced approach to sexual content 
+whereby we allow space for consensual sharing and self-expression, but at the same time, draw 
+a clear line when it comes to non-consensually shared nudity or sexual content. Users are 
+allowed to post Adult Content - which includes adult nudity and sexual behaviour - provided that 
+it is properly labelled with a content warning so that users who do not wish to see it can avoid it. 
+However, this content is not allowed on highly visible areas including live videos, proﬁle pictures, 
+header, banners, or Community cover photos. As minors’ accounts are defaulted to protected, 
+they should not be exposed to such labelled content either. 
+Furthermore, over the last year, X built tooling integrations with StopNCII.org (Stop 
+Non-Consensual Intimate Image Abuse). StopNCII.org is a global tool that prevents intimate 
+images from being shared online by perpetrators of intimate image abuse. The tool creates a 
+digital ﬁngerprint, known as a hash, of intimate images so it can prevent the spread and block 
+images from being shared on participating industry platforms, including X. If an image is 
+uploaded, matches the corresponding hash, and meets partner policy requirements, it will be 
+sent for moderation. Then, if it meets the criteria of an ‘intimate’ image, it is removed and blocked 
+from any further sharing across all partner platforms. 
+Product-level controls (Article 35(1)(a)) 
+X has a suite of product-level features to mitigate against potential harms related to public health, 
+physical and mental well-being and GBV that may manifest on the platform, which includes 
+Community Notes and content warning labels. Content warning labels can be proactively added 
+by users or reactively added by our content moderators. User safety features such as block/mute, 
+account ﬁlters, and protecting posts/controlling replies, also limit exposure to harmful content.  
+ 
+If a user searches for terms related to self-harm or suicide in certain countries, X guides the user 
+towards resources with expertise in crisis intervention and suicide prevention that the user can 
+contact. Users can also alert the X team focused on handling reports associated with accounts 
+that may be engaging in self-harm or suicidal behaviour. 
+  
+In addition, when X becomes aware of AI generated Non-Consensual Nudity (NCN) being 
+disseminated, X may initiate its incident response protocol, allowing it to take prompt and 
+comprehensive steps to stop the spread of these images. For more information on this, please 
+refer to our Y2 report. 
+ 
+For further information on our controls and enforcement in this area, please refer to our previous 
+reports.  
+57 
+
+--- PAGE 58 ---
+ 
+Risks to public health and physical and mental well-being 
+Unprecedented use of social media can negatively impact users' mental health and, in severe 
+cases, their physical health. On a societal level, risks include the dissemination of harmful or false 
+health information, particularly during public health emergencies, and content that undermines 
+trust in health institutions and professionals. There is also a risk to fundamental rights of free 
+expression when discussing public health topics. As we’ve seen in the past with examples such 
+as the Covid-19 pandemic, there can be signiﬁcant public discussion on public health measures 
+that evolve over time. On an individual level, users may encounter harmful content such as 
+bullying, harassment and self-harm, or develop issues like addiction and reduced attention span 
+due to the platform's design and functionality. A recent study by Internet Matters has shown that 
+children aged 9-15 and their parents found that active users were more likely to encounter harm 
+online. At the same time, this age group experienced more positives across all the dimensions of 
+wellbeing - developmental, emotional, physical, and social - compared with their less active 
+counterparts.23  
+ 
+Over the last year, there has been no particular incident that has changed the risk proﬁle of this 
+harm. 
+ 
+Probability 
+Between July 2024 and June 2025, X actioned 
+posts and accounts for violations of 
+Abuse and Harassment, Suicide and Self-Harm, and Sensitive Media24. However, we have not 
+found evidence of a clear correlation between some of the sub-harms that can trigger the 
+enforcement of the listed violations and an impact to public health. For example, although 
+enforcement under our Abuse and Harassment policy could be a result of a slur being targeted 
+at a user, we do not have direct evidence that such content may have impacted the user’s 
+mental health. As a result, while we recognise the risks to public health stemming from our 
+platform, the full eﬀects remain unknown, as they are related individual determinants of 
+wellbeing. Therefore, the probability for this risk is possible. 
+ 
+Severity 
+● Scope: Users amplifying false and misleading information about public health related 
+items, or promoting the sale of counterfeit documentation, may result in societal harm 
+and has the potential to cause physical harm. Furthermore, risks to physical and mental 
+health inherently constitute physical and/or psychological harm, and may target 
+vulnerable groups. As such, the scope is assessed to be very high;   
+● Scale: 
+of user reports received by X were for X Rules violations that overlapped 
+with this risk area. This indicates that the reach of this type of content on the platform is 
+wide, putting its scale at high; 
+● Remediability: Although mitigation measures could potentially help limit the extent of 
+24 Whilst Note that while Adult Content and Violent Content policies, which were previously both included 
+Sensitive Media, have been separated following a policy update, for the purpose of this risk assessment 
+their enforcement data has been considered jointly. 
+23 https://www.internetmatters.org/hub/research/childrens-wellbeing-in-a-digital-world-index-report-2025. 
+58 
+
+--- PAGE 59 ---
+ 
+the harm, the remediability for negative health outcomes that have already occurred is 
+limited, especially when it comes to the impact of public health crises. As such, 
+remediability for this harm is possibly remediable. 
+  
+Based on the assessments above, the risk to public health on the platform is assessed to have 
+a high severity. 
+ 
+Inherent risk 
+Based on the probability of risks to public health on the platform, along with the high severity of 
+such a risk, the inherent risk of this area is a medium inherent risk. This is when assessed as a 
+hypothetical scenario without considering the existing controls that reduce the risk.  
+ 
+Control strength 
+In addition to the global controls to risks to public health and negative eﬀects to physical and 
+mental well-being, described above, speciﬁc controls targeting this risk include: 
+● Article 35(1)(b) - Policies & enforcement: X has a suite of policies to enforce against 
+risks to public health, as well as negative eﬀects to physical and mental well-being, 
+such as Abuse and Harassment, Sensitive Media, and Suicide and Self-harm policy. The 
+latter prohibits users from promoting or encouraging suicide or self-harm content. 
+● Article 35(1)(i) - Mental health prompts: X has product features in place with suicide 
+and self-harm resources, such as mental health prompts in certain countries that appear 
+when users search for words related to suicide and self-harm.  
+● Article 35(1)(c) - Restricted reach and rate limiting: These features work to reduce the 
+impact of misleading activity on the platform by reducing impressions and limiting the 
+number of actions an account can take;  
+● Article 35(1)(a) - Safety features: X has content warning labels on graphic and adult 
+media and sensitive content settings; 
+● Article 35(1)(f) - Crisis response: X’s crisis response protocol is based on a tiered 
+approach that assesses risk of harm, business risks, and urgency. This informs the crisis 
+activation procedure, and assigned ratings allow X to deploy an appropriate response 
+based on the level of risk and prioritisation of each crisis;  
+● Article 35(1)(c) - Reporting workﬂows: Reporting mechanisms are in place for users to 
+submit reports on rules violations, particularly Suicide and Self-harm, with ability to 
+appeal if they feel the wrong action was taken;  
+● Article 35(1)(i) - Resources: If a user is thinking about engaging in self-harm or suicidal 
+behaviour, we have resources available that allow people to contact services with 
+expertise in crisis intervention and suicide prevention. Users can also alert the X team 
+focused on handling reports associated with accounts that may be engaging in 
+self-harm or suicidal behaviour if they encounter this type of content on X. 
+ 
+● Article 35(1)(a) - Community Notes: Through Community Notes, users who are 
+contributors can help provide context and warnings to other users if they identify 
+59 
+
+--- PAGE 60 ---
+ 
+misleading information or third-party links that may be unsafe, including those that may 
+attempt to scam users. 
+ 
+The current mitigation measures are deﬁned, well-documented and repeatable. Additionally, 
+most of our mechanisms are proactive, which allows us to limit the misinformation within the 
+platform. There is an established process for integrating feedback to mitigate process 
+deﬁciencies. As such, the control strength is deﬁned.  
+ 
+Tier 3 priority 
+Due to the medium inherent risk of this area, which is mitigated by controls of a deﬁned nature, 
+the residual risk to public health as well as negative consequences to a person’s physical and 
+mental-well being is a low risk item, making it a Tier 3 priority. As our controls evolve and public 
+health conditions change globally, we continuously assess these risks and reﬁne our measures. 
+Notably, there may be product solutions that can support individuals’ mental health, such as 
+more curated support for victims of self-harm and cyberbullying. Such considerations are 
+detailed in VII. Considerations for further mitigations. 
+Risks of gender-based violence 
+Due to similarities in the harms and controls, our assessment for GBV also considers the risk to 
+the fundamental right of ‘respect for private and family life’. As such, this risk area includes 
+cyberviolence - such as sexual harassment, violent speech, gendered hate speech  - sexual 
+exploitation, non-consensual nudity (NCN), intimate imagery, disclosure of private information, 
+sharing images of one’s likeness without their permission and threats to expose individuals’ 
+private information or media.  
+ 
+Over the last year, we have seen a few incidents - both on and oﬀ-platform - that have 
+demonstrated that the increase of use of GenAI tools may  increase the likelihood of creation of 
+GBV content, which may then be disseminated on our Platform.  
+ 
+Probability 
+Between June 2024 and July 2025, following DSA illegal content reports, X actioned 
+ 
+items under the categories of Non-Consensual Behaviour and Pornography or Sexualised 
+Content, which is a small fraction of the total enforcement on illegal content reports. However, 
+X took over 
+actions for violations of Non-Consensual Nudity, Abuse and Harassment, and 
+Sensitive Media – i.e, approximately 
+of all its X Rules enforcement actions at this time 
+(excluding Platform Manipulation and Spam enforcement). Whilst not all violating content may  
+have been gender-speciﬁc (for example, Abuse and Harassment violations may not always be 
+gendered related) an overlap is probable. As result, the probability of this risk on X is assessed 
+to be likely. 
+ 
+Severity 
+60 
+
+--- PAGE 61 ---
+ 
+● Scope: The scope of the sub-risks within gender-based violence span across physical, 
+psychological, economic, societal, and informational harms, and they impact vulnerable 
+groups. For example, dissemination of non-consensual nudity may pose signiﬁcant risks 
+to physical safety in countries where women and marginalised groups are 
+disproportionately vulnerable to violence and reputational harm. Exposure of private 
+content 
+may 
+impact 
+an 
+individual’s 
+ﬁnancial 
+security, 
+be 
+a 
+reason 
+for 
+sextortion/blackmail, and result in the loss of further economic opportunities. As a 
+result, the scope of harm of this risk is very high;  
+● Scale: The reach of sub-risks within gender-based violence varies depending on the 
+nature of the risk. For example, between June 2024 and July 2025, X received 
+approximately 
+user reports for the Sensitive Media policy, which accounts for 
+approximately 
+of total user reports.25 During the same period, X only received 
+user reports for NCN. Under DSA illegal content reports, X received over 
+user 
+reports across the categories of non-consensual behaviour and pornography or 
+sexualised content; however, this also accounts for approximately 
+of the total DSA 
+user reports received between July 2023 and June 2024. Accordingly, the reach of this 
+harm ranges from low to moderate; 
+● Remediability: When considering GBV, remediation is unlikely to restore the individual 
+to their state prior to the impact. As a result, the sub-risks within this range from 
+possibly remediable (e.g. respect for private and family life) to not remediable (e.g. 
+gender-based violence and NCN).  
+ 
+Based on the assessments above, the risk of gender based violence on the platform is 
+assessed to have a high severity. 
+ 
+Inherent risk 
+Based on the probability of risks of GBV on the platform, along with the high severity of such a 
+risk, this area has a high inherent risk, when assessed as a hypothetical scenario without 
+considering the existing controls that reduce the risk.  
+ 
+Control strength 
+In addition to the global controls for risks to public health, negative eﬀects to physical and 
+mental well-being and gender-based violence, described above, speciﬁc controls targeting this 
+risk include: 
+● Article 35(1)(b) - Policies & enforcement: X enforces on GBV via Abuse and 
+Harassment, Hateful Conduct, NCN, Illegal or Certain Regulated Goods or Services 
+(including sexual services) and media policies relating to Violent Content and Adult 
+Content. We provide clear guidelines to our enforcement teams and we regularly 
+update our policies and guidelines to reﬂect changes in trends;  
+25 Whilst Note that while Adult Content and Violent Content policies, which were previously both included 
+Sensitive Media, have been separated following a policy update, for the purpose of this risk assessment 
+their enforcement data has been considered jointly. 
+61 
+
+--- PAGE 62 ---
+ 
+● Article 35(1)(c) - Training: In order to sensitise our enforcement teams, we have also 
+created cultural abuse training to help teams better understand how vulnerable groups 
+tend to be targeted. We have regular meetings with agents to go through edge-cases. 
+We also provide detailed guidance to agents when they’re reviewing cases in diﬀerent 
+languages; 
+● Article 35(1)(c) - Moderation: Both proactive and reactive enforcement is used for this 
+risk area with tight feedback loops; and 
+● Article 35(1)(a) - Safety features: Features such as block/mute, account ﬁlters, and 
+controlling replies allow users to protect themselves from potential GBV; 
+● Article 35(1)(c) - Incident response: We continue to have internal incident response 
+protocols in place when a high-visibility event occurs and virality triggers rapid and 
+widespread proliferation of various content types on the platform. Even if the incident 
+does not reach the ‘crisis’ level, our escalations team may direct resources toward an 
+immediate response. 
+Over the last year, the following control has been improved upon to align with Article 35, to 
+target this risk:  
+● Article 35(1)(f) - Partnerships: X is a partner of StopNCII and has built tooling 
+integrations with StopNCII.org. towards mitigating the risks of NCN. 
+ 
+The current mechanisms in place are deﬁned, repeatable and operating eﬀectively. Processes 
+are well characterised and understood. While many of the controls in this area may be 
+considered to be ‘managed’, there is no proactive enforcement for NCN. As such, the overall 
+control strength is deﬁned.  
+ 
+Tier 2 priority 
+Due to the high inherent risk of this area, which is mitigated by controls of a deﬁned nature, the 
+residual risk of gender-based violence is a medium risk item, making it a Tier 2 priority. As our 
+controls have continued to evolve, the residual risk remains managed; nevertheless, we will 
+continue to evaluate these risks and our controls as they may continue to evolve. Our eﬀorts to 
+continue to address residual risk are detailed in VII. Considerations for further mitigations. 
+ 
+62 
+
+--- PAGE 63 ---
+ 
+VIII. Considerations for further mitigations 
+Despite the maintenance of high level political and societal risks, over the last year, the residual 
+risk for democratic processes, electoral processes, and civic discourse improved. For all other 
+areas, the residual risk has not changed, indicating that they continue to be managed risk areas.    
+  
+This improvement in residual risk for democratic processes, electoral processes, and civic 
+discourse comes both as a result of a more reﬁned evaluation of the risks on the platform, based 
+on the more data-driven approach, as well as improvements in our controls over the last year. 
+Notably, the activation of our Civic Integrity policy for various elections and our extensive 
+collaboration with external stakeholders, has improved our controls and overall reduced the 
+assessed risks to  democratic processes.  
+ 
+The following prioritisation derives from the residual risk calculation, and informs the VII. 
+Considerations for further mitigations in Y3: 
+ 
+Ultimately, we recognise that these systemic risks continue to evolve and as such we remain 
+committed to our vigilance in managing these risks. It is important to note that we diligently 
+continue to monitor and mitigate the risk areas considered as Tier 3 priorities so that they remain 
+at a low residual risk, however, this tiering allows us to prioritise our eﬀorts over the next months 
+to tackle the highest risk areas on our service ﬁrst.  
+ 
+In line with Article 35, the following table outlines further reasonable, proportionate and eﬀective 
+mitigation measures X plans to explore in Y3, with particular consideration given to the impacts of 
+such measures on fundamental rights. These measures are additional improvements and 
+avenues to consider, stemming as a result of this risk assessment, and will be considered in 
+conjunction with our current suite of controls.  
+ 
+ 
+63 
+
+--- PAGE 64 ---
+ 
+Systemic risk 
+Considerations for further mitigations 
+Measures that 
+target 
+systemic risks 
+horizontally 
+● Article 35(1)(a): X will continue making improvements to Community 
+Notes, such as increasing the speed and scale of notes. 
+● Article 35(1)(b): X will continue to iterate on our policies and 
+enforcement based on any changes we observe in user behaviour.  
+● Article 35(1)(c): X will continue to iterate and improve upon 
+automated moderation techniques for improved detection of violative 
+content before it is reported. 
+● Article 35(1)(b): X will continue to review the proportionality of current 
+enforcement of Terms of Service policy areas, and evaluate 
+implementation opportunities for standardization of enforcement 
+frameworks. 
+Our 
+approach 
+will 
+continue 
+to 
+be 
+rooted in 
+comprehensive harm analysis, drawing on principles of reeducation, 
+rehabilitation, and deterrence.  
+Risk of 
+dissemination 
+of illegal 
+content 
+Risks of 
+negative 
+eﬀects to 
+fundamental 
+rights 
+64 
+
+--- PAGE 65 ---
+ 
+Risks of 
+negative 
+eﬀects to 
+democratic 
+processes, 
+civic 
+discourse, 
+electoral 
+processes, 
+and public 
+security 
+● Article 35(1)(b) & (f): X will continue to evaluate and make any 
+needed improvements to the suite of policy areas overlapping with 
+elections and civic integrity and will remain ready, if necessary, to 
+adapt our internal procedures and resources for ensuring election 
+preparedness and responsiveness. 
+● Article 35(1)(f): X will continue to improve the eﬃciency and 
+organisation of our election planning and enforcement resources, 
+speciﬁcally incorporating input from the internal cross-functional 
+election working group. 
+● Article 35(1)(b): X aims to evaluate the Civic Integrity policy and 
+Synthetic and Manipulated Media policy for areas of further 
+improvement. 
+● Article 35(1)(c): X aims to evaluate the Synthetic and Manipulated 
+media labels for increased transparency. 
+● Article 35(1)(f): X will continue to improve upon processes, including 
+crisis protocol, to ensure the processes are always up to date and 
+relevant. 
+Risks of 
+negative 
+eﬀects to 
+public health, 
+including 
+physical and 
+mental 
+well-being, 
+and 
+gender-based 
+violence 
+● Article 35(1)(b): X will continue to iterate and improve our ML models 
+and heuristics in areas overlapping with public health, and mental and 
+physical well-being, such as the Self-Harm and Suicide policy area. 
+● Article 35(1)(b): X will continue to evaluate our Suicide and Self-harm 
+policy for potential improvement and simpliﬁcation. 
+ 
+ 
+65 
+
+--- PAGE 66 ---
+ 
+IX. Annex: Matrices 
+1. Probability matrix 
+ 
+ 
+Fig.6: Probability scale for the purpose of the DSA risk assessment 
+ 
+2. Severity matrix 
+ 
+Fig.7: Severity scale for the purpose of the DSA risk assessment 
+ 
+3. Inherent risk matrix 
+ 
+Fig.8: Residual risk matrix for the purpose of the DSA risk assessment 
+66 
+
+--- PAGE 67 ---
+ 
+4. Control strength matrix 
+ 
+Fig.9: Control strength scale for the purpose of the DSA risk assessment 
+ 
+ 
+5. Residual risk matrix 
+ 
+Fig.10: Residual risk matrix for the purpose of the DSA risk assessment 
+67 

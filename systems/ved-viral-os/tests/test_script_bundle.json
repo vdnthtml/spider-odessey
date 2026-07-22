@@ -1,0 +1,24 @@
+{
+  "input": "Content is not posting. Content is belief transfer.",
+  "expected_output": {
+    "idea_id": "belief-transfer-001",
+    "core_idea": "Content is not posting. Content is belief transfer.",
+    "series": "Visible layer vs invisible layer",
+    "hook_options": ["Content is not posting.", "Most founders are posting. Very few are transferring belief.", "The feed is not the game. The belief shift is."],
+    "script_30s": "Content is not posting. Posting is just the distribution event. The real job is belief transfer. Before someone buys, applies, replies, shares, or follows, they have to adopt a new way to see the world. Generic content dies because it moved information, but it did not move belief.",
+    "script_45s": "Content is not posting. Posting is the visible layer. Belief transfer is the invisible layer. A serious builder shares a post because it gives them language for something they already felt but could not explain. Name the mechanism. Give a cleaner lens. The post is not the product. The belief shift is.",
+    "script_60s": "Most founders think content means showing up every day. That is the visible layer. The real layer is belief transfer. A good piece of content takes someone from one mental model to another. That shift is why people save, share, argue, and repeat your phrases. Authority is repeated belief transfer over time.",
+    "bullet_recording_version": ["Content is not posting.", "Posting is visible layer.", "Belief transfer is invisible layer.", "People share language for what they felt but could not explain.", "The post is not the product. The belief shift is."],
+    "closing_line_options": ["The post is not the product. The belief shift is.", "Content is belief transfer or it is noise."],
+    "ig_caption": "Posting is the visible layer. Belief transfer is the game.",
+    "tiktok_caption": "Most people are posting. Very few are transferring belief.",
+    "youtube_title": "Content Is Not Posting. It Is Belief Transfer.",
+    "youtube_description": "A founder lens on content, authority, and distribution.",
+    "x_one_liner": "Content is not posting. Content is belief transfer. If it does not change the lens, it is noise with a timestamp.",
+    "x_thread": ["Content is not posting.", "Posting is visible. Belief transfer is invisible.", "People share language for things they felt but could not explain.", "Authority compounds when your audience repeats your lens.", "The post is not the product. The belief shift is."],
+    "linkedin_post": "Most founders confuse posting with content. Posting is the distribution event. Content is the belief transfer. The job is to move someone from one mental model to another. Authority is repeated belief transfer over time.",
+    "reddit_native_version": "I think founder content fails when it treats content as output instead of belief transfer. Can this post move someone from one mental model to a better one? If not, more volume just creates more noise.",
+    "threads_bluesky_version": "Content is not posting. It is belief transfer. If it does not change the lens, it is noise with a timestamp.",
+    "follow_up_ideas": ["The product is not always the product", "Copy the trust path, not the feature"]
+  }
+}

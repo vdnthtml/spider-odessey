@@ -1,0 +1,24 @@
+{
+  "input": "B2B growth operator who uses content as acquisition infrastructure",
+  "expected_output": {
+    "creator": "Generic B2B growth operator using content as acquisition infrastructure",
+    "platforms": ["LinkedIn", "X", "YouTube Shorts", "newsletter", "podcast clips"],
+    "content_archetype": "Operator-educator turning GTM problems into frameworks.",
+    "dominant_topics": ["growth systems", "pipeline", "content operations", "founder-led sales", "distribution"],
+    "belief_system": "Content is not awareness theater; it is compounding acquisition and trust infrastructure.",
+    "enemy": "Random posting, vanity metrics, outsourced generic thought leadership.",
+    "audience_promise": "Build a content system that earns trust before a sales call.",
+    "hook_patterns": ["Most teams think X; the real bottleneck is Y", "Copy the trust path, not the artifact"],
+    "opening_phrases": ["Most B2B content fails because...", "The real reason this works is..."],
+    "average_structure": "Contrarian opener → hidden mechanism → operator example → practical system → compact CTA.",
+    "visual_pattern": "Direct camera or text-first system diagram.",
+    "editing_pattern": "Low polish, high clarity.",
+    "retention_devices": ["mechanism reveal", "before/after system map", "named principle"],
+    "cta_patterns": ["Ask a serious operator question", "Invite disagreement on mechanism"],
+    "why_people_follow": "They feel the creator sees the actual acquisition machine, not surface tactics.",
+    "what_is_copyable": ["mechanism-first hooks", "system maps", "operator checklists"],
+    "what_is_not_copyable": ["personal stories", "exact phrases", "screenshots", "identity/tone"],
+    "ved_adaptation_rule": "Adapt infrastructure framing through AI, taste, incentives, artificial credibility, and structural virality.",
+    "example_ved_angles": ["Most AI content fails because it copies the visible layer of authority.", "The product is not always the product; sometimes the trust path is."]
+  }
+}

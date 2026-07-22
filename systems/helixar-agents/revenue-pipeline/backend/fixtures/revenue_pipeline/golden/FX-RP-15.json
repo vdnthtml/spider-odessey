@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-15",
+  "outcome": "net_cash_8700",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-15",
+  "digest": "6b65c3a7a51d94c05edb636c97a2a26e996be6f7e135761d20104c531fc08cd7"
+}

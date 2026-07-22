@@ -1,0 +1,1 @@
+Daily market-radar packets are written here by the scheduled Hermes research job. The website must treat every packet as an inbox item requiring source/provenance review, not as automatically approved content.

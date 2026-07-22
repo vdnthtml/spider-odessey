@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MemoryObject",
+  "type": "object",
+  "required": ["memory_type", "key", "summary", "evidence", "confidence", "last_updated"],
+  "properties": {
+    "memory_type": {
+      "type": "string",
+      "enum": [
+        "ved_dogma",
+        "voice",
+        "best_hooks",
+        "rejected_hooks",
+        "winning_phrases",
+        "audience_objection",
+        "platform_performance",
+        "content_pillar_performance",
+        "founder_story_bank",
+        "helixar_narrative_bank",
+        "startup_audit_bank",
+        "trend_memory",
+        "competitor_content_memory"
+      ]
+    },
+    "key": {"type": "string"},
+    "summary": {"type": "string"},
+    "evidence": {"type": "array", "items": {"type": "string"}},
+    "platform": {"type": "string"},
+    "pillar": {"type": "string"},
+    "metric_snapshot": {"type": "object"},
+    "decision": {"type": "string", "enum": ["keep", "kill", "repackage", "double_down", "turn_into_series", "turn_into_linkedin", "turn_into_reel", "neutral"]},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+    "last_updated": {"type": "string"}
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IdeaCard",
+  "type": "object",
+  "required": ["idea_id", "core_idea", "ved_inversion", "status"],
+  "properties": {
+    "idea_id": {"type": "string"},
+    "source_ids": {"type": "array", "items": {"type": "string"}},
+    "core_idea": {"type": "string"},
+    "ved_inversion": {"type": "string"},
+    "hidden_incentive": {"type": "string"},
+    "system_map": {"type": "string"},
+    "practical_takeaway": {"type": "string"},
+    "memorable_phrase": {"type": "string"},
+    "series_fit": {"type": "string"},
+    "best_platforms": {"type": "array", "items": {"type": "string"}},
+    "score": {"type": "number"},
+    "status": {"type": "string"},
+    "risk": {"type": "string"}
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-20",
+  "outcome": "stage_regression",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-20",
+  "digest": "f3c89c140f2be933eafcf5a732235c527d13ca3cf8517a99c421f69b340e21a1"
+}

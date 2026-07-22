@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PlatformPackage",
+  "type": "object",
+  "required": ["idea", "instagram", "tiktok", "youtube_shorts", "x", "linkedin", "reddit", "threads_bluesky"],
+  "properties": {
+    "idea": {"type": "string"},
+    "instagram": {"type": "object"},
+    "tiktok": {"type": "object"},
+    "youtube_shorts": {"type": "object"},
+    "x": {"type": "object"},
+    "linkedin": {"type": "object"},
+    "reddit": {"type": "object"},
+    "threads_bluesky": {"type": "object"}
+  },
+  "additionalProperties": false
+}

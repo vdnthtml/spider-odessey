@@ -1,0 +1,25 @@
+{
+  "input": "AI makes average execution free. That sounds good until you realize average content, average outreach, and average design become infinite. So the moat moves from making things to knowing what should exist.",
+  "expected_output": {
+    "source_platform": "sample_input",
+    "creator": "Ved sample",
+    "url_or_file": "inline:test_reel_ingestion",
+    "title_or_caption": "AI makes average execution free",
+    "published_at": "",
+    "ingested_at": "2026-06-13",
+    "visible_performance": {"views": null, "likes": null, "comments": null, "shares": null, "saves": null},
+    "transcript": "AI makes average execution free. That sounds good until you realize average content, average outreach, and average design become infinite. So the moat moves from making things to knowing what should exist.",
+    "transcript_summary": "AI reduces the cost of average execution, shifting advantage from production volume to judgment and taste.",
+    "first_3_seconds": "AI makes average execution free.",
+    "hook": "Benefit inversion: the celebrated advantage creates a new bottleneck.",
+    "core_claim": "When execution gets cheap, judgment becomes the moat.",
+    "topic_tags": ["AI", "taste", "execution", "founder judgment"],
+    "emotional_trigger": "Status anxiety for builders relying on output volume.",
+    "structure": "Inversion → consequence stack → moat shift.",
+    "retention_devices": ["unexpected downside", "list of average outputs", "bottleneck shift"],
+    "visual_style": "Direct camera, tight crop.",
+    "editing_style": "Subtle punch-ins on average and moat.",
+    "cta": "Ask what is still being treated as labor when it is now judgment.",
+    "risk_flags": []
+  }
+}

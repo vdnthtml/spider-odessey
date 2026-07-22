@@ -1,0 +1,21 @@
+{
+  "publication_id": "REPLACE_WITH_XP_ID",
+  "checkpoint": "24h",
+  "captured_at": "2026-07-23T10:00:00+05:30",
+  "source": "owner_export",
+  "quality": "verified",
+  "window": "publication_to_24h",
+  "scope": "root_post",
+  "segment_post_id": null,
+  "organic_only": true,
+  "impressions": null,
+  "likes": null,
+  "replies": null,
+  "reposts": null,
+  "quotes": null,
+  "bookmarks": null,
+  "detail_expands": null,
+  "user_profile_clicks": null,
+  "follows": null,
+  "evidence_note": "Unknown fields remain null; do not turn missing metrics into zeros."
+}

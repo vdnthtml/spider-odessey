@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-01",
+  "outcome": "ready_for_review",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-01",
+  "digest": "f9cce53c963a85cd83ca71d4d0438af08e6d756e30d08a0bc740ce42d63198d6"
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VedLensCard",
+  "type": "object",
+  "required": ["raw_input", "hidden_incentive", "ved_inversion", "system_map", "practical_takeaway", "memorable_phrase", "final_angle"],
+  "properties": {
+    "raw_input": {"type": "string"},
+    "surface_narrative": {"type": "string"},
+    "common_belief": {"type": "string"},
+    "hidden_incentive": {"type": "string"},
+    "ved_inversion": {"type": "string"},
+    "system_map": {"type": "string"},
+    "founder_scar_possible": {"type": "string"},
+    "practical_takeaway": {"type": "string"},
+    "memorable_phrase": {"type": "string"},
+    "series_fit": {"type": "string"},
+    "best_platforms": {"type": "array", "items": {"type": "string"}},
+    "risk": {"type": "string"},
+    "final_angle": {"type": "string"}
+  },
+  "additionalProperties": false
+}

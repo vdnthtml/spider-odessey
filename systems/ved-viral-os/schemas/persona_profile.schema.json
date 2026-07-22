@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Viral Content Persona Profile",
+  "type": "object",
+  "required": ["id", "display_name", "approval_owner", "content_status", "can_generate_content", "isolation", "memory_bank"],
+  "additionalProperties": true,
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z][a-z0-9_-]*$"},
+    "display_name": {"type": "string"},
+    "approval_owner": {"type": "string"},
+    "role": {"type": "string"},
+    "content_status": {"type": "string", "enum": ["active", "onboarding_required", "paused"]},
+    "can_generate_content": {"type": "boolean"},
+    "uses_ved_dogma": {"type": "boolean"},
+    "voice_profile_path": {"type": "string"},
+    "persona_root": {"type": "string"},
+    "data_root": {"type": "string"},
+    "isolation": {
+      "type": "object",
+      "required": ["inherits_from", "may_use_shared_signals", "may_use_ved_memory", "notes"],
+      "properties": {
+        "inherits_from": {"type": "array", "items": {"type": "string"}},
+        "may_use_shared_signals": {"type": "boolean"},
+        "may_use_ved_memory": {"type": "boolean"},
+        "notes": {"type": "string"}
+      }
+    },
+    "memory_bank": {
+      "type": "object",
+      "required": ["values", "accounts", "endpoints", "metrics", "content_dogma", "constraints"],
+      "properties": {
+        "values": {"type": "string"},
+        "accounts": {"type": "string"},
+        "endpoints": {"type": "string"},
+        "metrics": {"type": "string"},
+        "content_dogma": {"type": "string"},
+        "constraints": {"type": "string"}
+      }
+    },
+    "onboarding_required_fields": {"type": "array", "items": {"type": "string"}}
+  }
+}

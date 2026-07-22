@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-16",
+  "outcome": "roi_range",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-16",
+  "digest": "9640baf9bddcb69140eb39f8df0961003a75f771b9940e299f3f145439a7412a"
+}

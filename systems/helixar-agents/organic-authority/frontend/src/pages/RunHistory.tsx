@@ -1,0 +1,16 @@
+import { api } from '../api/client'
+import { useResource } from '../api/useResource'
+import { Badge, KeyValue, PageHeader, ReceiptCard, State } from '../components/UI'
+
+export default function RunHistory(){
+ const runs=useResource(api.runs,[]),decisions=useResource(api.decisions,[]),receipts=useResource(api.receipts,[]),metrics=useResource(api.metrics,[])
+ const error=runs.error||decisions.error||receipts.error||metrics.error
+ const loading=runs.loading||decisions.loading||receipts.loading||metrics.loading
+ const refresh=()=>{void runs.reload();void decisions.reload();void receipts.reload();void metrics.reload()}
+ return <><PageHeader eyebrow="RUN / DECISION / RECEIPT / METRIC TIMELINE" title="Deterministic audit trail" description="Persisted fixture runs, named decisions, append-only receipts and measurement caveats." actions={<button onClick={refresh}>Refresh timeline</button>}/>
+ {error&&<State kind="error" title="Audit timeline unavailable">{error.message}</State>}{loading&&<State kind="loading" title="Loading persisted audit records"/>}
+ <section className="card"><div className="card-head"><h2>Persisted runs</h2><Badge>{runs.data?.length??0} runs</Badge></div>{runs.data?.length?<div className="table-wrap"><table><thead><tr><th scope="col">Fixture</th><th scope="col">Reason</th><th scope="col">State</th><th scope="col">Effects</th></tr></thead><tbody>{runs.data.map(run=><tr key={run.id}><th scope="row">{run.fixture_id}</th><td>{run.reason_code}</td><td>{run.state}</td><td>{run.network_calls} calls · {run.external_writes} writes</td></tr>)}</tbody></table></div>:!loading&&<State kind="empty" title="No persisted runs">Load fixtures from the overview.</State>}</section>
+ <section className="card"><div className="card-head"><h2>Named decisions</h2><Badge>{decisions.data?.length??0} decisions</Badge></div>{decisions.data?.length?decisions.data.map(decision=><article key={decision.id} className="callout"><strong>{decision.decision.toUpperCase()} · {decision.approver}</strong><KeyValue items={[["Proposal",decision.proposal_id],["Reason",decision.reason],["Decided",decision.decided_at],["Expires",decision.expires_at],["Proposal hash",<code>{decision.proposal_hash}</code>]]}/></article>):!loading&&<State kind="empty" title="No named decisions">Approve, reject or hold an eligible proposal.</State>}</section>
+ <section className="card"><h2>Measurement plan</h2><div className="timeline"><div><strong>Now · diagnosis</strong><p>Inputs normalized; reason codes and evidence trace recorded.</p></div><div><strong>Dry run · decision</strong><p>Named local review; executor unavailable.</p></div><div><strong>7 days · fixture check</strong><p>Observe index state without causal claims.</p></div><div><strong>28 days · comparison</strong><p>Comparable fixture window required before outcome language.</p></div></div>{metrics.data?.map((m,i)=><p className="callout" key={i}>{String(m.metric_name)} · {String(m.window)} — {String(m.data_quality_caveat)}</p>)}</section>
+ <section aria-labelledby="receipts-title"><h2 id="receipts-title">Dry-run receipts</h2>{receipts.data?.length?receipts.data.map(r=><ReceiptCard key={r.id} receipt={r}/>):!loading&&<State kind="empty" title="No dry-run receipts">Only an approved eligible preview creates one.</State>}</section></>
+}

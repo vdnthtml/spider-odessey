@@ -1,0 +1,13 @@
+{
+  "input": "Virality is not views. It is transmission.",
+  "expected_output": {
+    "idea": "Virality is not views. It is transmission.",
+    "instagram": {"cover_text": "VIRALITY IS NOT VIEWS", "caption": "Views are attention. Transmission is when people carry the idea for you.", "hashtags": ["#foundercontent", "#distribution", "#startups"], "pinned_comment": "What phrase have you heard people repeat after a post?", "posting_note": "Direct camera. Identity-signaling cover."},
+    "tiktok": {"caption": "Views are cheap if nobody carries the idea.", "hashtags": ["#founders", "#contentstrategy", "#ai"], "comment_prompt": "What’s a phrase you’ve seen spread without the original post?", "posting_note": "Open with the line immediately."},
+    "youtube_shorts": {"title": "Virality Is Not Views. It Is Transmission.", "description": "A founder lens on structural virality.", "pinned_comment": "Did anyone repeat the phrase without you in the room?", "posting_note": "Complete thesis in under 60s."},
+    "x": {"one_liner": "Virality is not views. It is transmission. Views mean people saw it. Transmission means the idea escaped you.", "thread": ["Virality is not views.", "Views are attention. Transmission is propagation.", "The strongest content gives people language they carry into another room.", "Phrases beat paragraphs.", "Structural virality starts when the idea survives without the original post."], "reply_targets": ["founder content debates", "creator economy threads"], "posting_note": "Use as standalone one-liner first."},
+    "linkedin": {"opening_line": "Virality is not the same as reach.", "business_implication": "For founders, the stronger metric is whether the market repeats the language.", "post": "Virality is not the same as reach. Views mean people saw the asset. Transmission means the idea moved through the market without you pushing it. Authority is built when your language becomes useful enough for other people to repeat.", "posting_note": "Mature framing; avoid anti-metrics."},
+    "reddit": {"subreddit_fit": ["r/startups", "r/marketing", "r/socialmedia"], "native_post_or_comment": "Views measure exposure, but transmission measures whether people carry the idea elsewhere. Has anyone tracked saves/shares/reposts over raw views?", "risk_note": "No promotion.", "posting_note": "Use as comment in metrics thread first."},
+    "threads_bluesky": {"post": "Views mean people saw it. Transmission means the idea escaped you.", "posting_note": "Mirror X lightly."}
+  }
+}

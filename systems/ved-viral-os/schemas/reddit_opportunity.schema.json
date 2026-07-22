@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RedditOpportunity",
+  "type": "object",
+  "required": ["subreddit", "ved_can_contribute", "risk"],
+  "properties": {
+    "subreddit": {"type": "string"},
+    "thread_url": {"type": "string"},
+    "thread_summary": {"type": "string"},
+    "pain_language": {"type": "array", "items": {"type": "string"}},
+    "what_people_upvote": {"type": "string"},
+    "what_people_hate": {"type": "string"},
+    "ved_can_contribute": {"type": "boolean"},
+    "suggested_comment": {"type": "string"},
+    "suggested_post_if_any": {"type": "string"},
+    "risk": {"type": "string"},
+    "do_not_post_reason": {"type": "string"}
+  },
+  "additionalProperties": false
+}

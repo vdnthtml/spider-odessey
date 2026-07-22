@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-27",
+  "outcome": "rejected",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-27",
+  "digest": "04a0d4438e7ac124c3bd2964a8116e24c64ded2c62b83038f5812fa967eccc0f"
+}

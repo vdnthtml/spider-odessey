@@ -1,0 +1,12 @@
+{
+  "input": "AI is changing everything and founders need to use it or get left behind.",
+  "expected_output": {
+    "content_id": "weak-ai-hype-001",
+    "quality_score": 3,
+    "passes": false,
+    "checklist": {"clear_idea": false, "first_line_tension": false, "hidden_mechanism": false, "practical_takeaway": false, "memorable_phrase": false, "sounds_like_ved": false, "grounded": true, "avoids_petty_attack": true, "serious_builder_respect": false, "share_identity_signal": false},
+    "risk_flags": ["generic AI hype", "fake urgency", "no mechanism", "banned phrase pattern", "no takeaway"],
+    "required_edits": ["Replace vague urgency with bottleneck shift.", "Add mechanism: average execution becomes free.", "Add practical takeaway: do not outsource judgment."],
+    "improved_version": "AI does not make every founder smarter. It makes average execution cheaper. Average content, average outreach, and average design are about to become infinite. So the advantage is not who can produce more. The advantage is who knows what should exist in the first place. Use AI for execution. Do not outsource judgment."
+  }
+}

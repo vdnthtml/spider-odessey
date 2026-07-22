@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Transcript",
+  "type": "object",
+  "required": ["source_item_id", "transcript_summary", "permission_scope", "status"],
+  "properties": {
+    "id": {"type": "string"},
+    "source_item_id": {"type": "string"},
+    "language": {"type": "string"},
+    "transcript": {"type": "string"},
+    "transcript_summary": {"type": "string"},
+    "confidence": {"type": ["number", "null"]},
+    "permission_scope": {"type": "string"},
+    "status": {"type": "string"},
+    "risk_flags": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-11",
+  "outcome": "reconciled",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-11",
+  "digest": "f40e7881fc2cb68af8a75a61b6c7cfe5a5333ae7922075578f730555fbb3b0eb"
+}

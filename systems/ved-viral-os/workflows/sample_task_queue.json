@@ -1,0 +1,10 @@
+[
+  {"id":"vv-day-001","agent":"Trend + Signal Hunter Agent","priority":1,"status":"queued","task":"Find 10 signals about AI execution abundance, artificial credibility, and trust paths."},
+  {"id":"vv-day-002","agent":"Viral Pattern Memory Agent","priority":1,"status":"queued","task":"Retrieve patterns for Content is belief transfer and AI makes average execution free."},
+  {"id":"vv-day-003","agent":"Ved Lens Transformer Agent","priority":1,"status":"queued","task":"Create 5 Ved lens cards from the first 7-day ideas."},
+  {"id":"vv-day-004","agent":"Script Manifestation Agent","priority":1,"status":"queued","task":"Generate Day 1 script bundle."},
+  {"id":"vv-day-005","agent":"Platform Packager Agent","priority":1,"status":"queued","task":"Create Day 1 native platform package."},
+  {"id":"vv-day-006","agent":"Risk + Quality Guard Agent","priority":1,"status":"queued","task":"Review Day 1 package and rewrite weak drafts."},
+  {"id":"vv-day-007","agent":"Publishing Operations Agent","priority":2,"status":"waiting_approval","task":"Prepare schedule after Ved approves."},
+  {"id":"vv-week-001","agent":"Metrics + Learning Agent","priority":3,"status":"blocked_until_posts_exist","task":"Create first 30-day dashboard and wait for metrics."}
+]

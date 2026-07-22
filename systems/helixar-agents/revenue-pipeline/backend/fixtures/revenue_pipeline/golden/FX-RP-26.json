@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-26",
+  "outcome": "outcome_pending",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-26",
+  "digest": "aeeabe7de39c4f6d2ea6f6d4682f9ea702745de69b52d330fa797a2654910004"
+}

@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-04",
+  "outcome": "blocked_consent_unknown",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-04",
+  "digest": "d596fdcbd059377f0d38b1f5c3cb9699d044b9304bf049e26f91a40b6aaf84e1"
+}

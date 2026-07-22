@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-07-23",
+  "target_repo": "https://github.com/vdnthtml/spider-odessey",
+  "public_policy": "Sanitized source and system contracts only; no owner packets, private analytics, credentials, runtime state, cookies, or auth stores.",
+  "sources": {
+    "linkedin": {
+      "path": "/Users/vedantswami/Documents/Linkedin-ved",
+      "git_root": "/Users/vedantswami/Documents/Linkedin-ved",
+      "commit": "a0e58f6531b6047a48765cda97a8f66449d40599",
+      "dirty": true
+    },
+    "x": {
+      "path": "/Users/vedantswami/Projects/X-agenticsystem",
+      "git_root": "/Users/vedantswami",
+      "commit": "f85c9a708d755f831d268686f3d2571bced9cac6",
+      "dirty": true
+    },
+    "ved_viral_os": {
+      "path": "/Users/vedantswami/ved-viral-os",
+      "git_root": "/Users/vedantswami",
+      "commit": "f85c9a708d755f831d268686f3d2571bced9cac6",
+      "dirty": true
+    },
+    "openclaw_ultron": {
+      "path": "/Users/vedantswami/Projects/Agnet-Siu-production-master",
+      "git_root": "/Users/vedantswami",
+      "commit": "f85c9a708d755f831d268686f3d2571bced9cac6",
+      "dirty": true
+    },
+    "dystopia": {
+      "path": "/Users/vedantswami/Projects/Dystopia/Dystopia",
+      "git_root": "/Users/vedantswami",
+      "commit": "f85c9a708d755f831d268686f3d2571bced9cac6",
+      "dirty": true
+    }
+  }
+}

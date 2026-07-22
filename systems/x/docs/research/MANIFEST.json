@@ -1,0 +1,37 @@
+{
+  "captured_at": "2026-07-22",
+  "scope": "Parallel X research archive copied into the canonical local X Agentic System repository",
+  "files": [
+    {
+      "path": "docs/research/XAI_ORG_PUBLIC_REPOSITORY_INVENTORY_2026-07-22.md",
+      "bytes": 27487,
+      "sha256": "1dd96a7d7ffcc3b968a469bf48854f67f946fff5c4b41f6e8b544a0c6e8f2b88"
+    },
+    {
+      "path": "docs/research/X_RECOMMENDATION_HELP_DISCLOSURES_2026-07-22.md",
+      "bytes": 28130,
+      "sha256": "ae8ac7e90809e821d7df944eddd2d37ec888a7e0a2a9a927ccf4c8b3b4800739"
+    },
+    {
+      "path": "docs/research/X_FEED_RANKING_MECHANISM_MAP_2026-07-22.md",
+      "bytes": 30849,
+      "sha256": "5d734bc1e43eee92d115c46e3e617e772f8682b5e82605b931790ab29fc3c53e"
+    },
+    {
+      "path": "docs/research/X_PERSONAL_BRAND_RESEARCH_SPEC_2026-07-22.md",
+      "bytes": 42156,
+      "sha256": "c78b837de1cd97b6b30cde90a8cd3b9a62a590eb3237d96486dbe3e96fdc1eff"
+    },
+    {
+      "path": "docs/research/sources/2025_X_DSA_SYSTEMIC_RISK_REPORT_EXTRACT.txt",
+      "bytes": 177311,
+      "sha256": "ca1101bf3a5f4965837f6c63bb852c12590c5e901636f9a37e5a5261243d6da9"
+    },
+    {
+      "path": "docs/research/sources/2025_X_DSA_SYSTEMIC_RISK_REPORT.pdf",
+      "bytes": 3806969,
+      "sha256": "6c5820322d6e845ab9ac52ebaea77abca4fae1930e5f1f8919ac8590f0bfe2c2",
+      "canonical_url": "https://transparency.x.com/content/dam/transparency-twitter/dsa/2025-x-dsa-sra-summary-report.pdf"
+    }
+  ]
+}

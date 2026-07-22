@@ -1,0 +1,316 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SignalCard",
+  "type": "object",
+  "required": [
+    "signal",
+    "source",
+    "what_happened",
+    "why_people_care",
+    "surface_narrative",
+    "hidden_incentive",
+    "contrarian_angle",
+    "ved_relevance",
+    "content_pillar",
+    "possible_hook",
+    "evidence_links",
+    "risk_level",
+    "scores",
+    "final_priority"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "signal": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "source_type": {
+      "type": "string",
+      "enum": [
+        "world_signal",
+        "platform_trend",
+        "competitor_content",
+        "personal_metric",
+        "audience_comment",
+        "manual_note",
+        "x_thread",
+        "linkedin_post",
+        "tech_news",
+        "instagram_reel",
+        "product_launch",
+        "hacker_news",
+        "github_trending",
+        "huggingface",
+        "arxiv",
+        "youtube_short",
+        "tiktok_trend"
+      ]
+    },
+    "url": {
+      "type": "string"
+    },
+    "captured_at": {
+      "type": "string"
+    },
+    "what_happened": {
+      "type": "string"
+    },
+    "why_people_care": {
+      "type": "string"
+    },
+    "surface_narrative": {
+      "type": "string"
+    },
+    "hidden_incentive": {
+      "type": "string"
+    },
+    "contrarian_angle": {
+      "type": "string"
+    },
+    "ved_relevance": {
+      "type": "string"
+    },
+    "content_pillar": {
+      "type": "string"
+    },
+    "possible_hook": {
+      "type": "string"
+    },
+    "evidence_links": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "risk_level": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "scores": {
+      "type": "object",
+      "required": [
+        "ved_lens_fit",
+        "audience_pain",
+        "contrarian_potential",
+        "timeliness",
+        "platform_fit",
+        "shareability",
+        "founder_credibility_fit",
+        "helixar_bridge",
+        "evidence_strength",
+        "risk_level"
+      ],
+      "properties": {
+        "ved_lens_fit": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 10
+        },
+        "audience_pain": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 10
+        },
+        "contrarian_potential": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 10
+        },
+        "timeliness": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 10
+        },
+        "platform_fit": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 10
+        },
+        "shareability": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 10
+        },
+        "founder_credibility_fit": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 10
+        },
+        "helixar_bridge": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 10
+        },
+        "evidence_strength": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 10
+        },
+        "risk_level": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 10
+        }
+      },
+      "additionalProperties": false
+    },
+    "final_priority": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 10
+    },
+    "angle_variants": {
+      "type": "object",
+      "properties": {
+        "bullshit_audit": {
+          "type": "string"
+        },
+        "founder_reality": {
+          "type": "string"
+        },
+        "systems_behind_success": {
+          "type": "string"
+        },
+        "future_belief": {
+          "type": "string"
+        },
+        "structural_virality": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "signal_id": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string"
+    },
+    "topic": {
+      "type": "string"
+    },
+    "entities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "summary": {
+      "type": "string"
+    },
+    "why_ved_should_care": {
+      "type": "string"
+    },
+    "platforms_detected": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_count": {
+      "type": "number"
+    },
+    "social_heat": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "business_relevance": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "ved_lens_fit": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "content_potential": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "recommended_action": {
+      "type": "string",
+      "enum": [
+        "post",
+        "monitor",
+        "ignore"
+      ]
+    },
+    "viral_relevance_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "trend_verdict": {
+      "type": "string",
+      "enum": [
+        "create_today",
+        "create_if_angle_strong",
+        "monitor",
+        "ignore"
+      ]
+    },
+    "diffusion_scores": {
+      "type": "object",
+      "properties": {
+        "cross_platform_heat": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "audience_familiarity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "ved_lens_fit": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "novel_angle_delta": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "debate_potential": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "business_relevance": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "timing_urgency": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "fluff_risk": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "viral_relevance_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

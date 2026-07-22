@@ -1,0 +1,17 @@
+{
+  "publication_id": "REPLACE_WITH_XP_ID",
+  "worked": "State the exact reader value or evidence that worked.",
+  "failed": "State the weak point or evidence that failed.",
+  "unexpected": "Record surprises without turning them into causal claims.",
+  "reply_quality": "unknown",
+  "audience_fit": "unknown",
+  "pain_discovered": "",
+  "proof_discovered": "",
+  "business_outcomes": {
+    "qualified_dms": null,
+    "collaboration_requests": null,
+    "leads": null
+  },
+  "reviewed_by": "Vedant"
+}
+

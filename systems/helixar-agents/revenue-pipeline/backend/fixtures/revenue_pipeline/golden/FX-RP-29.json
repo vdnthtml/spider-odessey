@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-29",
+  "outcome": "retire_candidate",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-29",
+  "digest": "79fea791e8b2f511ba7dee098fdf1af71dd2eeb752c0f21c959587586f24bc89"
+}

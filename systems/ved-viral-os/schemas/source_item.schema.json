@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SourceItem",
+  "type": "object",
+  "required": ["source_platform", "url_or_file", "ingested_at", "status"],
+  "properties": {
+    "id": {"type": "string"},
+    "source_platform": {"type": "string"},
+    "creator": {"type": "string"},
+    "url_or_file": {"type": "string"},
+    "source_url_hash": {"type": "string"},
+    "title_or_caption": {"type": "string"},
+    "published_at": {"type": ["string", "null"]},
+    "ingested_at": {"type": "string"},
+    "ownership_status": {"type": "string", "enum": ["owned", "permission_granted", "public_metadata_only", "unknown"]},
+    "visible_performance": {"type": "object"},
+    "topic_tags": {"type": "array", "items": {"type": "string"}},
+    "status": {"type": "string"},
+    "risk_flags": {"type": "array", "items": {"type": "string"}},
+    "metadata": {"type": "object"}
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-18",
+  "outcome": "mixed_currency",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-18",
+  "digest": "ef95c9543fa313f51c89384a252c3f3b4a35736a4963240b47f6c90865f84d5e"
+}

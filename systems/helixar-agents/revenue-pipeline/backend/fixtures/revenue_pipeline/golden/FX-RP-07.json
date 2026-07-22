@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-07",
+  "outcome": "stale",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-07",
+  "digest": "9477ee12a75cf49726399f6c775c24e6a2895822efe2f2fce2e74802a32d9836"
+}

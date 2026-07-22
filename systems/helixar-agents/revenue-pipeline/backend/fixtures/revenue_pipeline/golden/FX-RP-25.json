@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-25",
+  "outcome": "canonical_merge",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-25",
+  "digest": "f3a776968e24d9820121d9fcf392e66706419c3e334eb282b1f67cf464e1e253"
+}

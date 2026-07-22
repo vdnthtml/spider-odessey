@@ -1,0 +1,5 @@
+import {render,screen,cleanup} from '@testing-library/react'; import {afterEach,describe,it,expect} from 'vitest'; import {MemoryRouter} from 'react-router-dom'; import App from '../App';
+afterEach(cleanup);
+const routes=[['/','Field Overview'],['/opportunities','Opportunity Board'],['/opportunities/SYN-OPP-001','Opportunity Dossier'],['/recommendations','Kuber Review Queue'],['/attribution','Janus Attribution Lab'],['/economics','Dhan Economics'],['/data-health','Data Health & Provenance'],['/approvals','Decisions & Receipts'],['/policy','Policy & Gates']];
+describe('all nine routes',()=>{for(const [route,title] of routes)it(route,()=>{render(<MemoryRouter initialEntries={[route]}><App/></MemoryRouter>);expect(screen.getByText('Synthetic demo only · no CRM · no PII · no outbound')).toBeVisible();expect(screen.getByRole('heading',{name:title})).toBeVisible()})});
+it('documents full state contract',()=>{render(<MemoryRouter><App/></MemoryRouter>);expect(screen.getByText(/Loading · Empty · Partial · Stale · Invalid/)).toBeVisible()});

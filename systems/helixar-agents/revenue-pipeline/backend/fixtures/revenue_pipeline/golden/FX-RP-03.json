@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-03",
+  "outcome": "verify_consent",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-03",
+  "digest": "1a1055e64c777494c3d4f3d790c8c96d3b5dfe4108f5d64937fd15f2e67b5df6"
+}

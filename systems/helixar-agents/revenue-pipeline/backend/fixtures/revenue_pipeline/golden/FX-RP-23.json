@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-23",
+  "outcome": "route_absent",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-23",
+  "digest": "8f0d5ac93d8a3fec9b168c93391cfda0863bc89dc0c15c98f5325f38c90d1ca7"
+}

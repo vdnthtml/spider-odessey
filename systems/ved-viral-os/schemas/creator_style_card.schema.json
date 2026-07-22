@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CreatorStyleCard",
+  "type": "object",
+  "required": ["creator", "content_archetype", "what_is_copyable", "what_is_not_copyable", "ved_adaptation_rule"],
+  "properties": {
+    "creator": {"type": "string"},
+    "platforms": {"type": "array", "items": {"type": "string"}},
+    "content_archetype": {"type": "string"},
+    "dominant_topics": {"type": "array", "items": {"type": "string"}},
+    "belief_system": {"type": "string"},
+    "enemy": {"type": "string"},
+    "audience_promise": {"type": "string"},
+    "hook_patterns": {"type": "array", "items": {"type": "string"}},
+    "opening_phrases": {"type": "array", "items": {"type": "string"}},
+    "average_structure": {"type": "string"},
+    "visual_pattern": {"type": "string"},
+    "editing_pattern": {"type": "string"},
+    "retention_devices": {"type": "array", "items": {"type": "string"}},
+    "cta_patterns": {"type": "array", "items": {"type": "string"}},
+    "why_people_follow": {"type": "string"},
+    "what_is_copyable": {"type": "array", "items": {"type": "string"}},
+    "what_is_not_copyable": {"type": "array", "items": {"type": "string"}},
+    "ved_adaptation_rule": {"type": "string"},
+    "example_ved_angles": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": false
+}

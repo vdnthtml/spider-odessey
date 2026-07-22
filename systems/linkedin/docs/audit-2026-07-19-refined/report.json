@@ -1,0 +1,440 @@
+{
+  "command": {
+    "title": "Command Center",
+    "bodyWidth": 1600,
+    "viewportWidth": 1600,
+    "documentHeight": 1938,
+    "tinyCount": 3,
+    "tiny": [
+      {
+        "text": "Longest streak",
+        "size": 8
+      },
+      {
+        "text": "Best contribution",
+        "size": 8
+      },
+      {
+        "text": "Graph reuse",
+        "size": 8
+      }
+    ],
+    "clipped": [
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "2026-05-25: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "2026-05-26: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "2026-05-27: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "2026-05-28: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "2026-05-29: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "2026-05-30: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "2026-05-31: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "2026-06-01: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "2026-06-02: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "2026-06-03: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "2026-06-04: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "2026-06-05: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "2026-06-06: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "2026-06-07: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "2026-06-08: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "2026-06-09: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "2026-06-10: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "2026-06-11: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "2026-06-12: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "2026-06-13: 0 posts"
+      }
+    ]
+  },
+  "content": {
+    "title": "Content Studio",
+    "bodyWidth": 1600,
+    "viewportWidth": 1600,
+    "documentHeight": 1303,
+    "tinyCount": 2,
+    "tiny": [
+      {
+        "text": "13 reusable connections",
+        "size": 8
+      },
+      {
+        "text": "Waiting for the next LinkedIn profile sync.",
+        "size": 8
+      }
+    ],
+    "clipped": []
+  },
+  "schedule": {
+    "title": "Schedule",
+    "bodyWidth": 1600,
+    "viewportWidth": 1600,
+    "documentHeight": 1799,
+    "tinyCount": 1,
+    "tiny": [
+      {
+        "text": "Drafting, evidence, images and approval are system states. Change the publishing",
+        "size": 8
+      }
+    ],
+    "clipped": [
+      {
+        "tag": "DIV",
+        "className": "timeline-ruler",
+        "text": "Day 1Day 3Day 6Day 9Day 12Day 15Day 18Day 21Day 24Day 27Day 30"
+      },
+      {
+        "tag": "DIV",
+        "className": "today-marker",
+        "text": "Now"
+      }
+    ]
+  },
+  "performance": {
+    "title": "Performance",
+    "bodyWidth": 1600,
+    "viewportWidth": 1600,
+    "documentHeight": 1474,
+    "tinyCount": 0,
+    "tiny": [],
+    "clipped": []
+  },
+  "graph": {
+    "title": "Resource Graph",
+    "bodyWidth": 1600,
+    "viewportWidth": 1600,
+    "documentHeight": 1402,
+    "tinyCount": 0,
+    "tiny": [],
+    "clipped": [
+      {
+        "tag": "DIV",
+        "className": "infinite-canvas-stage",
+        "text": "supportssupportssupportsshapedshapedshapedshapedmeasuredretainedmeasuredretained"
+      },
+      {
+        "tag": "EM",
+        "className": "",
+        "text": "Show the artifact first"
+      },
+      {
+        "tag": "EM",
+        "className": "",
+        "text": "Contrarian correction"
+      },
+      {
+        "tag": "EM",
+        "className": "",
+        "text": "314 saves · 122 follows"
+      },
+      {
+        "tag": "EM",
+        "className": "",
+        "text": "149 saves · 64 follows"
+      },
+      {
+        "tag": "EM",
+        "className": "",
+        "text": "286 saves · 92 follows"
+      },
+      {
+        "tag": "EM",
+        "className": "",
+        "text": "244 saves · 103 follows"
+      }
+    ]
+  },
+  "experiments": {
+    "title": "Experiments",
+    "bodyWidth": 1600,
+    "viewportWidth": 1600,
+    "documentHeight": 1997,
+    "tinyCount": 0,
+    "tiny": [],
+    "clipped": [
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "Drafting"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "Approved"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "Published"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "Measuring"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "Measuring"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "Measuring"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "Measuring"
+      },
+      {
+        "tag": "SPAN",
+        "className": "visually-hidden",
+        "text": "Measuring"
+      }
+    ]
+  },
+  "audience": {
+    "title": "Audience & ICP",
+    "bodyWidth": 1600,
+    "viewportWidth": 1600,
+    "documentHeight": 1732,
+    "tinyCount": 0,
+    "tiny": [],
+    "clipped": []
+  },
+  "knowledge": {
+    "title": "Vedant Brain",
+    "bodyWidth": 1600,
+    "viewportWidth": 1600,
+    "documentHeight": 1066,
+    "tinyCount": 0,
+    "tiny": [],
+    "clipped": []
+  },
+  "settings": {
+    "title": "Settings & Data",
+    "bodyWidth": 1600,
+    "viewportWidth": 1600,
+    "documentHeight": 1671,
+    "tinyCount": 0,
+    "tiny": [],
+    "clipped": []
+  },
+  "responsive-1280": {
+    "command": {
+      "bodyWidth": 1280,
+      "viewportWidth": 1280,
+      "overflow": false
+    },
+    "content": {
+      "bodyWidth": 1280,
+      "viewportWidth": 1280,
+      "overflow": false
+    },
+    "schedule": {
+      "bodyWidth": 1280,
+      "viewportWidth": 1280,
+      "overflow": false
+    },
+    "performance": {
+      "bodyWidth": 1280,
+      "viewportWidth": 1280,
+      "overflow": false
+    },
+    "graph": {
+      "bodyWidth": 1280,
+      "viewportWidth": 1280,
+      "overflow": false
+    },
+    "experiments": {
+      "bodyWidth": 1280,
+      "viewportWidth": 1280,
+      "overflow": false
+    },
+    "audience": {
+      "bodyWidth": 1280,
+      "viewportWidth": 1280,
+      "overflow": false
+    },
+    "knowledge": {
+      "bodyWidth": 1280,
+      "viewportWidth": 1280,
+      "overflow": false
+    },
+    "settings": {
+      "bodyWidth": 1280,
+      "viewportWidth": 1280,
+      "overflow": false
+    }
+  },
+  "responsive-900": {
+    "command": {
+      "bodyWidth": 900,
+      "viewportWidth": 900,
+      "overflow": false
+    },
+    "content": {
+      "bodyWidth": 900,
+      "viewportWidth": 900,
+      "overflow": false
+    },
+    "schedule": {
+      "bodyWidth": 900,
+      "viewportWidth": 900,
+      "overflow": false
+    },
+    "performance": {
+      "bodyWidth": 900,
+      "viewportWidth": 900,
+      "overflow": false
+    },
+    "graph": {
+      "bodyWidth": 900,
+      "viewportWidth": 900,
+      "overflow": false
+    },
+    "experiments": {
+      "bodyWidth": 900,
+      "viewportWidth": 900,
+      "overflow": false
+    },
+    "audience": {
+      "bodyWidth": 900,
+      "viewportWidth": 900,
+      "overflow": false
+    },
+    "knowledge": {
+      "bodyWidth": 900,
+      "viewportWidth": 900,
+      "overflow": false
+    },
+    "settings": {
+      "bodyWidth": 900,
+      "viewportWidth": 900,
+      "overflow": false
+    }
+  },
+  "responsive-430": {
+    "command": {
+      "bodyWidth": 430,
+      "viewportWidth": 430,
+      "overflow": false
+    },
+    "content": {
+      "bodyWidth": 430,
+      "viewportWidth": 430,
+      "overflow": false
+    },
+    "schedule": {
+      "bodyWidth": 430,
+      "viewportWidth": 430,
+      "overflow": false
+    },
+    "performance": {
+      "bodyWidth": 430,
+      "viewportWidth": 430,
+      "overflow": false
+    },
+    "graph": {
+      "bodyWidth": 430,
+      "viewportWidth": 430,
+      "overflow": false
+    },
+    "experiments": {
+      "bodyWidth": 430,
+      "viewportWidth": 430,
+      "overflow": false
+    },
+    "audience": {
+      "bodyWidth": 430,
+      "viewportWidth": 430,
+      "overflow": false
+    },
+    "knowledge": {
+      "bodyWidth": 430,
+      "viewportWidth": 430,
+      "overflow": false
+    },
+    "settings": {
+      "bodyWidth": 430,
+      "viewportWidth": 430,
+      "overflow": false
+    }
+  }
+}

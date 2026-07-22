@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-06",
+  "outcome": "open_alone_insufficient",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-06",
+  "digest": "7725c74090722e62e8d7946a378db6a5a5da244e64c4b1a47e62d375ce9db647"
+}

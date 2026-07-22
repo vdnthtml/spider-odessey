@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TranscriptSegment",
+  "type": "object",
+  "required": ["transcript_id", "start_sec", "end_sec", "text"],
+  "properties": {
+    "id": {"type": "string"},
+    "transcript_id": {"type": "string"},
+    "start_sec": {"type": "number"},
+    "end_sec": {"type": "number"},
+    "text": {"type": "string"},
+    "label": {"type": "string"},
+    "metadata": {"type": "object"}
+  },
+  "additionalProperties": false
+}

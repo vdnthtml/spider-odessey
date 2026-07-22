@@ -1,0 +1,5 @@
+# Preserve imported source/knowledge snapshots exactly; validate authored handoff files separately.
+systems/** -whitespace
+knowledge/** -whitespace
+FILE_INVENTORY.csv -whitespace
+CHECKSUMS.sha256 -whitespace

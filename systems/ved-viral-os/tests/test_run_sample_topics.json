@@ -1,0 +1,39 @@
+{
+  "test_run_name": "Ved dogma seed topics",
+  "date": "2026-06-13",
+  "topics": [
+    "Content is belief transfer",
+    "AI makes average execution free",
+    "Artificial credibility",
+    "Structural virality is transmission",
+    "Stop copying the visible layer",
+    "Follow the incentive",
+    "Humans own taste. Agents own execution."
+  ],
+  "sample_outputs": [
+    {
+      "topic": "Content is belief transfer",
+      "ved_lens": "Posting is the visible layer; belief transfer is the invisible layer.",
+      "script_hook": "Content is not posting.",
+      "platform_fit": ["IG Reels", "TikTok", "YouTube Shorts", "X", "LinkedIn"]
+    },
+    {
+      "topic": "AI makes average execution free",
+      "ved_lens": "Average output becomes infinite, so taste and judgment become the moat.",
+      "script_hook": "AI makes average execution free. That is not the win people think it is.",
+      "platform_fit": ["IG Reels", "TikTok", "X", "LinkedIn"]
+    },
+    {
+      "topic": "Artificial credibility",
+      "ved_lens": "Legitimacy signals are easier to copy than substance.",
+      "script_hook": "The internet has too much artificial credibility.",
+      "platform_fit": ["X", "LinkedIn", "Reddit", "Shorts"]
+    },
+    {
+      "topic": "Structural virality is transmission",
+      "ved_lens": "Views mean people saw it; transmission means the idea escaped you.",
+      "script_hook": "Virality is not views.",
+      "platform_fit": ["IG Reels", "TikTok", "YouTube Shorts", "X"]
+    }
+  ]
+}

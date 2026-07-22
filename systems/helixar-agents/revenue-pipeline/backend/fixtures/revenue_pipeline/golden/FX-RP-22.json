@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-22",
+  "outcome": "invalidated",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-22",
+  "digest": "716c863989a0c1273556a860ee4223ac168c892a6569c488ebbe43b033f883f4"
+}

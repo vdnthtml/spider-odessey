@@ -1,0 +1,41 @@
+# secrets and identity
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*
+*cookie*
+*session*
+
+# dependencies/builds
+node_modules/
+.venv/
+venv/
+dist/
+build/
+.next/
+coverage/
+playwright-report/
+test-results/
+
+# runtime state
+*.db
+*.db-*
+*.sqlite*
+data/state/
+logs/
+cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+*.tsbuildinfo
+.DS_Store
+
+# confidential handoff
+private-sources/
+*.private.zip

@@ -1,0 +1,2249 @@
+{
+  "command": {
+    "h1": "Command Center",
+    "headings": [
+      {
+        "text": "Command Center",
+        "size": "35.2px",
+        "line": "40.48px"
+      },
+      {
+        "text": "Every post is a commit to the system",
+        "size": "18px",
+        "line": "normal"
+      },
+      {
+        "text": "The content lifecycle",
+        "size": "14px",
+        "line": "normal"
+      },
+      {
+        "text": "Posts, contribution and next action",
+        "size": "14px",
+        "line": "normal"
+      },
+      {
+        "text": "One clean boundary",
+        "size": "14px",
+        "line": "normal"
+      },
+      {
+        "text": "Recent contributions",
+        "size": "14px",
+        "line": "normal"
+      },
+      {
+        "text": "Publish “The content lifecycle”",
+        "size": "17px",
+        "line": "21.25px"
+      }
+    ],
+    "sizes": {
+      "14px": 90,
+      "9px": 33,
+      "8px": 75,
+      "11px": 16,
+      "10px": 6,
+      "35.2px": 1,
+      "12px": 2,
+      "36px": 1,
+      "28px": 3,
+      "18px": 1,
+      "7px": 24,
+      "17px": 1
+    },
+    "tiny": [
+      {
+        "text": "LinkedIn control room",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Operate",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "Intelligence",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "System",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "Publishing stays human-controlled",
+        "size": "9px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "VS",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Operator",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "Today · LinkedIn operating system",
+        "size": "8px",
+        "tag": "DIV",
+        "class": "eyebrow"
+      },
+      {
+        "text": "Analytics awaiting access",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-warning"
+      },
+      {
+        "text": "Connected impressions",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "1,000,000",
+        "size": "8px",
+        "tag": "B",
+        "class": ""
+      },
+      {
+        "text": "Posts shipped",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "5 active days · 1 ready",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "Knowledge retained",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "source → pattern → post → result edges",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "Follower change",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "30 days left in sprint",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "Publishing contributions",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "eyebrow"
+      },
+      {
+        "text": "latest streak",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "5 active days",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      }
+    ],
+    "clipped": [
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 134,
+        "dy": 16,
+        "text": "2026-05-25: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 135,
+        "dy": 16,
+        "text": "2026-05-26: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 133,
+        "dy": 16,
+        "text": "2026-05-27: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 135,
+        "dy": 16,
+        "text": "2026-05-28: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 135,
+        "dy": 16,
+        "text": "2026-05-29: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 135,
+        "dy": 16,
+        "text": "2026-05-30: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 133,
+        "dy": 16,
+        "text": "2026-05-31: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 133,
+        "dy": 16,
+        "text": "2026-06-01: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 135,
+        "dy": 16,
+        "text": "2026-06-02: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 135,
+        "dy": 16,
+        "text": "2026-06-03: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 135,
+        "dy": 16,
+        "text": "2026-06-04: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 135,
+        "dy": 16,
+        "text": "2026-06-05: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 135,
+        "dy": 16,
+        "text": "2026-06-06: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 134,
+        "dy": 16,
+        "text": "2026-06-07: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 135,
+        "dy": 16,
+        "text": "2026-06-08: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 135,
+        "dy": 16,
+        "text": "2026-06-09: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 133,
+        "dy": 16,
+        "text": "2026-06-10: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 131,
+        "dy": 16,
+        "text": "2026-06-11: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 133,
+        "dy": 16,
+        "text": "2026-06-12: 0 posts"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 133,
+        "dy": 16,
+        "text": "2026-06-13: 0 posts"
+      }
+    ],
+    "smallTargets": [
+      {
+        "text": "Notifications",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      },
+      {
+        "text": "2026-05-25: 0 posts",
+        "h": 13,
+        "tag": "A",
+        "class": "contribution-cell level-0 "
+      },
+      {
+        "text": "2026-05-26: 0 posts",
+        "h": 13,
+        "tag": "A",
+        "class": "contribution-cell level-0 "
+      },
+      {
+        "text": "2026-05-27: 0 posts",
+        "h": 13,
+        "tag": "A",
+        "class": "contribution-cell level-0 "
+      },
+      {
+        "text": "2026-05-28: 0 posts",
+        "h": 13,
+        "tag": "A",
+        "class": "contribution-cell level-0 "
+      },
+      {
+        "text": "2026-05-29: 0 posts",
+        "h": 13,
+        "tag": "A",
+        "class": "contribution-cell level-0 "
+      },
+      {
+        "text": "2026-05-30: 0 posts",
+        "h": 13,
+        "tag": "A",
+        "class": "contribution-cell level-0 "
+      },
+      {
+        "text": "2026-05-31: 0 posts",
+        "h": 13,
+        "tag": "A",
+        "class": "contribution-cell level-0 "
+      },
+      {
+        "text": "2026-06-01: 0 posts",
+        "h": 13,
+        "tag": "A",
+        "class": "contribution-cell level-0 "
+      },
+      {
+        "text": "2026-06-02: 0 posts",
+        "h": 13,
+        "tag": "A",
+        "class": "contribution-cell level-0 "
+      },
+      {
+        "text": "2026-06-03: 0 posts",
+        "h": 13,
+        "tag": "A",
+        "class": "contribution-cell level-0 "
+      },
+      {
+        "text": "2026-06-04: 0 posts",
+        "h": 13,
+        "tag": "A",
+        "class": "contribution-cell level-0 "
+      },
+      {
+        "text": "2026-06-05: 0 posts",
+        "h": 13,
+        "tag": "A",
+        "class": "contribution-cell level-0 "
+      },
+      {
+        "text": "2026-06-06: 0 posts",
+        "h": 13,
+        "tag": "A",
+        "class": "contribution-cell level-0 "
+      },
+      {
+        "text": "2026-06-07: 0 posts",
+        "h": 13,
+        "tag": "A",
+        "class": "contribution-cell level-0 "
+      },
+      {
+        "text": "2026-06-08: 0 posts",
+        "h": 13,
+        "tag": "A",
+        "class": "contribution-cell level-0 "
+      },
+      {
+        "text": "2026-06-09: 0 posts",
+        "h": 13,
+        "tag": "A",
+        "class": "contribution-cell level-0 "
+      },
+      {
+        "text": "2026-06-10: 0 posts",
+        "h": 13,
+        "tag": "A",
+        "class": "contribution-cell level-0 "
+      },
+      {
+        "text": "2026-06-11: 0 posts",
+        "h": 13,
+        "tag": "A",
+        "class": "contribution-cell level-0 "
+      },
+      {
+        "text": "2026-06-12: 0 posts",
+        "h": 13,
+        "tag": "A",
+        "class": "contribution-cell level-0 "
+      }
+    ],
+    "bodyOverflow": 0,
+    "height": 1733
+  },
+  "content": {
+    "h1": "Content Studio",
+    "headings": [
+      {
+        "text": "Content Studio",
+        "size": "35.2px",
+        "line": "40.48px"
+      },
+      {
+        "text": "8 posts",
+        "size": "15px",
+        "line": "normal"
+      },
+      {
+        "text": "Post media",
+        "size": "14px",
+        "line": "normal"
+      },
+      {
+        "text": "Why this post exists",
+        "size": "14px",
+        "line": "normal"
+      },
+      {
+        "text": "Ship check",
+        "size": "14px",
+        "line": "normal"
+      }
+    ],
+    "sizes": {
+      "14px": 5,
+      "9px": 15,
+      "8px": 37,
+      "11px": 9,
+      "10px": 5,
+      "35.2px": 1,
+      "12px": 1,
+      "15px": 1,
+      "7px": 20,
+      "23px": 1
+    },
+    "tiny": [
+      {
+        "text": "LinkedIn control room",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Operate",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "Intelligence",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "System",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "Publishing stays human-controlled",
+        "size": "9px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "VS",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Operator",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "Writing workspace",
+        "size": "8px",
+        "tag": "DIV",
+        "class": "eyebrow"
+      },
+      {
+        "text": "Posted",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-neutral"
+      },
+      {
+        "text": "Content queue",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "eyebrow"
+      },
+      {
+        "text": "Open post",
+        "size": "7px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Stop guessing the feed",
+        "size": "9px",
+        "tag": "STRONG",
+        "class": ""
+      },
+      {
+        "text": "74,900 impressions",
+        "size": "7px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "posted",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-accent"
+      },
+      {
+        "text": "The operator is the bottleneck",
+        "size": "9px",
+        "tag": "STRONG",
+        "class": ""
+      },
+      {
+        "text": "66,800 impressions",
+        "size": "7px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "posted",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-accent"
+      },
+      {
+        "text": "The content lifecycle",
+        "size": "9px",
+        "tag": "STRONG",
+        "class": ""
+      },
+      {
+        "text": "Builder-engineers",
+        "size": "7px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "approved",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-accent"
+      }
+    ],
+    "clipped": [],
+    "smallTargets": [
+      {
+        "text": "Notifications",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      },
+      {
+        "text": "New post",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button accent"
+      }
+    ],
+    "bodyOverflow": 0,
+    "height": 1270
+  },
+  "schedule": {
+    "h1": "Schedule",
+    "headings": [
+      {
+        "text": "Schedule",
+        "size": "35.2px",
+        "line": "40.48px"
+      },
+      {
+        "text": "Strategy phases and post windows",
+        "size": "14px",
+        "line": "normal"
+      },
+      {
+        "text": "Every day has one clear state",
+        "size": "14px",
+        "line": "normal"
+      }
+    ],
+    "sizes": {
+      "14px": 4,
+      "9px": 38,
+      "8px": 18,
+      "11px": 9,
+      "10px": 3,
+      "35.2px": 1,
+      "12px": 1,
+      "25px": 4,
+      "7px": 84,
+      "16px": 30
+    },
+    "tiny": [
+      {
+        "text": "LinkedIn control room",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Operate",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "Intelligence",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "System",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "Publishing stays human-controlled",
+        "size": "9px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "VS",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Operator",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "Publishing map",
+        "size": "8px",
+        "tag": "DIV",
+        "class": "eyebrow"
+      },
+      {
+        "text": "Posts mapped",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Across the 30-day sprint",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "Ready to publish",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Human approval complete",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "Posted",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Logged from Content Studio",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "Default time",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Asia/Kolkata · editable per post",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "Sprint timeline",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "eyebrow"
+      },
+      {
+        "text": "30 days",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-neutral"
+      },
+      {
+        "text": "Day 1",
+        "size": "7px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Day 3",
+        "size": "7px",
+        "tag": "SPAN",
+        "class": ""
+      }
+    ],
+    "clipped": [
+      {
+        "tag": "DIV",
+        "class": "timeline-ruler",
+        "dx": 12,
+        "dy": 0,
+        "text": "Day 1Day 3Day 6Day 9Day 12Day 15Day 18Day 21Day 24Day 27Day "
+      },
+      {
+        "tag": "DIV",
+        "class": "today-marker",
+        "dx": 13,
+        "dy": 0,
+        "text": "Now"
+      }
+    ],
+    "smallTargets": [
+      {
+        "text": "Notifications",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      },
+      {
+        "text": "Open Content Studio",
+        "h": 27,
+        "tag": "A",
+        "class": "button ghost small"
+      }
+    ],
+    "bodyOverflow": 0,
+    "height": 1708
+  },
+  "performance": {
+    "h1": "Performance",
+    "headings": [
+      {
+        "text": "Performance",
+        "size": "35.2px",
+        "line": "40.48px"
+      },
+      {
+        "text": "By format",
+        "size": "14px",
+        "line": "normal"
+      },
+      {
+        "text": "By day",
+        "size": "14px",
+        "line": "normal"
+      },
+      {
+        "text": "By format",
+        "size": "14px",
+        "line": "normal"
+      },
+      {
+        "text": "By ICP",
+        "size": "14px",
+        "line": "normal"
+      },
+      {
+        "text": "By hook",
+        "size": "14px",
+        "line": "normal"
+      },
+      {
+        "text": "By proof type",
+        "size": "14px",
+        "line": "normal"
+      },
+      {
+        "text": "Latest totals & checkpoint deltas",
+        "size": "14px",
+        "line": "normal"
+      }
+    ],
+    "sizes": {
+      "14px": 9,
+      "9px": 47,
+      "8px": 67,
+      "11px": 11,
+      "10px": 7,
+      "35.2px": 1,
+      "12px": 1,
+      "21px": 4,
+      "7px": 25
+    },
+    "tiny": [
+      {
+        "text": "LinkedIn control room",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Operate",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "Intelligence",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "System",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "Publishing stays human-controlled",
+        "size": "9px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "VS",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Operator",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "Automatic LinkedIn analytics",
+        "size": "8px",
+        "tag": "DIV",
+        "class": "eyebrow"
+      },
+      {
+        "text": "DEMO snapshots until LinkedIn connects",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "Unknown values excluded",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "Reactions + comments + reposts",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "Official LinkedIn attribution when available",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "Algorithm delivery",
+        "size": "9px",
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "Audience resonance",
+        "size": "9px",
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "ICP quality",
+        "size": "9px",
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "Normalized comparison",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "eyebrow"
+      },
+      {
+        "text": "Rates + n",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-neutral"
+      },
+      {
+        "text": "image",
+        "size": "9px",
+        "tag": "STRONG",
+        "class": ""
+      },
+      {
+        "text": "74.46% · n=6",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Leaderboards include sample size. Treat n<3 as directional, never a wi",
+        "size": "8px",
+        "tag": "DIV",
+        "class": "sample-warning"
+      }
+    ],
+    "clipped": [],
+    "smallTargets": [
+      {
+        "text": "Notifications",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      },
+      {
+        "text": "Algorithm delivery",
+        "h": 29,
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "Audience resonance",
+        "h": 29,
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "ICP quality",
+        "h": 29,
+        "tag": "BUTTON",
+        "class": ""
+      }
+    ],
+    "bodyOverflow": 0,
+    "height": 1255
+  },
+  "graph": {
+    "h1": "Resource Graph",
+    "headings": [
+      {
+        "text": "Resource Graph",
+        "size": "35.2px",
+        "line": "40.48px"
+      },
+      {
+        "text": "Make the human boundary visible",
+        "size": "16px",
+        "line": "19.2px"
+      }
+    ],
+    "sizes": {
+      "14px": 8,
+      "9px": 38,
+      "8px": 47,
+      "11px": 9,
+      "10px": 32,
+      "35.2px": 1,
+      "12px": 2,
+      "18px": 4,
+      "7px": 38,
+      "16px": 1
+    },
+    "tiny": [
+      {
+        "text": "LinkedIn control room",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Operate",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "Intelligence",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "System",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "Publishing stays human-controlled",
+        "size": "9px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "VS",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Operator",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "Content intelligence",
+        "size": "8px",
+        "tag": "DIV",
+        "class": "eyebrow"
+      },
+      {
+        "text": "References, patterns, posts and results stay linked on this device.",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "live connections",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "measured patterns",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "connected output",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Strongest connection",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "29",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-accent"
+      },
+      {
+        "text": "8",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-neutral"
+      },
+      {
+        "text": "All",
+        "size": "9px",
+        "tag": "BUTTON",
+        "class": "active"
+      },
+      {
+        "text": "references",
+        "size": "9px",
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "patterns",
+        "size": "9px",
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "posts",
+        "size": "9px",
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "results",
+        "size": "9px",
+        "tag": "BUTTON",
+        "class": ""
+      }
+    ],
+    "clipped": [
+      {
+        "tag": "SECTION",
+        "class": "canvas-shell",
+        "dx": 505,
+        "dy": 0,
+        "text": "Allreferencespatternspostsresults74%ReferencesCommon pointsY"
+      },
+      {
+        "tag": "DIV",
+        "class": "canvas-column-labels",
+        "dx": 24,
+        "dy": 0,
+        "text": "ReferencesCommon pointsYour postsResultsMemory"
+      }
+    ],
+    "smallTargets": [
+      {
+        "text": "Notifications",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      },
+      {
+        "text": "Canvas 29",
+        "h": 29,
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "References 8",
+        "h": 29,
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "Zoom out",
+        "h": 28,
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "Zoom in",
+        "h": 28,
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "Fit canvas",
+        "h": 28,
+        "tag": "BUTTON",
+        "class": ""
+      }
+    ],
+    "bodyOverflow": 0,
+    "height": 1163
+  },
+  "experiments": {
+    "h1": "Experiments",
+    "headings": [
+      {
+        "text": "Experiments",
+        "size": "35.2px",
+        "line": "40.48px"
+      }
+    ],
+    "sizes": {
+      "14px": 10,
+      "9px": 38,
+      "8px": 52,
+      "11px": 17,
+      "10px": 10,
+      "35.2px": 1,
+      "12px": 1,
+      "7px": 32
+    },
+    "tiny": [
+      {
+        "text": "LinkedIn control room",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Operate",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "Intelligence",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "System",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "Publishing stays human-controlled",
+        "size": "9px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "VS",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Operator",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "Controlled learning",
+        "size": "8px",
+        "tag": "DIV",
+        "class": "eyebrow"
+      },
+      {
+        "text": "0",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-neutral"
+      },
+      {
+        "text": "No experiments",
+        "size": "9px",
+        "tag": "DIV",
+        "class": "kanban-empty"
+      },
+      {
+        "text": "0",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-neutral"
+      },
+      {
+        "text": "No experiments",
+        "size": "9px",
+        "tag": "DIV",
+        "class": "kanban-empty"
+      },
+      {
+        "text": "1",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-neutral"
+      },
+      {
+        "text": "DEMO",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-neutral"
+      },
+      {
+        "text": "Undecided",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-neutral"
+      },
+      {
+        "text": "A firsthand failure will increase substantive comments from technical ",
+        "size": "9px",
+        "tag": "P",
+        "class": ""
+      },
+      {
+        "text": "Variable",
+        "size": "8px",
+        "tag": "DT",
+        "class": ""
+      },
+      {
+        "text": "Proof type",
+        "size": "9px",
+        "tag": "DD",
+        "class": ""
+      },
+      {
+        "text": "ICP",
+        "size": "8px",
+        "tag": "DT",
+        "class": ""
+      },
+      {
+        "text": "Technical founders",
+        "size": "9px",
+        "tag": "DD",
+        "class": ""
+      }
+    ],
+    "clipped": [
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 51,
+        "dy": 16,
+        "text": "Drafting"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 61,
+        "dy": 16,
+        "text": "Approved"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 62,
+        "dy": 16,
+        "text": "Published"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 66,
+        "dy": 16,
+        "text": "Measuring"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 66,
+        "dy": 16,
+        "text": "Measuring"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 66,
+        "dy": 16,
+        "text": "Measuring"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 66,
+        "dy": 16,
+        "text": "Measuring"
+      },
+      {
+        "tag": "SPAN",
+        "class": "visually-hidden",
+        "dx": 66,
+        "dy": 16,
+        "text": "Measuring"
+      }
+    ],
+    "smallTargets": [
+      {
+        "text": "Notifications",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      },
+      {
+        "text": "Edit",
+        "h": 27,
+        "tag": "BUTTON",
+        "class": "button ghost small"
+      },
+      {
+        "text": "Move to approved",
+        "h": 27,
+        "tag": "BUTTON",
+        "class": "button ghost small"
+      },
+      {
+        "text": "scale",
+        "h": 14,
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "iterate",
+        "h": 14,
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "hold",
+        "h": 14,
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "kill",
+        "h": 14,
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "Edit",
+        "h": 27,
+        "tag": "BUTTON",
+        "class": "button ghost small"
+      },
+      {
+        "text": "Move to published",
+        "h": 27,
+        "tag": "BUTTON",
+        "class": "button ghost small"
+      },
+      {
+        "text": "scale",
+        "h": 14,
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "iterate",
+        "h": 14,
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "hold",
+        "h": 14,
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "kill",
+        "h": 14,
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "Edit",
+        "h": 27,
+        "tag": "BUTTON",
+        "class": "button ghost small"
+      },
+      {
+        "text": "Move to measuring",
+        "h": 27,
+        "tag": "BUTTON",
+        "class": "button ghost small"
+      },
+      {
+        "text": "scale",
+        "h": 14,
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "iterate",
+        "h": 14,
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "hold",
+        "h": 14,
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "kill",
+        "h": 14,
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "Edit",
+        "h": 27,
+        "tag": "BUTTON",
+        "class": "button ghost small"
+      }
+    ],
+    "bodyOverflow": 0,
+    "height": 2023
+  },
+  "audience": {
+    "h1": "Audience & ICP",
+    "headings": [
+      {
+        "text": "Audience & ICP",
+        "size": "35.2px",
+        "line": "40.48px"
+      },
+      {
+        "text": "Vedant personas / contexts",
+        "size": "14px",
+        "line": "normal"
+      },
+      {
+        "text": "Ideal customer profiles",
+        "size": "14px",
+        "line": "normal"
+      },
+      {
+        "text": "User touchpoints",
+        "size": "14px",
+        "line": "normal"
+      },
+      {
+        "text": "Value propositions",
+        "size": "14px",
+        "line": "normal"
+      },
+      {
+        "text": "Interactions & conversions",
+        "size": "14px",
+        "line": "normal"
+      }
+    ],
+    "sizes": {
+      "14px": 8,
+      "9px": 30,
+      "8px": 36,
+      "11px": 9,
+      "10px": 7,
+      "35.2px": 1,
+      "12px": 3,
+      "21px": 4,
+      "13px": 3,
+      "7px": 22
+    },
+    "tiny": [
+      {
+        "text": "LinkedIn control room",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Operate",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "Intelligence",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "System",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "Publishing stays human-controlled",
+        "size": "9px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "VS",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Operator",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "Audience quality",
+        "size": "8px",
+        "tag": "DIV",
+        "class": "eyebrow"
+      },
+      {
+        "text": "System-classified public response",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "Wrong-audience signal",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "No demographic inference",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "Yes ÷ all classified interactions",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "Editable positioning",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "eyebrow"
+      },
+      {
+        "text": "DEMO",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-neutral"
+      },
+      {
+        "text": "Builds systems in public using firsthand evidence.",
+        "size": "9px",
+        "tag": "P",
+        "class": ""
+      },
+      {
+        "text": "DEMO",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-neutral"
+      },
+      {
+        "text": "Explains concrete mechanisms without hype.",
+        "size": "9px",
+        "tag": "P",
+        "class": ""
+      },
+      {
+        "text": "Editable strategy",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "eyebrow"
+      },
+      {
+        "text": "DEMO",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-neutral"
+      },
+      {
+        "text": "Founders translating product truth into distribution.",
+        "size": "9px",
+        "tag": "P",
+        "class": ""
+      }
+    ],
+    "clipped": [],
+    "smallTargets": [
+      {
+        "text": "Notifications",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      },
+      {
+        "text": "Add persona",
+        "h": 27,
+        "tag": "BUTTON",
+        "class": "button ghost small"
+      },
+      {
+        "text": "Edit persona Technical founder-operator",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      },
+      {
+        "text": "Edit persona AI product practitioner",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      },
+      {
+        "text": "Edit Technical founders",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      },
+      {
+        "text": "Edit AI product operators",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      },
+      {
+        "text": "Edit Builder-engineers",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      },
+      {
+        "text": "Add",
+        "h": 27,
+        "tag": "BUTTON",
+        "class": "button ghost small"
+      },
+      {
+        "text": "Edit touchpoint Feed discovery",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      },
+      {
+        "text": "Edit touchpoint Profile proof scan",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      },
+      {
+        "text": "Edit touchpoint Repository visit",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      },
+      {
+        "text": "Add",
+        "h": 27,
+        "tag": "BUTTON",
+        "class": "button ghost small"
+      },
+      {
+        "text": "Edit value Proof before prescription",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      },
+      {
+        "text": "Edit value Reusable operating systems",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      },
+      {
+        "text": "Edit value Mechanisms over slogans",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      }
+    ],
+    "bodyOverflow": 0,
+    "height": 1478
+  },
+  "knowledge": {
+    "h1": "Knowledge / Vedant Brain",
+    "headings": [
+      {
+        "text": "Knowledge / Vedant Brain",
+        "size": "35.2px",
+        "line": "40.48px"
+      }
+    ],
+    "sizes": {
+      "14px": 2,
+      "9px": 10,
+      "8px": 37,
+      "11px": 9,
+      "10px": 4,
+      "35.2px": 1,
+      "12px": 7
+    },
+    "tiny": [
+      {
+        "text": "LinkedIn control room",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Operate",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "Intelligence",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "System",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "Publishing stays human-controlled",
+        "size": "9px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "VS",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Operator",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "Explicit source memory",
+        "size": "8px",
+        "tag": "DIV",
+        "class": "eyebrow"
+      },
+      {
+        "text": "Drafts and experiments link back to records here. DEMO placeholders mu",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "6",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-neutral"
+      },
+      {
+        "text": "1",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-neutral"
+      },
+      {
+        "text": "1",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-neutral"
+      },
+      {
+        "text": "1",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-neutral"
+      },
+      {
+        "text": "1",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-neutral"
+      },
+      {
+        "text": "1",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-neutral"
+      },
+      {
+        "text": "1",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-neutral"
+      },
+      {
+        "text": "DEMO",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-neutral"
+      },
+      {
+        "text": "not applicable",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-neutral"
+      },
+      {
+        "text": "Raw thoughts",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "eyebrow"
+      },
+      {
+        "text": "DEMO source thought: separate what the algorithm distributed from what",
+        "size": "9px",
+        "tag": "P",
+        "class": ""
+      }
+    ],
+    "clipped": [],
+    "smallTargets": [
+      {
+        "text": "Notifications",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      },
+      {
+        "text": "All 6",
+        "h": 30,
+        "tag": "BUTTON",
+        "class": "active"
+      },
+      {
+        "text": "Raw thoughts 1",
+        "h": 30,
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "Voice 1",
+        "h": 30,
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "Proof & scars 1",
+        "h": 30,
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "Safe claims 1",
+        "h": 30,
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "Banned / proof-gated 1",
+        "h": 30,
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "Feedback memory 1",
+        "h": 30,
+        "tag": "BUTTON",
+        "class": ""
+      },
+      {
+        "text": "Edit Evidence-led growth",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      },
+      {
+        "text": "Delete Evidence-led growth",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button danger"
+      },
+      {
+        "text": "Edit Checkpoint discipline",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      },
+      {
+        "text": "Delete Checkpoint discipline",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button danger"
+      },
+      {
+        "text": "Edit Direct and specific",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      },
+      {
+        "text": "Delete Direct and specific",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button danger"
+      },
+      {
+        "text": "Open source",
+        "h": 10,
+        "tag": "A",
+        "class": ""
+      },
+      {
+        "text": "Edit Research-safe feed claim",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      },
+      {
+        "text": "Delete Research-safe feed claim",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button danger"
+      },
+      {
+        "text": "Edit Do not claim 360Brew powers the live feed",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      },
+      {
+        "text": "Delete Do not claim 360Brew powers the live feed",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button danger"
+      },
+      {
+        "text": "Edit No invented voice",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      }
+    ],
+    "bodyOverflow": 0,
+    "height": 1066
+  },
+  "settings": {
+    "h1": "Settings & Data",
+    "headings": [
+      {
+        "text": "Settings & Data",
+        "size": "35.2px",
+        "line": "40.48px"
+      },
+      {
+        "text": "Sprint contract",
+        "size": "14px",
+        "line": "normal"
+      },
+      {
+        "text": "Mode & reset",
+        "size": "14px",
+        "line": "normal"
+      },
+      {
+        "text": "Versioned JSON",
+        "size": "14px",
+        "line": "normal"
+      },
+      {
+        "text": "Integration status",
+        "size": "14px",
+        "line": "normal"
+      }
+    ],
+    "sizes": {
+      "14px": 8,
+      "9px": 18,
+      "8px": 21,
+      "11px": 9,
+      "10px": 4,
+      "35.2px": 1,
+      "12px": 2
+    },
+    "tiny": [
+      {
+        "text": "LinkedIn control room",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Operate",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "Intelligence",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "System",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "nav-group-label"
+      },
+      {
+        "text": "Publishing stays human-controlled",
+        "size": "9px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "VS",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Operator",
+        "size": "8px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "Connections and local data",
+        "size": "8px",
+        "tag": "DIV",
+        "class": "eyebrow"
+      },
+      {
+        "text": "DEMO WORKSPACE",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "badge badge-accent"
+      },
+      {
+        "text": "Goal configuration",
+        "size": "8px",
+        "tag": "SPAN",
+        "class": "eyebrow"
+      },
+      {
+        "text": "Sprint name",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Timezone",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Start date",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Deadline",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Impression target",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Target total followers",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Starting follower baseline",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Required for follower pace. Never invented.",
+        "size": "9px",
+        "tag": "SMALL",
+        "class": ""
+      },
+      {
+        "text": "Current followers",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      },
+      {
+        "text": "Posting capacity / day",
+        "size": "9px",
+        "tag": "SPAN",
+        "class": ""
+      }
+    ],
+    "clipped": [],
+    "smallTargets": [
+      {
+        "text": "Notifications",
+        "h": 31,
+        "tag": "BUTTON",
+        "class": "icon-button"
+      }
+    ],
+    "bodyOverflow": 0,
+    "height": 1502
+  }
+}

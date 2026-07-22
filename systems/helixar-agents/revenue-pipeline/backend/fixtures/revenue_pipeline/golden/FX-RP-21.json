@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-21",
+  "outcome": "tenant_isolated",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-21",
+  "digest": "66d714772779231d7ab03e7519d6fdd63bf0878a494b12192a6f900382713334"
+}

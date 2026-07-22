@@ -1,0 +1,28 @@
+{
+  "experiment_id": "REPLACE_WITH_XE_ID",
+  "x_post_id": "REPLACE_WITH_ROOT_POST_ID",
+  "x_url": "https://x.com/ACCOUNT/status/REPLACE_WITH_ROOT_POST_ID",
+  "published_at": "2026-07-22T10:00:00+05:30",
+  "final_text": "Exact approved root post text.",
+  "format": "thread",
+  "thread_segments": [
+    {
+      "position": 1,
+      "post_id": "REPLACE_WITH_ROOT_POST_ID",
+      "url": "https://x.com/ACCOUNT/status/REPLACE_WITH_ROOT_POST_ID",
+      "text": "Exact approved root post text."
+    },
+    {
+      "position": 2,
+      "post_id": "REPLACE_WITH_SECOND_POST_ID",
+      "url": "https://x.com/ACCOUNT/status/REPLACE_WITH_SECOND_POST_ID",
+      "text": "Exact approved second segment."
+    }
+  ],
+  "media_hash": null,
+  "conversation_id": "REPLACE_WITH_CONVERSATION_ID",
+  "in_reply_to_post_id": null,
+  "version": 1,
+  "manual_approved": true
+}
+

@@ -1,0 +1,25 @@
+{
+  "name": "VED VIRAL OS",
+  "created_at": "2026-06-13T22:57:43+05:30",
+  "owner": "Vedant Swami",
+  "base_path": "/Users/vedantswami/ved-viral-os",
+  "agents": [
+    "Ved Viral OS Orchestrator",
+    "Reel Ingestion + Transcript Agent",
+    "Creator Dissection Agent",
+    "Viral Pattern Memory Agent",
+    "Trend + Signal Hunter Agent",
+    "Ved Lens Transformer Agent",
+    "Script Manifestation Agent",
+    "Platform Packager Agent",
+    "Reddit Native Intelligence Agent",
+    "Metrics + Learning Agent",
+    "Risk + Quality Guard Agent",
+    "NotebookLM Export Agent",
+    "Agent Infrastructure Dissection Agent",
+    "Publishing Operations Agent"
+  ],
+  "approval_policy": "manual approval required for all posting, comments, DMs, likes/upvotes/shares, and risky claims",
+  "manual_connection_needed": ["Supabase", "media storage", "STT", "platform analytics", "NotebookLM", "scheduler/publishing tools"],
+  "notes": "Hermes has no persistent named-agent registry exposed via current toolset, so the agents are created as executable specs/prompts/files. A Hermes skill wrapper can load this OS in future sessions."
+}

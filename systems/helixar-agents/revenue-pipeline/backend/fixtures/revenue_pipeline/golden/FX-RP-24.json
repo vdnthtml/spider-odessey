@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-24",
+  "outcome": "intentional_empty",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-24",
+  "digest": "5be0423631cc00f8c9c7e0fac81af5b6eecc6cb91677ddf8450618224ef9486f"
+}

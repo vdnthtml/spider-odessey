@@ -1,0 +1,18 @@
+{
+  "input": "Everyone is using AI to create more content faster.",
+  "expected_output": {
+    "raw_input": "Everyone is using AI to create more content faster.",
+    "surface_narrative": "AI lets teams produce more content in less time.",
+    "common_belief": "The winner will be whoever creates the most output fastest.",
+    "hidden_incentive": "Tools reward volume because volume makes the tool look useful, but audiences reward judgment because volume makes average content invisible.",
+    "ved_inversion": "Speed is not the bottleneck. Original thought is. AI makes average output infinite; taste becomes the moat.",
+    "system_map": "AI lowers labor cost → average output explodes → distribution gets noisier → trust gets scarcer → judgment/taste/point-of-view become leverage.",
+    "founder_scar_possible": "Every founder has felt the trap: shipping more assets but not transferring more belief.",
+    "practical_takeaway": "Use AI to multiply execution only after the thesis is sharp.",
+    "memorable_phrase": "AI makes average execution free. The bottleneck moved from labor to judgment.",
+    "series_fit": "Visible layer vs invisible layer / Future belief",
+    "best_platforms": ["Instagram Reels", "TikTok", "X", "LinkedIn", "YouTube Shorts"],
+    "risk": "Avoid implying all AI content is worthless; specify average output.",
+    "final_angle": "The AI content race is not about speed. It is about who has taste when everyone has infinite execution."
+  }
+}

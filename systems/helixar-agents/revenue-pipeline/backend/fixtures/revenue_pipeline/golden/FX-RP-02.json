@@ -1,0 +1,7 @@
+{
+  "fixture_id": "FX-RP-02",
+  "outcome": "duplicate",
+  "external_effect": false,
+  "source_ref": "fixture://revenue-pipeline/fx-rp-02",
+  "digest": "d57d474b3d2b64b81879e71dc00623de484feb19844b8672334ccd544a08af39"
+}

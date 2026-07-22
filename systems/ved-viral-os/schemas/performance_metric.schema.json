@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PerformanceMetric",
+  "type": "object",
+  "required": ["post_id", "platform", "captured_at"],
+  "properties": {
+    "post_id": {"type": "string"},
+    "platform": {"type": "string"},
+    "captured_at": {"type": "string"},
+    "views": {"type": "number"},
+    "watch_time": {"type": ["number", "null"]},
+    "completion_rate": {"type": ["number", "null"]},
+    "likes": {"type": "number"},
+    "comments": {"type": "number"},
+    "shares": {"type": "number"},
+    "saves": {"type": "number"},
+    "profile_visits": {"type": "number"},
+    "follows": {"type": "number"},
+    "reposts": {"type": "number"},
+    "quote_posts": {"type": "number"},
+    "dms": {"type": "number"},
+    "high_intent_comments": {"type": "number"},
+    "structural_virality_proxy": {"type": "number"},
+    "notes": {"type": "string"}
+  },
+  "additionalProperties": false
+}

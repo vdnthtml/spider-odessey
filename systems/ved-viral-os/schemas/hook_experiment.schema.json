@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HookExperiment",
+  "type": "object",
+  "required": ["id", "base_idea", "platform", "hook", "hypothesis", "target_metric", "status"],
+  "properties": {
+    "id": {"type": "string"},
+    "base_idea": {"type": "string"},
+    "source_signal_id": {"type": "string"},
+    "platform": {"type": "string", "enum": ["x", "linkedin", "instagram", "tiktok", "youtube_shorts", "multi"]},
+    "hook": {"type": "string"},
+    "hook_type": {"type": "string", "enum": ["direct_contradiction", "hidden_game", "founder_scar", "enemy", "open_loop", "mechanism", "future_belief", "audit"]},
+    "script_variant_ref": {"type": "string"},
+    "hypothesis": {"type": "string"},
+    "target_metric": {"type": "string"},
+    "status": {"type": "string", "enum": ["draft", "approved", "published", "measured", "killed", "repackage", "double_down", "series_candidate"]},
+    "performance": {"type": "object"},
+    "learning": {"type": "string"}
+  },
+  "additionalProperties": false
+}

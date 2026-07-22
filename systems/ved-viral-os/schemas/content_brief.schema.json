@@ -1,0 +1,249 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ContentBrief",
+  "type": "object",
+  "required": [
+    "topic",
+    "platform",
+    "pillar",
+    "core_belief",
+    "contrarian_observation",
+    "hidden_mechanism",
+    "hook_options",
+    "best_hook",
+    "script_or_post",
+    "visual_direction",
+    "caption",
+    "cta",
+    "why_this_should_work",
+    "repurpose",
+    "risk_check"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "topic": {
+      "type": "string"
+    },
+    "platform": {
+      "type": "string",
+      "enum": [
+        "x",
+        "linkedin",
+        "instagram",
+        "tiktok",
+        "youtube_shorts",
+        "threads",
+        "reddit",
+        "bluesky",
+        "multi"
+      ]
+    },
+    "pillar": {
+      "type": "string"
+    },
+    "series": {
+      "type": "string"
+    },
+    "source_signal_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "why_this_topic_matters_now": {
+      "type": "string"
+    },
+    "why_it_fits_ved": {
+      "type": "string"
+    },
+    "core_belief": {
+      "type": "string"
+    },
+    "contrarian_observation": {
+      "type": "string"
+    },
+    "hidden_mechanism": {
+      "type": "string"
+    },
+    "personal_proof": {
+      "type": "string"
+    },
+    "practical_takeaway": {
+      "type": "string"
+    },
+    "memorable_phrase": {
+      "type": "string"
+    },
+    "hook_options": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "string"
+      }
+    },
+    "best_hook": {
+      "type": "string"
+    },
+    "best_hook_reason": {
+      "type": "string"
+    },
+    "script_or_post": {
+      "type": "string"
+    },
+    "visual_direction": {
+      "type": "object",
+      "required": [
+        "format",
+        "notes"
+      ],
+      "properties": {
+        "format": {
+          "type": "string",
+          "enum": [
+            "direct_camera",
+            "carousel",
+            "screenshot",
+            "text_graphic",
+            "generated_image",
+            "none"
+          ]
+        },
+        "suggested_background": {
+          "type": "string"
+        },
+        "caption_placement": {
+          "type": "string"
+        },
+        "cover_text": {
+          "type": "string"
+        },
+        "image_generation_prompt": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "caption": {
+      "type": "string"
+    },
+    "cta": {
+      "type": "string"
+    },
+    "expected_metric": {
+      "type": "string"
+    },
+    "why_this_should_work": {
+      "type": "object",
+      "required": [
+        "audience_identity_signal",
+        "emotional_tension",
+        "share_reason",
+        "save_reason",
+        "comment_trigger"
+      ],
+      "properties": {
+        "audience_identity_signal": {
+          "type": "string"
+        },
+        "emotional_tension": {
+          "type": "string"
+        },
+        "share_reason": {
+          "type": "string"
+        },
+        "save_reason": {
+          "type": "string"
+        },
+        "comment_trigger": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "repurpose": {
+      "type": "object",
+      "properties": {
+        "x_version": {
+          "type": "string"
+        },
+        "linkedin_version": {
+          "type": "string"
+        },
+        "instagram_version": {
+          "type": "string"
+        },
+        "thread_version": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "risk_check": {
+      "type": "object",
+      "required": [
+        "risk_level",
+        "flags",
+        "proof_links",
+        "publishing_constraints"
+      ],
+      "properties": {
+        "risk_level": {
+          "type": "string",
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ]
+        },
+        "flags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "proof_links": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "publishing_constraints": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "platform_loop_target": {
+      "type": "string"
+    },
+    "loop_goal": {
+      "type": "string"
+    },
+    "platform_specific_metric": {
+      "type": "string"
+    },
+    "company_page_adaptation": {
+      "type": "string"
+    },
+    "engagement_targets": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "viral_relevance_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    }
+  },
+  "additionalProperties": false
+}
