@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "card_id": "RAPID-01",
+  "decision_id": "ROI-AGENT-OS-RAPID-01-2026-08-02",
+  "branch": "product/24h-revenue-leak-demo",
+  "base_commit": "8295c190454f1937761cee4610c98383a10746a1",
+  "mode": "FIXTURE",
+  "objective": "Build the local Revenue Leak Recovery fixture product",
+  "owned_paths": [
+    "AGENTS.md",
+    "README.md",
+    "Makefile",
+    "program/rapid-01.json",
+    "docs/rapid-v1/**",
+    "apps/api/**",
+    "apps/operator-ui/**",
+    "domains/revenue-integrity/**",
+    "domains/lead-recovery/**",
+    "fixtures/demo/**",
+    "runbooks/demo-reset.md",
+    "runbooks/fixture-boundary.md",
+    "scripts/run_rapid_demo.*",
+    "scripts/reset_rapid_demo.*",
+    "tests/rapid/**",
+    "artifacts/rapid-v1/**"
+  ],
+  "protected_paths": [
+    "contracts/**",
+    "program/work-cards.json",
+    "program/ownership.json",
+    "/Users/vedantswami/Projects/Dystopia/Dystopia/05_Data/ROI Agent Production Architecture/Hermes Work Packet Matrix - 2026-07-30.csv",
+    "/Users/vedantswami/Projects/helixar-roi-worktrees/h01/**"
+  ],
+  "acceptance_contract": "11 SEQ-02 RAPID-01 Implementation and Acceptance Contract - 2026-08-02.md",
+  "external_authority": "none",
+  "receipt_name": "Hermes ROI Agent OS - RAPID-01 - YYYY-MM-DD.md"
+}
