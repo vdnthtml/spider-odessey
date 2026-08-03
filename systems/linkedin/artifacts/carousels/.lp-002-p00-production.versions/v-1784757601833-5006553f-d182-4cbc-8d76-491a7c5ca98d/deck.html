@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en" data-carousel-id="LP-002">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Permission should scale with consequence. Not intelligence. — War Room Ledger</title>
+<style>
+:root {
+  --bg: #E9E6DF;
+  --surface: #F7F4ED;
+  --ink: #101114;
+  --muted: #5F6368;
+  --line: #B8B2A8;
+  --accent: #E3472F;
+  --accent-2: #2457E6;
+  --cover-glow: rgba(227, 71, 47, 0.10);
+  --display: Arial Black, Arial, Helvetica, sans-serif;
+  --body: Arial, Helvetica, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #17191d; }
+body { display: grid; gap: 36px; justify-content: center; padding: 36px; font-family: var(--body); }
+.slide { width: 1080px; height: 1350px; position: relative; overflow: hidden; background: var(--bg); color: var(--ink); padding: 76px 76px 64px; display: grid; grid-template-rows: auto 1fr auto; border: 1px solid var(--line); isolation: isolate; page-break-after: always; break-after: page; }
+.slide:last-child { page-break-after: auto; break-after: auto; }
+.slide::before { content: ''; position: absolute; width: 760px; height: 760px; border-radius: 50%; background: radial-gradient(circle, var(--cover-glow), transparent 68%); top: -340px; right: -280px; z-index: -1; }
+.grain { position: absolute; inset: 0; pointer-events: none; opacity: .24; background-image: radial-gradient(var(--line) .7px, transparent .7px); background-size: 18px 18px; z-index: -1; }
+header, footer { display: flex; justify-content: space-between; align-items: center; color: var(--muted); text-transform: uppercase; letter-spacing: .13em; font-size: 18px; font-weight: 700; }
+header { padding-bottom: 26px; border-bottom: 1px solid var(--line); }
+footer { padding-top: 22px; border-top: 1px solid var(--line); font-size: 15px; }
+main { align-self: center; }
+h1 { font-family: var(--display); font-size: 90px; line-height: .96; letter-spacing: -.052em; max-width: 900px; margin: 0; text-wrap: balance; }
+.body { font-size: 34px; line-height: 1.38; color: var(--muted); max-width: 820px; margin: 54px 0 0; text-wrap: pretty; }
+.cover h1, .cta h1 { font-size: 108px; }
+.cover h1::first-line, .payoff h1::first-line { color: var(--accent); }
+.cover .body { font-size: 38px; color: var(--ink); max-width: 760px; }
+.statement h1 { max-width: 940px; }
+.payoff { background: var(--surface); }
+.payoff h1 { font-size: 86px; }
+.cta { background: var(--accent); color: #07101f; }
+.cta header, .cta footer { color: rgba(7,16,31,.68); border-color: rgba(7,16,31,.22); }
+.cta .body { color: rgba(7,16,31,.75); }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 70px; }
+.stat { min-height: 250px; padding: 34px 28px; display: flex; flex-direction: column; justify-content: space-between; background: var(--surface); border: 1px solid var(--line); }
+.stat strong { font-family: var(--display); font-size: 104px; line-height: 1; color: var(--accent); letter-spacing: -.05em; }
+.stat span { font-size: 24px; line-height: 1.2; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; font-weight: 700; }
+.bullets { list-style: none; padding: 0; margin: 70px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.bullets li { min-height: 180px; background: var(--surface); border: 1px solid var(--line); padding: 30px; font-size: 32px; font-weight: 700; display: flex; flex-direction: column; justify-content: space-between; }
+.bullets li span { color: var(--accent); font-size: 18px; letter-spacing: .15em; }
+@media (max-width: 1150px) { body { transform-origin: top left; } }
+@media print {
+  @page { size: 1080px 1350px; margin: 0; }
+  html, body { background: transparent; }
+  body { display: block; padding: 0; }
+  .slide { border: none; margin: 0; }
+}
+</style>
+</head>
+<body><section class="slide cover" data-slide-id="LP-002-01">
+      <div class="grain"></div>
+      <header><span>THE PERMISSION PROBLEM</span><span>01 / 08</span></header>
+      <main>
+        <h1>Permission should scale with consequence. Not intelligence.</h1>
+        <p class="body">Most teams grant autonomy backwards.</p>
+      </main>
+      <footer><span>Vedant Swami</span><span>SYSTEMS / JUDGMENT / CONSEQUENCE</span></footer>
+    </section>
+<section class="slide proof" data-slide-id="LP-002-02">
+      <div class="grain"></div>
+      <header><span>WHAT DEPLOYMENT ALREADY SHOWS</span><span>02 / 08</span></header>
+      <main>
+        <h1>In the wild, autonomy is already guarded.</h1>
+        <div class="stats"><div class="stat"><strong>80%</strong><span>appeared to have safeguards</span></div><div class="stat"><strong>73%</strong><span>appeared to have a human in the loop</span></div><div class="stat"><strong>0.8%</strong><span>appeared irreversible</span></div></div><p class="body">Anthropic tool-call analysis. Estimated classifications—not the whole agent market.</p>
+      </main>
+      <footer><span>Vedant Swami</span><span>SYSTEMS / JUDGMENT / CONSEQUENCE</span></footer>
+    </section>
+<section class="slide statement" data-slide-id="LP-002-03">
+      <div class="grain"></div>
+      <header><span>FOLLOW THE INCENTIVE</span><span>03 / 08</span></header>
+      <main>
+        <h1>A demo celebrates action. A business pays for the mistake.</h1>
+        <p class="body">Vendors show what the agent completed. Operators inherit what it changed.</p>
+      </main>
+      <footer><span>Vedant Swami</span><span>SYSTEMS / JUDGMENT / CONSEQUENCE</span></footer>
+    </section>
+<section class="slide statement" data-slide-id="LP-002-04">
+      <div class="grain"></div>
+      <header><span>THE DESIGN QUESTION</span><span>04 / 08</span></header>
+      <main>
+        <h1>Capability asks: Can it act? Permission asks: What happens if it is wrong?</h1>
+        <p class="body">Model confidence is not a consequence model.</p>
+      </main>
+      <footer><span>Vedant Swami</span><span>SYSTEMS / JUDGMENT / CONSEQUENCE</span></footer>
+    </section>
+<section class="slide list" data-slide-id="LP-002-05">
+      <div class="grain"></div>
+      <header><span>THE THREE-QUESTION GATE</span><span>05 / 08</span></header>
+      <main>
+        <h1>Set access with three questions.</h1>
+        <ol class="bullets"><li><span>01</span>Can the action be reversed?</li><li><span>02</span>How large is the blast radius?</li><li><span>03</span>Who absorbs the cost when it fails?</li></ol>
+      </main>
+      <footer><span>Vedant Swami</span><span>SYSTEMS / JUDGMENT / CONSEQUENCE</span></footer>
+    </section>
+<section class="slide list" data-slide-id="LP-002-06">
+      <div class="grain"></div>
+      <header><span>THE ACTION LADDER</span><span>06 / 08</span></header>
+      <main>
+        <h1>Build permissions by action class.</h1>
+        <ol class="bullets"><li><span>01</span>Read and research → autonomous</li><li><span>02</span>Draft and propose → autonomous</li><li><span>03</span>Change reversible state → capped or approved</li><li><span>04</span>Send, spend, publish, delete → human gate</li></ol>
+      </main>
+      <footer><span>Vedant Swami</span><span>SYSTEMS / JUDGMENT / CONSEQUENCE</span></footer>
+    </section>
+<section class="slide payoff" data-slide-id="LP-002-07">
+      <div class="grain"></div>
+      <header><span>THE OPERATING RULE</span><span>07 / 08</span></header>
+      <main>
+        <h1>The action earns autonomy. The agent does not.</h1>
+        <p class="body">Intelligence does not shrink the blast radius.</p>
+      </main>
+      <footer><span>Vedant Swami</span><span>SYSTEMS / JUDGMENT / CONSEQUENCE</span></footer>
+    </section>
+<section class="slide cta" data-slide-id="LP-002-08">
+      <div class="grain"></div>
+      <header><span>DRAW THE LINE</span><span>08 / 08</span></header>
+      <main>
+        <h1>What should your agent never be allowed to do alone?</h1>
+      </main>
+      <footer><span>Vedant Swami</span><span>SYSTEMS / JUDGMENT / CONSEQUENCE</span></footer>
+    </section></body>
+</html>

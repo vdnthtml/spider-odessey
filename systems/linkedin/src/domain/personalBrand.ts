@@ -1,6 +1,7 @@
 import type { AppState, CandidateArchetype, CandidateBatch, ChampionScoreBreakdown, ContentFormat, ContentPiece, FunnelStage, Measurement } from './types'
 import { assessHumanity, assessValue, buildCtaOptions, generateHookOptions } from './contentJudgment'
 import { isKnowledgeSourceApproved, isKnowledgeSourceContentEligible, knowledgeSourceDigest } from './sourceApproval'
+import { claimGroundingBlockers } from './claimGrounding'
 
 export const ARCHETYPES: CandidateArchetype[] = ['framework', 'artifact_proof', 'contrarian_mechanism', 'first_person_scar', 'market_teardown', 'prediction', 'operator_rule', 'identity_belief', 'before_after', 'evidence_invitation']
 const PERSPECTIVES = ['contrarian', 'first_person', 'builder', 'teacher', 'market_observer', 'operator'] as const
@@ -22,9 +23,9 @@ const ARCHETYPE_CONFIG: Record<CandidateArchetype, { format: ContentFormat; scor
 export const scoreChampion = (input: Partial<Omit<ChampionScoreBreakdown, 'total' | 'confidence' | 'missingEvidence'>> & { missingEvidence?: string[] }): ChampionScoreBreakdown => {
   const keys = ['sourceIntegrity', 'voiceCoverage', 'marketEvidence', 'funnelPillarFit', 'valueClarity', 'novelty', 'formatProofFit', 'riskClaimClarity'] as const
   const missingEvidence = input.missingEvidence ?? []
-  const total = keys.reduce((sum, key) => sum + Math.max(0, input[key] ?? 0), 0) - missingEvidence.length * 5
-  const boundedTotal = Math.min(100, Math.max(0, total))
-  return { sourceIntegrity: input.sourceIntegrity ?? 0, voiceCoverage: input.voiceCoverage ?? 0, marketEvidence: input.marketEvidence ?? 0, funnelPillarFit: input.funnelPillarFit ?? 0, valueClarity: input.valueClarity ?? 0, novelty: input.novelty ?? 0, formatProofFit: input.formatProofFit ?? 0, riskClaimClarity: input.riskClaimClarity ?? 0, total: boundedTotal, confidence: missingEvidence.length ? 'low' : boundedTotal >= 75 ? 'high' : 'medium', missingEvidence }
+  const rawTotal = keys.reduce((sum, key) => sum + Math.max(0, input[key] ?? 0), 0) - missingEvidence.length * 5
+  const boundedTotal = Math.min(100, Math.max(0, rawTotal))
+  return { sourceIntegrity: input.sourceIntegrity ?? 0, voiceCoverage: input.voiceCoverage ?? 0, marketEvidence: input.marketEvidence ?? 0, funnelPillarFit: input.funnelPillarFit ?? 0, valueClarity: input.valueClarity ?? 0, novelty: input.novelty ?? 0, formatProofFit: input.formatProofFit ?? 0, riskClaimClarity: input.riskClaimClarity ?? 0, rawTotal, normalizedTotal: boundedTotal, total: boundedTotal, methodology: 'legacy_heuristic', provisional: true, authoritative: false, confidence: missingEvidence.length ? 'low' : boundedTotal >= 75 ? 'high' : 'medium', missingEvidence }
 }
 
 const funnelSequence = (count: number, mix: Record<FunnelStage, number>): FunnelStage[] => {
@@ -106,8 +107,10 @@ export const approvalBlockers = (state: AppState, piece: ContentPiece) => {
   if (sources.some((item) => !isKnowledgeSourceApproved(item))) blockers.push('Selected owner source is not approved for content.')
   if (sources.some((item) => !isKnowledgeSourceContentEligible(item))) blockers.push('Selected owner source still requires proof.')
   if (!refs.length && !sources.some((item) => item.kind === 'proof' && item.proofStatus === 'verified')) blockers.push('External evidence or verified first-party proof is missing.')
-  if (state.workspaceMode === 'real' && sources.some((item) => item.label === 'demo')) blockers.push('REAL post depends on DEMO source.')
-  if (piece.claimChecks.some((claim) => !claim.verified)) blockers.push('Unverified claims.')
+  const environmentClass = piece.environmentClass ?? piece.label
+  if (environmentClass !== state.workspaceMode) blockers.push('Content lineage does not match the active workspace.')
+  if ([...sources, ...refs].some((item) => (item.environmentClass ?? item.label) !== environmentClass)) blockers.push('Content depends on a cross-environment source or reference.')
+  blockers.push(...claimGroundingBlockers(state, piece))
   if (!piece.finalCopy.trim()) blockers.push('Empty final copy.')
   if (piece.candidateBatchId && piece.finalCopy.trim()) {
     const reference = refs[0]

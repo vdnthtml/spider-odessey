@@ -8,7 +8,7 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { isPortableRelativePath, readContainedRegularFile } from '../src/safe-files.mjs';
 import { verifySourceProofArtifacts } from '../src/proof.mjs';
-import { validRegistry, validSpec } from './factory.test.mjs';
+import { validRegistry, validSpec } from './fixtures.mjs';
 
 function digest(buffer) {
   return crypto.createHash('sha256').update(buffer).digest('hex');
@@ -96,7 +96,7 @@ test('no-follow handle read detects a pathname swap after open', async (t) => {
         await fs.writeFile(filePath, 'attacker replacement');
       },
     }),
-    (error) => error.code === 'FILE_IDENTITY_CHANGED',
+    (error) => ['FILE_IDENTITY_CHANGED', 'FILE_CHANGED_DURING_READ'].includes(error.code),
   );
 });
 

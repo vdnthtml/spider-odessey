@@ -1,0 +1,257 @@
+{
+  "meta": {
+    "id": "LP-002",
+    "title": "Permission should scale with consequence. Not intelligence.",
+    "author": "Vedant Swami",
+    "profileHeadline": "Co-founder & CEO @ Helixar | Product Strategy, System Architecture",
+    "followerContext": "~2,000 followers; owner-supplied 2026-07-21; exact Creator Analytics baseline pending",
+    "authorityPosition": "A founder/operator rule grounded in systems Vedant is actively building and current first-party agent guidance; no category-leader or universal safety claim."
+  },
+  "strategy": {
+    "icp": "Founders and operators building or buying AI agents",
+    "knowLikeTrustJob": "KNOW — make Vedant's judgment layer visible through a sharp operating rule for agent permissions",
+    "funnelJob": "TOFU",
+    "headlineTopicBridge": "A consequence-based permission system directly fits product strategy and system architecture while letting identity emerge through demonstrated judgment.",
+    "meaningfulProblem": "Teams grant autonomy based on how capable an agent appears instead of how damaging, irreversible, or expensive a wrong action would be.",
+    "sourceProof": [
+      {
+        "id": "OPENAI-AGENT-GUIDE"
+      },
+      {
+        "id": "ANTHROPIC-AUTONOMY-2026"
+      },
+      {
+        "id": "OWASP-EXCESSIVE-AGENCY"
+      },
+      {
+        "id": "VEDANT-OPERATOR-RECEIPT"
+      }
+    ],
+    "hookMechanism": "Contrarian decision rule: model intelligence is the wrong allocator for permission; consequence is the correct allocator.",
+    "promise": "A three-question rule and action ladder for deciding what an AI agent may do alone.",
+    "completePayoff": "Set autonomy from reversibility, blast radius, and cost of being wrong; keep consequential actions behind a human gate.",
+    "voiceMarkers": [
+      "blunt",
+      "mechanism-first",
+      "founder-in-the-war-room",
+      "hidden-incentive",
+      "portable-line",
+      "no generic AI hype"
+    ],
+    "carouselSuitability": "The idea benefits from a sequential contradiction, current proof, hidden incentive, decision rule, action ladder, and final portable line.",
+    "cta": {
+      "job": "DIAGNOSTIC_QUESTION",
+      "copy": "What should your agent never be allowed to do alone?"
+    },
+    "measurementHypothesis": {
+      "checkpoint": "24h",
+      "primary": [
+        "members_reached",
+        "qualified_audience_comments",
+        "saves",
+        "sends"
+      ],
+      "secondary": [
+        "profile_views",
+        "followers_gained",
+        "qualified_conversations"
+      ]
+    },
+    "conversionPath": {
+      "profileAuditStatus": "pending_owner_review",
+      "desiredAction": "Visit Vedant's profile and follow for founder judgment on AI systems, product, marketing, and distribution.",
+      "destination": "linkedin_profile"
+    },
+    "oneOneGate": {
+      "icpRecognition": true,
+      "consequentialProblem": true,
+      "authorityOrProof": true,
+      "curiosityWithoutBait": true,
+      "completePayoff": true
+    }
+  },
+  "design": {
+    "theme": "war-room-ledger",
+    "density": "sparse",
+    "footer": "SYSTEMS / JUDGMENT / CONSEQUENCE"
+  },
+  "publication": {
+    "hook": "The more agent systems I build, the less impressed I am by autonomy.",
+    "coverBridge": "The caption opens with lived operator proximity; the cover converts that belief into the same consequence-based permission rule.",
+    "caption": "The more agent systems I build, the less impressed I am by autonomy. A demo rewards the agent for finishing the task. A business pays when the task is wrong. That changes the design question. Not: How smart is the agent? But: Can the action be reversed? How large is the blast radius? Who absorbs the cost when it fails? Read and draft can move fast. Send, spend, publish, delete, or change authoritative state should hit a human gate. Permission should scale with consequence. Not intelligence. What should your agent never be allowed to do alone?",
+    "altText": "Eight-panel carousel arguing that AI-agent permission should scale with consequence rather than model intelligence. It cites Anthropic's observed safeguard, human-in-the-loop, and irreversible-action estimates; contrasts demo incentives with business consequences; defines reversibility, blast radius, and cost of being wrong; and maps read, draft, reversible change, send, spend, publish, and delete actions to different approval levels."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "text": "OpenAI recommends assessing tool risk using read-only versus write access, reversibility, required permissions, and financial impact, with human escalation for high-risk actions.",
+      "type": "attribution",
+      "proofIds": [
+        "OPENAI-AGENT-GUIDE"
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Anthropic reported that 80% of sampled tool calls appeared to have at least one safeguard, 73% appeared to have a human in the loop, and 0.8% appeared irreversible.",
+      "type": "numeric",
+      "proofIds": [
+        "ANTHROPIC-AUTONOMY-2026"
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "OWASP identifies excessive functionality, permissions, or autonomy as causes of excessive agency and recommends human approval for high-impact actions.",
+      "type": "attribution",
+      "proofIds": [
+        "OWASP-EXCESSIVE-AGENCY"
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "Vedant's current operating systems separate research and proposals from consequential production mutation and keep publishing, outbound, spend, customer data, and live connectors approval-gated.",
+      "type": "observation",
+      "proofIds": [
+        "VEDANT-OPERATOR-RECEIPT"
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "Permission should scale with reversibility, blast radius, and cost of being wrong rather than model intelligence.",
+      "type": "owner_rule",
+      "proofIds": [
+        "OPENAI-AGENT-GUIDE",
+        "OWASP-EXCESSIVE-AGENCY",
+        "VEDANT-OPERATOR-RECEIPT"
+      ]
+    },
+    {
+      "id": "C6",
+      "text": "Demos reward completed action while business operators absorb the consequences of wrong action.",
+      "type": "bounded_inference",
+      "proofIds": [
+        "OPENAI-AGENT-GUIDE",
+        "OWASP-EXCESSIVE-AGENCY",
+        "VEDANT-OPERATOR-RECEIPT"
+      ]
+    },
+    {
+      "id": "C7",
+      "text": "Read and draft actions may move quickly while send, spend, publish, delete, or authoritative-state changes should require tighter caps or human approval.",
+      "type": "owner_rule",
+      "proofIds": [
+        "OPENAI-AGENT-GUIDE",
+        "OWASP-EXCESSIVE-AGENCY",
+        "VEDANT-OPERATOR-RECEIPT"
+      ]
+    },
+    {
+      "id": "C8",
+      "text": "The action earns autonomy according to its consequences; model intelligence does not reduce the blast radius.",
+      "type": "owner_rule",
+      "proofIds": [
+        "OPENAI-AGENT-GUIDE",
+        "OWASP-EXCESSIVE-AGENCY",
+        "VEDANT-OPERATOR-RECEIPT"
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "THE PERMISSION PROBLEM",
+      "title": "Permission should scale with consequence. Not intelligence.",
+      "body": "Most teams grant autonomy backwards.",
+      "claimIds": [
+        "C5"
+      ]
+    },
+    {
+      "type": "proof",
+      "eyebrow": "WHAT DEPLOYMENT ALREADY SHOWS",
+      "title": "In the wild, autonomy is already guarded.",
+      "stats": [
+        {
+          "value": "80%",
+          "label": "appeared to have safeguards"
+        },
+        {
+          "value": "73%",
+          "label": "appeared to have a human in the loop"
+        },
+        {
+          "value": "0.8%",
+          "label": "appeared irreversible"
+        }
+      ],
+      "body": "Anthropic tool-call analysis. Estimated classifications—not the whole agent market.",
+      "claimIds": [
+        "C2"
+      ]
+    },
+    {
+      "type": "statement",
+      "eyebrow": "FOLLOW THE INCENTIVE",
+      "title": "A demo celebrates action. A business pays for the mistake.",
+      "body": "Vendors show what the agent completed. Operators inherit what it changed.",
+      "claimIds": [
+        "C6"
+      ]
+    },
+    {
+      "type": "statement",
+      "eyebrow": "THE DESIGN QUESTION",
+      "title": "Capability asks: Can it act? Permission asks: What happens if it is wrong?",
+      "body": "Model confidence is not a consequence model.",
+      "claimIds": [
+        "C1",
+        "C3",
+        "C5"
+      ]
+    },
+    {
+      "type": "list",
+      "eyebrow": "THE THREE-QUESTION GATE",
+      "title": "Set access with three questions.",
+      "bullets": [
+        "Can the action be reversed?",
+        "How large is the blast radius?",
+        "Who absorbs the cost when it fails?"
+      ],
+      "claimIds": [
+        "C1",
+        "C3",
+        "C5"
+      ]
+    },
+    {
+      "type": "list",
+      "eyebrow": "THE ACTION LADDER",
+      "title": "Build permissions by action class.",
+      "bullets": [
+        "Read and research → autonomous",
+        "Draft and propose → autonomous",
+        "Change reversible state → capped or approved",
+        "Send, spend, publish, delete → human gate"
+      ],
+      "claimIds": [
+        "C4",
+        "C7"
+      ]
+    },
+    {
+      "type": "payoff",
+      "eyebrow": "THE OPERATING RULE",
+      "title": "The action earns autonomy. The agent does not.",
+      "body": "Intelligence does not shrink the blast radius.",
+      "claimIds": [
+        "C8"
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "DRAW THE LINE",
+      "title": "What should your agent never be allowed to do alone?",
+      "claimIds": []
+    }
+  ]
+}

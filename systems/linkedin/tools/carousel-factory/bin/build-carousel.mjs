@@ -15,6 +15,7 @@ import {
 } from '../src/export.mjs';
 import { verifySourceProofArtifacts } from '../src/proof.mjs';
 import { createVersionTempDirectory, publishVersionedOutput } from '../src/versioned-output.mjs';
+import { readAbsoluteRegularFile } from '../src/safe-files.mjs';
 
 const argv = process.argv.slice(2);
 const valueFor = (flag) => {
@@ -38,20 +39,13 @@ function throwQaFailure(message, report) {
 }
 
 async function readJsonInput(filePath, label, maxBytes = 1024 * 1024) {
-  const resolved = path.resolve(filePath);
-  const stat = await fs.lstat(resolved);
-  if (stat.isSymbolicLink() || !stat.isFile()) {
-    const error = new Error(`${label} must be a regular file, not a symbolic link`);
-    error.code = 'UNSAFE_JSON_INPUT';
+  try {
+    const { buffer } = await readAbsoluteRegularFile(filePath, { maxBytes });
+    return { value: JSON.parse(buffer.toString('utf8')), sha256: sha256(buffer) };
+  } catch (error) {
+    if (error.code === 'UNSAFE_JSON_INPUT') error.message = `${label}: ${error.message}`;
     throw error;
   }
-  if (stat.size > maxBytes) {
-    const error = new Error(`${label} exceeds the ${maxBytes}-byte limit`);
-    error.code = 'JSON_INPUT_TOO_LARGE';
-    throw error;
-  }
-  const buffer = await fs.readFile(resolved);
-  return { value: JSON.parse(buffer.toString('utf8')), sha256: sha256(buffer) };
 }
 
 async function inspectContentBounds(page) {
@@ -221,7 +215,7 @@ async function main() {
     const initialFiles = [
       ['source.spec.json', sourceSpecBuffer],
       ['deck.html', Buffer.from(html)],
-      ['caption.txt', Buffer.from(`${spec.publication.hook}\n\n${spec.publication.caption}\n`)],
+      ['caption.txt', Buffer.from(spec.publication.caption)],
       ['alt-text.txt', Buffer.from(`${spec.publication.altText}\n`)],
     ];
     for (const [name, buffer] of initialFiles) await fs.writeFile(path.join(tempDir, name), buffer);
@@ -251,6 +245,8 @@ async function main() {
       generatedAt,
       files: generatedFiles,
       sourceSpecBuffer,
+      environmentClass: 'real',
+      approvalState: 'candidate_unapproved',
     });
     const diskErrors = await verifyManifestFiles(tempDir, manifest);
     if (diskErrors.length) {
@@ -263,6 +259,22 @@ async function main() {
     manifest.disk_hash_consistency = 'verified';
     manifest.candidate_gate = `${candidateGate.total}/${candidateGate.maximum}`;
     manifest.profile_conversion_warning = qa.warnings.some((warning) => warning.code === 'PROFILE_CONVERSION_LAYER_PENDING');
+    manifest.renderer_version = 'linkedin-carousel-factory-p00-v1';
+    manifest.invocation_type = 'controlled_p00_direct';
+    manifest.qa_receipt = {
+      specification_validation: 'passed',
+      content_binding_validation: 'passed',
+      proof_integrity: 'verified',
+      render_structure: 'passed',
+      disk_hash_consistency: 'verified',
+    };
+    manifest.security_receipt = {
+      immutable_version_output: 'enforced',
+      path_containment: 'verified',
+      unknown_registry_keys: 'fail_closed',
+      governed_content_bindings: 'verified',
+      publication_authority: 'not_granted',
+    };
     await fs.writeFile(path.join(tempDir, 'manifest.json'), `${JSON.stringify(manifest, null, 2)}\n`);
 
     const published = await publishVersionedOutput(tempDir, outputDir);

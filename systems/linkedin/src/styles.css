@@ -2137,3 +2137,15 @@ input, textarea, select { border-radius: var(--radius-sm); }
   .comment-review-controls { grid-template-columns: 1fr; }
   .asset-spec-grid { grid-template-columns: 1fr; }
 }
+.persistent-demo-banner {
+  position: sticky;
+  top: 0;
+  z-index: 45;
+  padding: 9px 18px;
+  background: #f3c94b;
+  color: #19150a;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .05em;
+  text-align: center;
+}

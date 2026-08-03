@@ -51,7 +51,7 @@ describe('versioned persistence', () => {
     delete legacy.profileAnalytics
     localStorage.setItem(APP_STORAGE_KEY, JSON.stringify(legacy))
     const migrated = loadState()
-    expect(migrated.version).toBe(11)
+    expect(migrated.version).toBe(12)
     expect(migrated.mediaAssets).toEqual([])
     expect(migrated.contentPatterns).toEqual([])
     expect(migrated.profileAnalytics).toEqual([])
@@ -81,7 +81,7 @@ describe('versioned persistence', () => {
     const result = restoreStateJson(JSON.stringify(legacy))
     expect(result.ok).toBe(true)
     if (!result.ok) return
-    expect(result.state.version).toBe(11)
+    expect(result.state.version).toBe(12)
     expect(result.state.contentPieces[0].title).toBe('My retained post')
     expect((result.state.contentPieces[0] as unknown as Record<string, unknown>).customField).toBe('keep-me')
     expect(result.state.contentPieces[0].funnelStage).toBe('mofu')
@@ -102,7 +102,7 @@ describe('versioned persistence', () => {
     const result = restoreStateJson(JSON.stringify(legacy))
     expect(result.ok).toBe(true)
     if (!result.ok) return
-    expect(result.state.version).toBe(11)
+    expect(result.state.version).toBe(12)
     expect(result.state.funnelTargets).toEqual({ tofu: 50, mofu: 35, bofu: 15 })
     expect(result.state.researchPackets.some((item) => item.id === 'manual-retained')).toBe(true)
     expect(result.state.radarImportReceipts).toEqual([])
@@ -117,7 +117,7 @@ describe('versioned persistence', () => {
     const result = restoreStateJson(JSON.stringify(legacy))
     expect(result.ok).toBe(true)
     if (!result.ok) return
-    expect(result.state.version).toBe(11)
+    expect(result.state.version).toBe(12)
     expect(result.state.contentPieces.length).toBeGreaterThan(0)
     expect(result.state.agentThreads).toEqual([])
     expect(result.state.activeAgentThreadId).toBeNull()
@@ -141,7 +141,7 @@ describe('versioned persistence', () => {
     const result = restoreStateJson(JSON.stringify(legacy))
     expect(result.ok).toBe(true)
     if (!result.ok) return
-    expect(result.state.version).toBe(11)
+    expect(result.state.version).toBe(12)
     expect(result.state.agentThreads[0].provider).toBe('codex-chatgpt')
     expect(result.state.agentThreads[0].messages[0].provider).toBe('codex-chatgpt')
   })
@@ -153,7 +153,7 @@ describe('versioned persistence', () => {
     const result = restoreStateJson(JSON.stringify(legacy))
     expect(result.ok).toBe(true)
     if (!result.ok) return
-    expect(result.state.version).toBe(11)
+    expect(result.state.version).toBe(12)
     expect(result.state.agentSettings).toMatchObject({ defaultModel: 'gpt-5.6-sol', showThinking: true, enterToSend: true })
   })
 
@@ -167,5 +167,27 @@ describe('versioned persistence', () => {
     expect(exported.profileAccount.observedFollowerCount).toBeNull()
     expect(exported.analyticsImportReceipts.every((receipt) => receipt.fileName === '[redacted]')).toBe(true)
     expect(restoreStateJson(JSON.stringify(exported)).ok).toBe(true)
+  })
+
+  it('rejects a backup containing mixed DEMO and REAL lineage', () => {
+    const mixed = createDemoState()
+    mixed.knowledge.push({ ...mixed.knowledge[0], id: 'real-in-demo-backup', label: 'real', environmentClass: 'real' })
+    const result = restoreStateJson(JSON.stringify(mixed))
+    expect(result.ok).toBe(false)
+    if (!result.ok) expect(result.error).toMatch(/mixed|mismatched/i)
+  })
+
+  it('does not revive revoked owner positioning from an exact v11 payload', () => {
+    const legacy = createDemoState() as unknown as Record<string, unknown>
+    legacy.version = 11
+    const revokedAudit = { ...(legacy.profileAudit as Record<string, unknown>), proposedHeadline: 'AI-Native Systems Operator', currentExperience: 'Helixar is inactive' }
+    legacy.profileAudit = revokedAudit
+    const settings = legacy.environmentSettings as Record<string, Record<string, unknown>>
+    settings.real = { ...settings.real, profileAudit: revokedAudit }
+    const result = restoreStateJson(JSON.stringify(legacy))
+    expect(result.ok).toBe(true)
+    if (!result.ok) return
+    expect(JSON.stringify([result.state.profileAudit, result.state.environmentSettings?.real])).not.toContain('AI-Native Systems Operator')
+    expect(JSON.stringify([result.state.profileAudit, result.state.environmentSettings?.real])).not.toContain('Helixar is inactive')
   })
 })

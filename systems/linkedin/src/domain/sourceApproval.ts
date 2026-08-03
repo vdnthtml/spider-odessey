@@ -92,7 +92,7 @@ export const carryForwardKnowledgeApproval = (prior: KnowledgeItem | undefined, 
 const clearLinkedContentApproval = (state: AppState, sourceId: string, reason: string): AppState => ({
   ...state,
   contentPieces: state.contentPieces.map((piece) => !piece.publishedAt && piece.sourceMaterialIds.includes(sourceId) && piece.approvalStatus === 'approved'
-    ? { ...piece, approvalStatus: 'ready', approvalAuditNote: reason, contentApprovalDigest: null }
+    ? { ...piece, approvalStatus: 'ready', approvalAuditNote: reason, contentApprovalDigest: null, publicationApproval: null }
     : piece),
 })
 

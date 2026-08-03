@@ -54,6 +54,24 @@ async function assertSafeLivePointer(layout) {
     error.code = 'UNSAFE_OUTPUT_POINTER';
     throw error;
   }
+  if (path.dirname(resolved) !== layout.versionsDir || !/^v-[A-Za-z0-9-]+$/.test(path.basename(resolved))) {
+    const error = new Error('Live output pointer must target one direct immutable version directory');
+    error.code = 'UNSAFE_OUTPUT_POINTER';
+    throw error;
+  }
+  const targetStat = await lstatOrNull(resolved);
+  if (!targetStat || targetStat.isSymbolicLink() || !targetStat.isDirectory()) {
+    const error = new Error('Live output pointer target must be a real immutable version directory');
+    error.code = 'UNSAFE_OUTPUT_POINTER';
+    throw error;
+  }
+  const realTarget = await fs.realpath(resolved);
+  const realVersions = await fs.realpath(layout.versionsDir);
+  if (!isContained(realVersions, realTarget) || path.dirname(realTarget) !== realVersions) {
+    const error = new Error('Live output pointer target escaped the immutable versions directory');
+    error.code = 'UNSAFE_OUTPUT_POINTER';
+    throw error;
+  }
 }
 
 async function assertVersionsDirectory(layout) {

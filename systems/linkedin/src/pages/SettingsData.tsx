@@ -83,7 +83,7 @@ export function SettingsData() {
         : parseRegistryCsv(await file.text())
       const result = importPostRegistryRows(state, rows, file.name, file.name.toLowerCase().endsWith('.xlsx') ? 'First sheet' : 'CSV')
       if (result.errors.length || !result.receipt) { setRegistryErrors(result.errors); return }
-      setState((current) => ({ ...current, contentPieces: [...current.contentPieces, ...result.posts], measurements: [...current.measurements, ...result.measurements], analyticsImportReceipts: [...current.analyticsImportReceipts, result.receipt!] }))
+      setState((current) => ({ ...current, workspaceMode: 'real', contentPieces: [...current.contentPieces, ...result.posts], publications: [...current.publications, ...result.publications], measurements: [...current.measurements, ...result.measurements], analyticsImportReceipts: [...current.analyticsImportReceipts, result.receipt!] }))
       setRegistryMessage(`Imported ${result.posts.length} new posts and ${result.measurements.length} exact owner snapshots; skipped ${result.receipt.skippedCount ?? 0} duplicate snapshots.`)
     } catch (error) {
       setRegistryErrors([error instanceof Error ? error.message : 'Workbook could not be read.'])
@@ -117,7 +117,7 @@ export function SettingsData() {
       setState((current) => {
         const currentResult = importRadarPacket(current.researchPackets, packet, importedAt)
         if (!currentResult.ok) return current
-        return { ...current, researchPackets: currentResult.researchPackets, radarImportReceipts: [...current.radarImportReceipts, currentResult.receipt], updatedAt: importedAt }
+        return { ...current, workspaceMode: 'real', researchPackets: currentResult.researchPackets, radarImportReceipts: [...current.radarImportReceipts, currentResult.receipt], updatedAt: importedAt }
       })
       setRadarMessage(`Imported ${result.receipt.acceptedCount} new packet${result.receipt.acceptedCount === 1 ? '' : 's'}, updated ${result.receipt.updatedCount}, skipped ${result.receipt.skippedCount}. No drafts or posts were created.`)
     } catch (error) {
@@ -155,8 +155,8 @@ export function SettingsData() {
         </Panel>
         <Panel>
           <div className="section-heading"><div><span className="eyebrow">Workspace lifecycle</span><h2>Mode & reset</h2></div><DatabaseBackup size={17} /></div>
-          <p className="muted">Every seed record is visibly labeled DEMO. New records inherit the workspace mode.</p>
-          <div className="stack-actions"><button className="button" onClick={() => setState((current) => ({ ...current, workspaceMode: 'real' }))}><Check size={15} /> Mark new work as real</button><button className="button danger" onClick={() => { if (window.confirm('Reset all local changes to the deterministic DEMO workspace?')) resetDemo() }}><RefreshCw size={15} /> Reset DEMO data</button></div>
+          <p className="muted">DEMO and REAL are immutable lineage partitions. Opening REAL runs a repository projection that cannot return fixture records.</p>
+          <div className="stack-actions"><button className="button" onClick={() => setState((current) => ({ ...current, workspaceMode: current.workspaceMode === 'demo' ? 'real' : 'demo' }))}><Check size={15} /> Open isolated {state.workspaceMode === 'demo' ? 'REAL' : 'DEMO'} workspace</button><button className="button danger" onClick={() => { if (window.confirm('Reset all local changes to the deterministic DEMO workspace?')) resetDemo() }}><RefreshCw size={15} /> Reset DEMO data</button></div>
           <div className="boundary-note"><LockKeyhole size={16} /><span>LinkedIn secrets and tokens stay in the local server environment—never in this browser, workspace backups, or Dystopia.</span></div>
         </Panel>
       </div>
@@ -188,6 +188,7 @@ export function SettingsData() {
         {state.radarImportReceipts.length > 0 && <div className="receipt-list">{state.radarImportReceipts.slice(-3).reverse().map((receipt) => <div key={receipt.id}><strong>{receipt.packetDate}</strong><span>{receipt.acceptedCount} new · {receipt.updatedCount} updated · {receipt.skippedCount} skipped</span><small>{new Date(receipt.importedAt).toLocaleString()} · {receipt.provenance}</small></div>)}</div>}
         <div className="boundary-note"><LockKeyhole size={16} /><span>Sync only normalizes supplied evidence. It cannot create a Vedant story, approve content, publish, comment, react or message anyone.</span></div>
       </Panel>
+      <Panel><div className="section-heading"><div><span className="eyebrow">Truthful capability state</span><h2>P00 capability registry</h2><p>Statuses describe executable evidence, not aspiration.</p></div></div><div className="integration-list">{state.capabilities.map((capability) => <div key={capability.id}><span className={`integration-icon ${capability.status === 'verified' ? 'active' : capability.status === 'prohibited' || capability.status === 'failing' ? 'prohibited' : 'gated'}`}><LockKeyhole size={15} /></span><div><strong>{capability.label}</strong><small>{capability.statement}</small></div><Badge tone={capability.status === 'verified' ? 'positive' : capability.status === 'prohibited' || capability.status === 'failing' ? 'danger' : 'warning'}>{capability.status.replaceAll('_', ' ')}</Badge></div>)}</div></Panel>
       <Panel>
         <div className="section-heading"><div><span className="eyebrow">Connector boundary</span><h2>Integration status</h2></div></div>
         <div className="linkedin-connector-card"><div className={`integration-icon ${state.linkedinConnection.status === 'connected' ? 'active' : 'gated'}`}>{state.linkedinConnection.status === 'connected' ? <Check size={17} /> : <LockKeyhole size={17} />}</div><div><span className="eyebrow">Your profile</span><h3>{state.linkedinConnection.status === 'connected' ? state.linkedinConnection.profileName || 'LinkedIn connected' : 'LinkedIn analytics access'}</h3><p>{state.linkedinConnection.message}</p>{state.linkedinConnection.lastSyncedAt && <small>Last automatic sync: {new Date(state.linkedinConnection.lastSyncedAt).toLocaleString()}</small>}</div><button className="button primary" disabled={connectorBusy} onClick={checkLinkedIn}><RefreshCw className={connectorBusy ? 'spin' : ''} size={15} /> Check access</button></div>

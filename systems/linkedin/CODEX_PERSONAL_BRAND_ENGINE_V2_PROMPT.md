@@ -302,11 +302,11 @@ Seed profile surface with only the verified partial observation:
 - source `indexed_snippet`;
 - verification `partial`.
 
-Proposed fields must be clearly editable drafts and must not be applied to LinkedIn automatically. Use current Dystopia positioning as the initial proposal:
+Proposed fields must be clearly editable drafts and must not be applied to LinkedIn automatically. Use the current owner-corrected authority as the initial proposal:
 
-- headline centered on `AI-Native Systems Operator`;
+- headline `Co-founder & CEO @ Helixar | Product Strategy, System Architecture`;
 - About centered on turning messy business workflows into measurable execution;
-- Helixar Experience reframed as historical build evidence, not an active company.
+- Helixar Experience treated as current owner-authorized company context; partial indexed evidence must not override it.
 
 ### Vedant Brain
 

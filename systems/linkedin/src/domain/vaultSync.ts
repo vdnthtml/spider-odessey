@@ -1,6 +1,7 @@
 import { buildKnowledgeGraph, deriveContentPatterns } from './contentGraph'
 import { getMediaBlob } from './mediaStore'
 import { ALGORITHM_OPERATING_MODEL, buildContentValuePath } from './valuePath'
+import { buildDystopiaProjection } from './dystopiaProjection'
 import type { AppState, ContentPattern, ContentPiece, KnowledgeItem, WorkingContentExample } from './types'
 
 const DB_NAME = 'linkedin-1m-sprint-vault'
@@ -139,7 +140,7 @@ ${pattern.experimentIds.map((id) => { const experiment = state.experiments.find(
 ${pattern.contentPieceIds.map((id) => { const piece = state.contentPieces.find((item) => item.id === id); return piece ? `- [[Generated Posts/${slug(piece.title)}--${slug(id)}|${piece.title}]]` : '' }).filter(Boolean).join('\n') || '- None'}
 `
 
-export const knowledgeMarkdown = (item: KnowledgeItem, state: AppState) => {
+const legacyKnowledgeMarkdown = (item: KnowledgeItem, state: AppState) => {
   const connected = state.contentPieces.filter((piece) => piece.sourceMaterialIds.includes(item.id))
   return `---
 id: ${yaml(item.id)}
@@ -191,7 +192,7 @@ ${ALGORITHM_OPERATING_MODEL.boundary}
 - Separate algorithm delivery, audience resonance, and ICP quality before scaling.
 `
 
-export const generatedPostMarkdown = (piece: ContentPiece, state: AppState) => {
+const legacyGeneratedPostMarkdown = (piece: ContentPiece, state: AppState) => {
   const path = buildContentValuePath(state, piece)
   const latest = path.latestMeasurement
   const researchPackets = state.researchPackets.filter((packet) => path.experiment?.researchPacketIds.includes(packet.id) || packet.connectedContentIds.includes(piece.id))
@@ -270,6 +271,11 @@ ${path.nextAction}
 `
 }
 
+void legacyKnowledgeMarkdown
+void legacyGeneratedPostMarkdown
+export const knowledgeMarkdown = (..._args: unknown[]) => { throw new Error('Legacy full knowledge-body export is disabled for safety. Use the versioned Dystopia public projection.') }
+export const generatedPostMarkdown = (..._args: unknown[]) => { throw new Error('Legacy full generated-post export is disabled for safety. Use the versioned Dystopia public projection.') }
+
 export const canConnectVault = () => typeof (window as Window & { showDirectoryPicker?: unknown }).showDirectoryPicker === 'function'
 
 export const connectDystopiaFolder = async () => {
@@ -285,39 +291,12 @@ export const syncDystopia = async (state: AppState) => {
   const handle = await loadHandle()
   if (!handle) throw new Error('Connect the Dystopia folder first.')
   if (!await ensurePermission(handle)) throw new Error('Write permission for Dystopia was not granted.')
-  const root = await getDirectory(handle, PROJECT_ROOT)
-  const dataRoot = await getDirectory(handle, DATA_ROOT)
-  const artifactRoot = await getDirectory(handle, ARTIFACT_ROOT)
-  const resourcesDir = await getDirectory(root, 'Resources')
-  const patternsDir = await getDirectory(root, 'Patterns')
-  const experimentsDir = await getDirectory(root, 'Experiments')
-  const generatedDir = await getDirectory(root, 'Generated Posts')
-  const knowledgeDir = await getDirectory(root, 'Vedant Brain')
-  const algorithmDir = await getDirectory(root, 'Algorithm')
-  const mediaDir = await getDirectory(dataRoot, 'Reference Media')
-  const hermesDir = await getDirectory(artifactRoot, 'Hermes')
-  const patterns = deriveContentPatterns(state)
-
-  await Promise.all(state.workingContent.map((resource) => writeFile(resourcesDir, `${slug(resource.authorLabel)}--${slug(resource.id)}.md`, resourceMarkdown(resource, patterns))))
-  await Promise.all(patterns.map((pattern) => writeFile(patternsDir, `${slug(pattern.title)}--${slug(pattern.id)}.md`, patternMarkdown(pattern, state))))
-  await Promise.all(state.experiments.map((experiment) => writeFile(experimentsDir, `${slug(experiment.title)}--${slug(experiment.id)}.md`, `---\nid: ${yaml(experiment.id)}\ntype: experiment\nstage: ${experiment.stage}\ndecision: ${experiment.decision}\n---\n\n# ${experiment.title}\n\n${experiment.hypothesis}\n\n## Learning\n\n${experiment.learning || '_Not concluded._'}\n`)))
-  await Promise.all(state.knowledge.map((item) => writeFile(knowledgeDir, `${slug(item.title)}--${slug(item.id)}.md`, knowledgeMarkdown(item, state))))
-  await writeFile(algorithmDir, 'linkedin-feed-operating-model.md', algorithmModelMarkdown())
-  await Promise.all(state.contentPieces.map((piece) => writeFile(generatedDir, `${slug(piece.title)}--${slug(piece.id)}.md`, generatedPostMarkdown(piece, state))))
-  await Promise.all(state.mediaAssets.map(async (asset) => {
-    const blob = await getMediaBlob(asset.id)
-    if (blob) await writeFile(mediaDir, `${slug(asset.resourceId)}--${asset.id}--${asset.name.replace(/[^a-zA-Z0-9._-]+/g, '-')}`, blob)
-  }))
-
-  const exportedAt = new Date().toISOString()
-  const valuePaths = state.contentPieces.map((piece) => { const path = buildContentValuePath(state, piece); return { contentPieceId: piece.id, vedantSourceIds: path.vedantSources.map((item) => item.id), referenceSourceIds: path.referenceSources.map((item) => item.id), patternIds: path.patterns.map((item) => item.id), researchPacketIds: path.experiment?.researchPacketIds ?? [], semanticMatch: path.semanticMatch, algorithmObjective: path.algorithmObjective, measurementContract: path.measurementContract, sourceReady: path.sourceReady, nextAction: path.nextAction } })
-  const syncedState: AppState = { ...state, vaultSync: { ...state.vaultSync, lastSyncedAt: exportedAt } }
-  const graph = { schemaVersion: 4, exportedAt, algorithmModel: ALGORITHM_OPERATING_MODEL, profileAccount: state.profileAccount, profileAudit: state.profileAudit, brandPillars: state.brandPillars, funnelTargets: state.funnelTargets, interviewQuestions: state.interviewQuestions, candidateBatches: state.candidateBatches, analyticsImportReceipts: state.analyticsImportReceipts.map(({ fileName: _fileName, errors: _errors, ...receipt }) => receipt), personas: state.personas, icps: state.icps, valuePropositions: state.valuePropositions, touchpoints: state.touchpoints, knowledge: state.knowledge, researchPackets: state.researchPackets, resources: state.workingContent, patterns, experiments: state.experiments, generatedPosts: state.contentPieces, valuePaths, restrictedOwnerData: { measurementsExcluded: true, measurementCount: state.measurements.length, audienceReactionTextExcluded: true, audienceReactionCount: state.audienceReactions.length, profileAnalyticsExcluded: true, profileAnalyticsCount: state.profileAnalytics.length, boundary: 'Exact owner analytics and third-party comment text remain in the restricted local application workspace. Dystopia receives decision-safe synthesis only.' }, schedule: state.schedule, edges: buildKnowledgeGraph(syncedState).edges, mediaAssets: state.mediaAssets }
-  await writeFile(dataRoot, 'content-graph.json', JSON.stringify(graph, null, 2))
-  await writeFile(dataRoot, 'reference-performance.json', JSON.stringify(state.workingContent.map((resource) => ({ resourceId: resource.id, url: resource.url, snapshots: resource.metricSnapshots ?? [] })), null, 2))
-  const referenceTasks = state.workingContent.filter((resource) => !resource.analysisSummary || (resource.mediaAssetIds?.length && !resource.mediaDescription)).map((resource) => ({ type: 'enrich_reference', resourceId: resource.id, resourceFile: `Resources/${slug(resource.authorLabel)}--${slug(resource.id)}.md`, needs: [!resource.analysisSummary && 'text_analysis', resource.mediaAssetIds?.length && !resource.mediaDescription && 'media_analysis'].filter(Boolean) }))
-  const sourceTasks = state.contentPieces.map((piece) => buildContentValuePath(state, piece)).filter((path) => !path.sourceReady).map((path) => ({ type: 'source_path_blocked', contentPieceId: path.piece.id, postFile: `Generated Posts/${slug(path.piece.title)}--${slug(path.piece.id)}.md`, nextAction: path.nextAction, boundary: 'A build worker may surface the gap but must not invent Vedant source material.' }))
-  await writeFile(hermesDir, 'inbox.json', JSON.stringify({ schemaVersion: 2, generatedAt: new Date().toISOString(), tasks: [...referenceTasks, ...sourceTasks] }, null, 2))
-  await writeFile(hermesDir, 'README.md', '# Optional Hermes build bridge\n\n`inbox.json` contains bounded build and reference-enrichment work. `05_Data/LinkedIn 1M Sprint/content-graph.json` is the canonical machine-readable graph. Hermes is not part of the chat or generation runtime; the website remains the owner of structured records.\n')
-  return { folderName: handle.name, syncedAt: exportedAt, patternCount: patterns.length }
+  const safeExportedAt = new Date().toISOString()
+  const projection = buildDystopiaProjection(state, { generatedAt: safeExportedAt, environmentClass: state.workspaceMode, status: 'terminal' })
+  const safeDataRoot = await getDirectory(handle, DATA_ROOT)
+  const safeArtifactRoot = await getDirectory(handle, ARTIFACT_ROOT)
+  const safeReceiptRoot = await getDirectory(safeArtifactRoot, 'P00 Projection Receipts')
+  await writeFile(safeDataRoot, projection.receipt.statePath, JSON.stringify(projection, null, 2))
+  await writeFile(safeReceiptRoot, `${projection.receipt.outputHash}.json`, JSON.stringify(projection.receipt, null, 2))
+  return { folderName: handle.name, syncedAt: safeExportedAt, patternCount: 0, projectionHash: projection.receipt.outputHash }
 }

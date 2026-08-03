@@ -1,4 +1,5 @@
 import type { AppState, OwnerDecision, OwnerDecisionAnswer } from './types'
+import { compileOwnerDecisionPolicy } from './ownerDecisionPolicy'
 
 type OwnerDecisionQuestion = {
   question_id: string
@@ -70,7 +71,8 @@ const validatePacket = (input: unknown): { packet?: OwnerDecisionPacket; errors:
   return errors.length ? { errors } : { packet: input as unknown as OwnerDecisionPacket, errors }
 }
 
-const decisionFrom = (packet: OwnerDecisionPacket, question: OwnerDecisionQuestion, importedAt: string, prior?: OwnerDecision): OwnerDecision => ({
+const decisionFrom = (packet: OwnerDecisionPacket, question: OwnerDecisionQuestion, importedAt: string, prior?: OwnerDecision): OwnerDecision => {
+  const decision: OwnerDecision = {
   id: `owner-decision:${question.question_id}`,
   questionId: question.question_id,
   category: question.category.trim(),
@@ -84,7 +86,11 @@ const decisionFrom = (packet: OwnerDecisionPacket, question: OwnerDecisionQuesti
   sourceBasis: question.source_basis.trim(),
   packetId: packet.packet_id,
   importedAt: prior?.importedAt ?? importedAt,
-})
+  environmentClass: 'real',
+  }
+  const compiled = compileOwnerDecisionPolicy([decision])[0]
+  return { ...decision, policyEnforcement: compiled?.enforcement ?? 'unresolved', policyKey: compiled?.policyKey ?? null, policyVersion: compiled?.policyVersion ?? null, compiledDigest: compiled?.compiledDigest ?? null }
+}
 
 export const sanitizeOwnerDecisionPacket = (input: unknown): OwnerDecisionPacket => {
   const result = validatePacket(input)

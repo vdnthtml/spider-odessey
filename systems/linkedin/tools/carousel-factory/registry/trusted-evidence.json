@@ -102,8 +102,12 @@
         }
       ],
       "contentBindings": [
+        { "path": "meta.author", "value": "Vedant Swami", "claimIds": ["C1", "C2", "C3", "C4", "C5", "C6", "C7", "C8"] },
+        { "path": "design.footer", "value": "SYSTEMS / JUDGMENT / CONSEQUENCE", "claimIds": ["C1", "C2", "C3", "C4", "C5", "C6", "C7", "C8"] },
+        { "path": "slides.0.eyebrow", "value": "THE PERMISSION PROBLEM", "claimIds": ["C5"] },
         { "path": "slides.0.title", "value": "Permission should scale with consequence. Not intelligence.", "claimIds": ["C5"] },
         { "path": "slides.0.body", "value": "Most teams grant autonomy backwards.", "claimIds": ["C5"] },
+        { "path": "slides.1.eyebrow", "value": "WHAT DEPLOYMENT ALREADY SHOWS", "claimIds": ["C2"] },
         { "path": "slides.1.title", "value": "In the wild, autonomy is already guarded.", "claimIds": ["C2"] },
         { "path": "slides.1.stats.0.value", "value": "80%", "claimIds": ["C2"] },
         { "path": "slides.1.stats.0.label", "value": "appeared to have safeguards", "claimIds": ["C2"] },
@@ -112,24 +116,32 @@
         { "path": "slides.1.stats.2.value", "value": "0.8%", "claimIds": ["C2"] },
         { "path": "slides.1.stats.2.label", "value": "appeared irreversible", "claimIds": ["C2"] },
         { "path": "slides.1.body", "value": "Anthropic tool-call analysis. Estimated classifications—not the whole agent market.", "claimIds": ["C2"] },
+        { "path": "slides.2.eyebrow", "value": "FOLLOW THE INCENTIVE", "claimIds": ["C6"] },
         { "path": "slides.2.title", "value": "A demo celebrates action. A business pays for the mistake.", "claimIds": ["C6"] },
         { "path": "slides.2.body", "value": "Vendors show what the agent completed. Operators inherit what it changed.", "claimIds": ["C6"] },
+        { "path": "slides.3.eyebrow", "value": "THE DESIGN QUESTION", "claimIds": ["C1", "C3", "C5"] },
         { "path": "slides.3.title", "value": "Capability asks: Can it act? Permission asks: What happens if it is wrong?", "claimIds": ["C1", "C3", "C5"] },
         { "path": "slides.3.body", "value": "Model confidence is not a consequence model.", "claimIds": ["C1", "C3", "C5"] },
+        { "path": "slides.4.eyebrow", "value": "THE THREE-QUESTION GATE", "claimIds": ["C1", "C3", "C5"] },
         { "path": "slides.4.title", "value": "Set access with three questions.", "claimIds": ["C1", "C3", "C5"] },
         { "path": "slides.4.bullets.0", "value": "Can the action be reversed?", "claimIds": ["C1", "C3", "C5"] },
         { "path": "slides.4.bullets.1", "value": "How large is the blast radius?", "claimIds": ["C1", "C3", "C5"] },
         { "path": "slides.4.bullets.2", "value": "Who absorbs the cost when it fails?", "claimIds": ["C1", "C3", "C5"] },
+        { "path": "slides.5.eyebrow", "value": "THE ACTION LADDER", "claimIds": ["C4", "C7"] },
         { "path": "slides.5.title", "value": "Build permissions by action class.", "claimIds": ["C4", "C7"] },
         { "path": "slides.5.bullets.0", "value": "Read and research → autonomous", "claimIds": ["C4", "C7"] },
         { "path": "slides.5.bullets.1", "value": "Draft and propose → autonomous", "claimIds": ["C4", "C7"] },
         { "path": "slides.5.bullets.2", "value": "Change reversible state → capped or approved", "claimIds": ["C4", "C7"] },
         { "path": "slides.5.bullets.3", "value": "Send, spend, publish, delete → human gate", "claimIds": ["C4", "C7"] },
+        { "path": "slides.6.eyebrow", "value": "THE OPERATING RULE", "claimIds": ["C8"] },
         { "path": "slides.6.title", "value": "The action earns autonomy. The agent does not.", "claimIds": ["C8"] },
         { "path": "slides.6.body", "value": "Intelligence does not shrink the blast radius.", "claimIds": ["C8"] },
+        { "path": "slides.7.eyebrow", "value": "DRAW THE LINE", "claimIds": [] },
         { "path": "slides.7.title", "value": "What should your agent never be allowed to do alone?", "claimIds": [] },
         { "path": "publication.hook", "value": "The more agent systems I build, the less impressed I am by autonomy.", "claimIds": ["C1", "C2", "C3", "C4", "C5", "C6", "C7", "C8"] },
-        { "path": "publication.caption", "value": "The more agent systems I build, the less impressed I am by autonomy. A demo rewards the agent for finishing the task. A business pays when the task is wrong. That changes the design question. Not: How smart is the agent? But: Can the action be reversed? How large is the blast radius? Who absorbs the cost when it fails? Read and draft can move fast. Send, spend, publish, delete, or change authoritative state should hit a human gate. Permission should scale with consequence. Not intelligence. What should your agent never be allowed to do alone?", "claimIds": ["C1", "C2", "C3", "C4", "C5", "C6", "C7", "C8"] }
+        { "path": "publication.coverBridge", "value": "The caption opens with lived operator proximity; the cover converts that belief into the same consequence-based permission rule.", "claimIds": ["C1", "C2", "C3", "C4", "C5", "C6", "C7", "C8"] },
+        { "path": "publication.caption", "value": "The more agent systems I build, the less impressed I am by autonomy. A demo rewards the agent for finishing the task. A business pays when the task is wrong. That changes the design question. Not: How smart is the agent? But: Can the action be reversed? How large is the blast radius? Who absorbs the cost when it fails? Read and draft can move fast. Send, spend, publish, delete, or change authoritative state should hit a human gate. Permission should scale with consequence. Not intelligence. What should your agent never be allowed to do alone?", "claimIds": ["C1", "C2", "C3", "C4", "C5", "C6", "C7", "C8"] },
+        { "path": "publication.altText", "value": "Eight-panel carousel arguing that AI-agent permission should scale with consequence rather than model intelligence. It cites Anthropic's observed safeguard, human-in-the-loop, and irreversible-action estimates; contrasts demo incentives with business consequences; defines reversibility, blast radius, and cost of being wrong; and maps read, draft, reversible change, send, spend, publish, and delete actions to different approval levels.", "claimIds": ["C1", "C2", "C3", "C4", "C5", "C6", "C7", "C8"] }
       ]
     }
   }

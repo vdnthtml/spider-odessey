@@ -1,9 +1,15 @@
 import { createDemoState } from './seed'
 import { APP_STATE_VERSION, type AppState } from './types'
+import { assertEnvironmentReferences, LINEAGE_COLLECTIONS, normalizeEnvironmentState } from './environment'
+import { compileOwnerDecisionPolicy } from './ownerDecisionPolicy'
 
 export const APP_STORAGE_KEY = 'linkedin-1m-sprint-state'
 
 const isRecord = (value: unknown): value is Record<string, unknown> => typeof value === 'object' && value !== null
+const containsRevokedPositioning = (value: unknown, revokedClaims: string[]) => {
+  const text = JSON.stringify(value).toLocaleLowerCase()
+  return revokedClaims.some((claim) => text.includes(claim.toLocaleLowerCase()))
+}
 
 const normalizeAgentThreads = (value: unknown) => Array.isArray(value) ? value.map((thread) => {
   if (!isRecord(thread)) return thread
@@ -34,6 +40,7 @@ export const validateAppState = (value: unknown): value is AppState => {
     && typeof value.goal.impressionTarget === 'number'
     && Array.isArray(value.experiments)
     && Array.isArray(value.contentPieces)
+    && Array.isArray(value.publications)
     && Array.isArray(value.measurements)
     && Array.isArray(value.icps)
     && Array.isArray(value.workingContent)
@@ -55,6 +62,9 @@ export const validateAppState = (value: unknown): value is AppState => {
     && (value.activeAgentThreadId === null || typeof value.activeAgentThreadId === 'string')
     && isRecord(value.agentSettings)
     && Array.isArray(value.schedule)
+    && Array.isArray(value.capabilities)
+    && isRecord(value.ownerStateAuthority)
+    && Array.isArray(value.legacyAliases)
 }
 
 const migrate = (value: unknown): unknown => {
@@ -80,7 +90,27 @@ const migrate = (value: unknown): unknown => {
       agentThreads: normalizeAgentThreads(value.agentThreads),
       activeAgentThreadId: typeof value.activeAgentThreadId === 'string' ? value.activeAgentThreadId : null,
       agentSettings: normalizeAgentSettings(value.agentSettings),
+      publications: Array.isArray(value.publications) ? value.publications : [],
+      capabilities: Array.isArray(value.capabilities) ? value.capabilities : defaults.capabilities,
+      ownerStateAuthority: isRecord(value.ownerStateAuthority) ? value.ownerStateAuthority : defaults.ownerStateAuthority,
+      legacyAliases: Array.isArray(value.legacyAliases) ? value.legacyAliases : defaults.legacyAliases,
     }
+  }
+  if (value.version === 11) {
+    const defaults = createDemoState()
+    const profileAudit = containsRevokedPositioning(value.profileAudit, defaults.ownerStateAuthority.revokedClaims) ? defaults.profileAudit : value.profileAudit
+    const environmentSettings = isRecord(value.environmentSettings) ? { ...value.environmentSettings } : undefined
+    if (environmentSettings && containsRevokedPositioning(environmentSettings.real, defaults.ownerStateAuthority.revokedClaims)) environmentSettings.real = defaults.environmentSettings!.real
+    return normalizeEnvironmentState({
+      ...value,
+      version: APP_STATE_VERSION,
+      profileAudit,
+      ...(environmentSettings ? { environmentSettings } : {}),
+      publications: [],
+      capabilities: defaults.capabilities,
+      ownerStateAuthority: defaults.ownerStateAuthority,
+      legacyAliases: defaults.legacyAliases,
+    } as unknown as AppState)
   }
   if (value.version === 10) {
     return {
@@ -196,16 +226,47 @@ const migrate = (value: unknown): unknown => {
   return value
 }
 
+const hydrateP00Fields = (value: unknown): unknown => {
+  if (!isRecord(value)) return value
+  const defaults = createDemoState()
+  const ownerDecisions = Array.isArray(value.ownerDecisions) ? value.ownerDecisions.map((raw) => {
+    if (!isRecord(raw)) return raw
+    const compiled = compileOwnerDecisionPolicy([raw as unknown as AppState['ownerDecisions'][number]])[0]
+    return { ...raw, policyEnforcement: compiled?.enforcement ?? 'unresolved', policyKey: compiled?.policyKey ?? null, policyVersion: compiled?.policyVersion ?? null, compiledDigest: compiled?.compiledDigest ?? null }
+  }) : []
+  const environmentSettings = isRecord(value.environmentSettings)
+    && isRecord(value.environmentSettings.demo)
+    && isRecord(value.environmentSettings.real)
+    ? value.environmentSettings
+    : {
+        demo: { goal: value.goal, profileAccount: value.profileAccount, profileAudit: value.profileAudit, funnelTargets: value.funnelTargets },
+        real: defaults.environmentSettings!.real,
+      }
+  return {
+    ...value,
+    ownerDecisions,
+    environmentSettings,
+    publications: Array.isArray(value.publications) ? value.publications : [],
+    capabilities: defaults.capabilities,
+    ownerStateAuthority: defaults.ownerStateAuthority,
+    legacyAliases: defaults.legacyAliases,
+  }
+}
+
 export const saveState = (state: AppState) => {
-  localStorage.setItem(APP_STORAGE_KEY, JSON.stringify(state))
+  localStorage.setItem(APP_STORAGE_KEY, JSON.stringify(normalizeEnvironmentState(state)))
 }
 
 export const loadState = (): AppState => {
   const raw = localStorage.getItem(APP_STORAGE_KEY)
   if (!raw) return createDemoState()
   try {
-    const migrated = migrate(JSON.parse(raw))
-    if (validateAppState(migrated)) return migrated
+    const migrated = hydrateP00Fields(migrate(JSON.parse(raw)))
+    if (validateAppState(migrated)) {
+      const normalized = normalizeEnvironmentState(migrated)
+      assertEnvironmentReferences(normalized)
+      return normalized
+    }
   } catch {
     // Fall through to a safe deterministic workspace.
   }
@@ -229,10 +290,15 @@ export const exportAnalyticsRedactedStateJson = (state: AppState) => JSON.string
 
 export const restoreStateJson = (raw: string): { ok: true; state: AppState } | { ok: false; error: string } => {
   try {
-    const migrated = migrate(JSON.parse(raw))
+    const migrated = hydrateP00Fields(migrate(JSON.parse(raw)))
     if (!validateAppState(migrated)) return { ok: false, error: 'The file is not a valid LinkedIn 1M Sprint workspace.' }
-    return { ok: true, state: migrated }
-  } catch {
-    return { ok: false, error: 'The file does not contain valid JSON.' }
+    const normalized = normalizeEnvironmentState(migrated)
+    const classes = new Set<string>()
+    for (const key of LINEAGE_COLLECTIONS) for (const record of normalized[key] as unknown as Array<{ environmentClass?: string }>) if (record.environmentClass) classes.add(record.environmentClass)
+    if (classes.size !== 1 || !classes.has(normalized.workspaceMode)) return { ok: false, error: 'Backup restoration rejected: the workspace contains mixed or mismatched DEMO/REAL lineage.' }
+    assertEnvironmentReferences(normalized)
+    return { ok: true, state: normalized }
+  } catch (error) {
+    return { ok: false, error: error instanceof SyntaxError ? 'The file does not contain valid JSON.' : error instanceof Error ? error.message : 'The workspace could not be restored safely.' }
   }
 }

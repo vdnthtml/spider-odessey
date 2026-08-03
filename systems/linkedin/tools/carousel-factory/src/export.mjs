@@ -6,10 +6,12 @@ export function sha256(buffer) {
   return crypto.createHash('sha256').update(buffer).digest('hex');
 }
 
-export function createManifest({ carouselId, theme, generatedAt, files, sourceSpecBuffer }) {
+export function createManifest({ carouselId, theme, generatedAt, files, sourceSpecBuffer, environmentClass = 'demo', approvalState = 'candidate_unapproved' }) {
   return {
     schema_version: 1,
     carousel_id: carouselId,
+    environment_class: environmentClass,
+    approval_state: approvalState,
     theme,
     generated_at: generatedAt,
     source_spec_sha256: sha256(sourceSpecBuffer),

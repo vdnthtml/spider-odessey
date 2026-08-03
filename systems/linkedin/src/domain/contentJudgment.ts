@@ -22,6 +22,11 @@ export interface CtaOption {
 
 export interface ValueAssessment {
   score: number
+  rawTotal: number
+  normalizedTotal: number
+  methodology: 'legacy_heuristic'
+  provisional: true
+  authoritative: false
   ready: boolean
   components: { sourceIntegrity: number; livedDetail: number; proof: number; mechanism: number; readerUtility: number; specificity: number; claimSafety: number }
   blockers: string[]
@@ -29,6 +34,9 @@ export interface ValueAssessment {
 
 export interface HumanityAssessment {
   score: number
+  methodology: 'legacy_heuristic'
+  provisional: true
+  authoritative: false
   aiTells: string[]
   preservedStrengths: string[]
   instructions: string[]
@@ -124,7 +132,8 @@ export const assessValue = ({ sources, reference, promisedValue, draft }: { sour
   const specificity = /\b\d+[\d,.%]*\b/.test(draft) || /\b(exact|five-step|three-step|field|file|repository|URL|API|metric)\b/i.test(draft) ? 15 : 0
   const claimSafety = !/\b(always|guaranteed|everyone|never fails|viral|the algorithm rewards)\b/i.test(draft) ? 10 : 0
   const components = { sourceIntegrity, livedDetail, proof, mechanism, readerUtility, specificity, claimSafety }
-  const score = Math.min(100, Object.values(components).reduce((sum, value) => sum + value, 0))
+  const rawTotal = Object.values(components).reduce((sum, value) => sum + value, 0)
+  const score = Math.min(100, rawTotal)
   const blockers = [
     !sources.length && 'Attach an explicit Vedant thought, story, correction or proof.',
     !reference && 'Attach the market/reference mechanism being transformed.',
@@ -134,7 +143,7 @@ export const assessValue = ({ sources, reference, promisedValue, draft }: { sour
     readerUtility === 0 && 'Define what the reader can understand, decide or do afterward.',
     claimSafety === 0 && 'Remove universal or algorithm-certainty claims.',
   ].filter(Boolean) as string[]
-  return { score, ready: score >= 70 && blockers.length === 0, components, blockers }
+  return { score, rawTotal, normalizedTotal: score, methodology: 'legacy_heuristic', provisional: true, authoritative: false, ready: score >= 70 && blockers.length === 0, components, blockers }
 }
 
 const TELL_PATTERNS: Array<[RegExp, string]> = [
@@ -166,7 +175,7 @@ export const assessHumanity = (text: string): HumanityAssessment => {
     !preservedStrengths.includes('causal mechanism') && 'Add the because: what changed the outcome and why?',
     'Keep the strongest hook and information density; humanization must not soften the point into generic warmth.',
   ].filter(Boolean) as string[]
-  return { score, aiTells: [...new Set(aiTells)], preservedStrengths, instructions }
+  return { score, methodology: 'legacy_heuristic', provisional: true, authoritative: false, aiTells: [...new Set(aiTells)], preservedStrengths, instructions }
 }
 
 export const humanizePreservingRetention = (text: string): { text: string; changes: string[]; preservedOpening: boolean } => {

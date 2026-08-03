@@ -3,30 +3,14 @@ import { createDemoState } from '../src/domain/seed'
 import { algorithmModelMarkdown, generatedPostMarkdown, knowledgeMarkdown } from '../src/domain/vaultSync'
 
 describe('Dystopia value-path exports', () => {
-  it('exports a generated post with source, value, algorithm, and redacted measurement lineage', () => {
+  it('fails closed on the legacy generated-post export', () => {
     const state = createDemoState()
-    const markdown = generatedPostMarkdown(state.contentPieces[0], state)
-
-    expect(markdown).toContain('## Source ledger')
-    expect(markdown).toContain('Evidence-led growth')
-    expect(markdown).toContain('Anika Patel')
-    expect(markdown).toContain('## Audience and value contract')
-    expect(markdown).toContain('Technical founders')
-    expect(markdown).toContain('Proof before prescription')
-    expect(markdown).toContain('## LinkedIn distribution hypothesis')
-    expect(markdown).toContain('## Measurement contract')
-    expect(markdown).toContain('## Latest result')
-    expect(markdown).toContain('restricted local workspace')
-    expect(markdown).not.toContain('- Impressions:')
+    expect(() => generatedPostMarkdown(state.contentPieces[0], state)).toThrow(/disabled for safety/i)
   })
 
-  it('exports Vedant Brain records as explicit source notes', () => {
+  it('fails closed on the legacy knowledge-body export', () => {
     const state = createDemoState()
-    const markdown = knowledgeMarkdown(state.knowledge[0], state)
-
-    expect(markdown).toContain('type: vedant-source')
-    expect(markdown).toContain('Evidence-led growth')
-    expect(markdown).toContain('Linked content')
+    expect(() => knowledgeMarkdown(state.knowledge[0], state)).toThrow(/disabled for safety/i)
   })
 
   it('exports an evidence-safe algorithm operating model', () => {

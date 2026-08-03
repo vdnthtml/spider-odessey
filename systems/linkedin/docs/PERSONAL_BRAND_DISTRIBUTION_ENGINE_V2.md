@@ -117,7 +117,7 @@ Initial editable pillars based on current verified positioning:
 4. Distribution and demand intelligence
 5. Career, ambition and entry into high-agency operating environments
 
-Current positioning source: `01 Vedant Positioning - AI-Native Systems Operator.md` in Dystopia.
+Current positioning source: owner-state authority `owner-state-2026-07-23-v1` — `Co-founder & CEO @ Helixar | Product Strategy, System Architecture`. The older `AI-Native Systems Operator` document is superseded historical context, not operational authority.
 
 Do not reduce Vedant to engineer, marketer or designer. The recurring external promise is whole-system synthesis followed by execution.
 
@@ -248,7 +248,7 @@ Unauthenticated inspection on 2026-07-19 reached LinkedIn's auth wall. Search in
 
 No reliable public follower total was available. The system must not pretend a public URL can always produce owner follower/analytics data.
 
-Helixar is no longer operating. Profile positioning should be reviewed as a conversion surface, with explicit current and proposed headline/About/Experience fields. Do not automatically edit LinkedIn.
+The current owner authority confirms Helixar as active company context. Profile positioning should be reviewed as a conversion surface, with explicit current and proposed headline/About/Experience fields. Do not automatically edit LinkedIn.
 
 ## 9. Analytics acquisition hierarchy
 

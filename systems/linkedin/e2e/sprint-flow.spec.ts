@@ -167,22 +167,32 @@ test('reference → candidate batch → champion → interview → profile/funne
   await page.getByRole('button', { name: 'Save funnel prior' }).click()
   await expect(page.getByText('TOFU, MOFU and BOFU targets must total 100%.')).toHaveCount(0)
   await page.getByRole('button', { name: 'Edit profile plan' }).click()
-  await page.getByLabel('Proposed headline').fill('AI-Native Systems Operator | Inspectable agents, distribution and proof')
+  await page.getByLabel('Proposed headline').fill('Co-founder & CEO @ Helixar | Product Strategy, System Architecture')
   await page.getByRole('button', { name: 'Save profile plan' }).click()
-  await expect(page.getByText('AI-Native Systems Operator | Inspectable agents, distribution and proof')).toBeVisible()
+  await expect(page.getByText('Co-founder & CEO @ Helixar | Product Strategy, System Architecture', { exact: true })).toBeVisible()
 
   await page.getByRole('link', { name: 'Settings & Data' }).click()
+  await page.getByRole('button', { name: 'Open isolated REAL workspace' }).click()
+  await expect(page.getByText('REAL WORKSPACE', { exact: true })).toBeVisible()
   await page.locator('input[accept*=".xlsx"]').first().setInputFiles({
     name: 'vedant-posts.csv',
     mimeType: 'text/csv',
-    buffer: Buffer.from('post_url,title,published_at,captured_at,funnel_stage,brand_pillar,impressions,reactions,comments,saves,profile_views,followers_gained\nhttps://www.linkedin.com/posts/vedantswami_e2e-activity-1,E2E imported post,2026-07-19T10:00:00+05:30,2026-07-20T10:00:00+05:30,mofu,pillar-ai-systems,1500,32,9,6,13,3'),
+    buffer: Buffer.from('post_url,title,published_at,captured_at,funnel_stage,brand_pillar,exact_final_copy,publication_approved,approved_by,approved_at,environment_class,impressions,reactions,comments,saves,profile_views,followers_gained\nhttps://www.linkedin.com/posts/vedantswami_e2e-activity-1,E2E imported post,2026-07-19T10:00:00+05:30,2026-07-20T10:00:00+05:30,mofu,pillar-ai-systems,E2E exact approved copy,true,Vedant Swami,2026-07-19T09:55:00+05:30,REAL,1500,32,9,6,13,3'),
   })
   await expect(page.getByText(/Imported 1 new posts and 1 exact owner snapshots; skipped 0/)).toBeVisible()
 
   await page.reload()
   await expect(page.getByText('vedant-posts.csv')).toBeVisible()
+  await expect(page.getByText('REAL WORKSPACE', { exact: true })).toBeVisible()
+  const hiddenDemoChampionPreserved = await page.evaluate(() => {
+    const raw = localStorage.getItem('linkedin-1m-sprint-state')
+    if (!raw) return false
+    const stored = JSON.parse(raw)
+    return stored.candidateBatches.some((batch: { championId: string | null; environmentClass: string }) => Boolean(batch.championId) && batch.environmentClass === 'demo')
+  })
+  expect(hiddenDemoChampionPreserved).toBe(true)
   await page.getByRole('link', { name: 'Content Studio' }).click()
-  await expect(page.getByText('Champion selected', { exact: true })).toBeVisible()
+  await expect(page.getByText('Champion selected', { exact: true })).toHaveCount(0)
   expect(consoleErrors).toEqual([])
 })
 

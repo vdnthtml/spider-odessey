@@ -278,7 +278,7 @@ The profile is part of the funnel. The system should track an editable audit for
 - proof density;
 - consistency with current positioning.
 
-Current indexed evidence on 2026-07-19 still foregrounded Helixar. Dystopia's governing positioning is **AI-Native Systems Operator** and states Helixar is no longer operating. The UI must flag the mismatch without pretending the full current profile was read.
+Current indexed evidence on 2026-07-19 is partial. Owner-state authority `owner-state-2026-07-23-v1` confirms **Co-founder & CEO @ Helixar | Product Strategy, System Architecture**. The UI must distinguish partial indexed evidence from owner-corrected authority without pretending the full current profile was read.
 
 ## Runtime boundaries
 
