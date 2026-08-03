@@ -1,0 +1,13 @@
+{
+  "id": "RL-001",
+  "tenant_id": "tenant-demo-001",
+  "subject_id": "lead-001",
+  "form_object": "wf-submission-1001",
+  "crm_object": "hs-contact-2001",
+  "region": "WEST",
+  "qualified": true,
+  "owner_before": null,
+  "expected_owner": "AE-West",
+  "case_type": "INVALID_CRM_OWNER",
+  "exposure": {"currency": "USD", "min": "10000.00", "max": "25000.00"}
+}
