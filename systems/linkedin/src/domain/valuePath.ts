@@ -169,13 +169,15 @@ const winnerBy = <T>(items: T[], keyFor: (item: T) => string, valueFor: (item: T
 }
 
 export const buildPerformanceLearning = (state: AppState) => {
-  const latest = latestMeasurements(state.measurements)
-  const pieceFor = (measurement: Measurement) => state.contentPieces.find((piece) => piece.id === measurement.postId)
+  const environmentClass = state.workspaceMode
+  const scopedPieces = state.contentPieces.filter((piece) => (piece.environmentClass ?? piece.label) === environmentClass)
+  const latest = latestMeasurements(state.measurements.filter((measurement) => measurement.environmentClass === environmentClass))
+  const pieceFor = (measurement: Measurement) => scopedPieces.find((piece) => piece.id === measurement.postId)
 
   const rate = (numerator: number | null, denominator: number | null) => denominator && numerator !== null ? numerator / denominator : null
   const delivery = winnerBy(latest, (item) => pieceFor(item)?.format ?? 'Unknown format', (item) => item.impressions)
   const resonance = winnerBy(latest, (item) => pieceFor(item)?.format ?? 'Unknown format', (item) => rate(sumKnown([item.comments, item.saves, item.sends, item.reposts]), item.impressions))
-  const audienceQuality = winnerBy(latest, (item) => state.icps.find((icp) => icp.id === pieceFor(item)?.icpId)?.name ?? 'Unknown ICP', (item) => rate(sumKnown([item.profileViewsFromContent, item.followersGainedFromContent]), item.impressions))
+  const audienceQuality = winnerBy(latest, (item) => state.icps.find((icp) => (icp.environmentClass ?? icp.label) === environmentClass && icp.id === pieceFor(item)?.icpId)?.name ?? 'Unknown ICP', (item) => rate(sumKnown([item.profileViewsFromContent, item.followersGainedFromContent]), item.impressions))
   return {
     delivery,
     resonance,

@@ -61,7 +61,8 @@ export function AppContent() {
           <small>Publishing stays human-controlled</small>
         </div>
       </aside>
-      <div className="app-main">
+      <div className="app-main" data-environment-class={state.workspaceMode}>
+        {state.workspaceMode === 'demo' && <div className="persistent-demo-banner" role="status">DEMO PREVIEW · every visible record and metric is fixture lineage · nothing here is REAL account evidence</div>}
         {!isAgentRoute && <header className="desktop-topbar">
           <div className="topbar-search"><Search size={15} /><span>Search posts, ideas, experiments</span><kbd>/</kbd></div>
           <div className="topbar-actions"><NavLink className="button primary" to="/content"><Plus size={15} /> New post</NavLink><button className="icon-button" aria-label="Notifications"><Bell size={16} /></button><div className="profile-chip"><span>VS</span><div><strong>Vedant Swami</strong><small>Operator</small></div></div></div>

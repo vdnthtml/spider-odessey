@@ -109,6 +109,7 @@ const stableSource = (packet: OwnerVoicePacket, answer: OwnerVoiceAnswer, import
   sourceUrl: '',
   proofStatus: proofStatusFor(answer),
   label: 'real',
+  environmentClass: 'real',
   sourceOrigin: 'owner_voice_packet',
   sourcePacketId: packet.packet_id,
   sourceQuestionNumber: answer.source_question_number,

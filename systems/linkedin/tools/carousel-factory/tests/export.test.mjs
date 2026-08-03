@@ -32,6 +32,8 @@ test('creates a provenance manifest for editable and publication assets', () => 
     sourceSpecBuffer: Buffer.from('{"id":"LP-002"}'),
   });
   assert.equal(manifest.carousel_id, 'LP-002');
+  assert.equal(manifest.environment_class, 'demo');
+  assert.equal(manifest.approval_state, 'candidate_unapproved');
   assert.equal(manifest.theme, 'signal-dark');
   assert.equal(manifest.generated_at, '2026-07-21T12:00:00.000Z');
   assert.equal(manifest.files.length, 3);
@@ -40,7 +42,7 @@ test('creates a provenance manifest for editable and publication assets', () => 
 });
 
 test('manifest verification rejects traversal and absolute entry names before reading them', async (t) => {
-  const root = await fs.mkdtemp(path.join(os.tmpdir(), 'carousel-manifest-path-'));
+  const root = await fs.realpath(await fs.mkdtemp(path.join(os.tmpdir(), 'carousel-manifest-path-')));
   t.after(() => fs.rm(root, { recursive: true, force: true }));
   const output = path.join(root, 'output');
   await fs.mkdir(output);
@@ -56,7 +58,7 @@ test('manifest verification rejects traversal and absolute entry names before re
 });
 
 test('manifest verification rejects symlinks and non-regular files', async (t) => {
-  const root = await fs.mkdtemp(path.join(os.tmpdir(), 'carousel-manifest-type-'));
+  const root = await fs.realpath(await fs.mkdtemp(path.join(os.tmpdir(), 'carousel-manifest-type-')));
   t.after(() => fs.rm(root, { recursive: true, force: true }));
   const regular = path.join(root, 'regular.txt');
   await fs.writeFile(regular, 'trusted');
@@ -75,7 +77,7 @@ test('manifest verification rejects symlinks and non-regular files', async (t) =
 });
 
 test('manifest verification rejects containment escapes through symlinked ancestors', async (t) => {
-  const root = await fs.mkdtemp(path.join(os.tmpdir(), 'carousel-manifest-ancestor-'));
+  const root = await fs.realpath(await fs.mkdtemp(path.join(os.tmpdir(), 'carousel-manifest-ancestor-')));
   t.after(() => fs.rm(root, { recursive: true, force: true }));
   const output = path.join(root, 'output');
   const outside = path.join(root, 'outside');

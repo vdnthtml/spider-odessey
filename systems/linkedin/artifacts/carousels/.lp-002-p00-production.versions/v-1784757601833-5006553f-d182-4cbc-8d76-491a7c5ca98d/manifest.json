@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "carousel_id": "LP-002",
+  "environment_class": "real",
+  "approval_state": "candidate_unapproved",
+  "theme": "war-room-ledger",
+  "generated_at": "2026-07-22T21:59:59.940Z",
+  "source_spec_sha256": "b06f63c94664a8b55f806fde76cacfcc68d7468e30f1f3df765409cee09bf4b2",
+  "files": [
+    {
+      "name": "source.spec.json",
+      "bytes": 9581,
+      "sha256": "b06f63c94664a8b55f806fde76cacfcc68d7468e30f1f3df765409cee09bf4b2"
+    },
+    {
+      "name": "deck.html",
+      "bytes": 8003,
+      "sha256": "87a9e3f7075b9e68a6af6fbc16cb0a9616f0a4e27d165a3b8464be02b4812597"
+    },
+    {
+      "name": "caption.txt",
+      "bytes": 619,
+      "sha256": "704f69a86c8be6bc6338a8a4b0f0ba7b61aea585066fea34f9ccd544e469b9af"
+    },
+    {
+      "name": "alt-text.txt",
+      "bytes": 439,
+      "sha256": "ca9a5ce358ca9e0caef22ce3a8a1ecadbbdc4d8a74aea288980f58b7004204a9"
+    },
+    {
+      "name": "qa-report.json",
+      "bytes": 4498,
+      "sha256": "58f0db5389591e8eaba0b7367bbd64841a07d177326da7e4aa32a4f73c63ea1b"
+    },
+    {
+      "name": "slide-01.png",
+      "bytes": 150254,
+      "sha256": "098a7389ab98026a6ef36d10222af965c09a9c3e0aef28560c891e49ca29500e"
+    },
+    {
+      "name": "slide-02.png",
+      "bytes": 167239,
+      "sha256": "9071de5a4d9d71d3484963bd40f0ff90655fbc129a3b0581870580f902d51e6c"
+    },
+    {
+      "name": "slide-03.png",
+      "bytes": 147478,
+      "sha256": "24b748d7d174f5e23ed2f572e2432fbf84eff3493101e3635c0ed8bca554f16c"
+    },
+    {
+      "name": "slide-04.png",
+      "bytes": 150111,
+      "sha256": "5b03fa1ff2bc67e301de65bfa4f6c2ac3e456c68f33e4e624c7eca7dea40b91c"
+    },
+    {
+      "name": "slide-05.png",
+      "bytes": 137507,
+      "sha256": "90116dd1556d3f29f4aa3bb37e81ac8aeef7f40f9508ba4d46904b512153340f"
+    },
+    {
+      "name": "slide-06.png",
+      "bytes": 143986,
+      "sha256": "e8d9c529f7d41b7078921f1f3b5afe3854cb7b0824393bcf0cbfb9daf39ff95a"
+    },
+    {
+      "name": "slide-07.png",
+      "bytes": 131149,
+      "sha256": "64687e0c1255b4b87f16ca6121095a4909e0a7d3448cf5f3b4cb27052ebb5352"
+    },
+    {
+      "name": "slide-08.png",
+      "bytes": 64600,
+      "sha256": "61be3220d0f4ff77421a70e66a13b8b4291cc4efba9b2cefe869e21f80d399c3"
+    },
+    {
+      "name": "LP-002-war-room-ledger.pdf",
+      "bytes": 224945,
+      "sha256": "addca16e904e6efbdaae23d07888bc17a19df14b6b1bdf6fadd9dc0e9086396d"
+    }
+  ],
+  "qa_status": "passed",
+  "trusted_registry_sha256": "936b281038e8eb151562194654bf6bb81a6515f535dc9657bf131a1893f7b6c0",
+  "proof_receipts": [
+    {
+      "id": "OPENAI-AGENT-GUIDE",
+      "type": "external_source",
+      "relative_path": "OpenAI - A practical guide to building agents.pdf",
+      "sha256": "1903c2b1837b206d1951d8a3d1124515aee1bebebd8f2448c630c75a6b0aad86",
+      "bytes": 7335065,
+      "permitted_use": "claim_support",
+      "verified": true
+    },
+    {
+      "id": "ANTHROPIC-AUTONOMY-2026",
+      "type": "external_source",
+      "relative_path": "Anthropic - Measuring AI agent autonomy in practice.html",
+      "sha256": "ffef4076ebc4a41b2d1eef232d76b034beaf34e5975b7560e76d6d1a4c96481f",
+      "bytes": 263417,
+      "permitted_use": "claim_support",
+      "verified": true
+    },
+    {
+      "id": "OWASP-EXCESSIVE-AGENCY",
+      "type": "external_source",
+      "relative_path": "OWASP - LLM06 2025 Excessive Agency.html",
+      "sha256": "5bec6c1316ec6dba79dd153ca0d68c45f3f3a55f87e7b6cdadb24e8e6d169e0f",
+      "bytes": 357130,
+      "permitted_use": "claim_support",
+      "verified": true
+    },
+    {
+      "id": "VEDANT-OPERATOR-RECEIPT",
+      "type": "owner_document",
+      "relative_path": "README.md",
+      "sha256": "60f46d74e32a3a083134c9c4a42e4749ac5c9e67efa5a4fc93d85fc6d7e2926c",
+      "bytes": 5806,
+      "permitted_use": "claim_support",
+      "verified": true
+    }
+  ],
+  "render_qa": {
+    "expected_slide_count": 8,
+    "actual_slide_count": 8,
+    "png_dimensions": {
+      "width": 1080,
+      "height": 1350
+    },
+    "pdf_page_count": 8,
+    "pdf_pages": [
+      {
+        "page": 1,
+        "widthPt": 810,
+        "heightPt": 1013.03998
+      },
+      {
+        "page": 2,
+        "widthPt": 810,
+        "heightPt": 1013.03998
+      },
+      {
+        "page": 3,
+        "widthPt": 810,
+        "heightPt": 1013.03998
+      },
+      {
+        "page": 4,
+        "widthPt": 810,
+        "heightPt": 1013.03998
+      },
+      {
+        "page": 5,
+        "widthPt": 810,
+        "heightPt": 1013.03998
+      },
+      {
+        "page": 6,
+        "widthPt": 810,
+        "heightPt": 1013.03998
+      },
+      {
+        "page": 7,
+        "widthPt": 810,
+        "heightPt": 1013.03998
+      },
+      {
+        "page": 8,
+        "widthPt": 810,
+        "heightPt": 1013.03998
+      }
+    ],
+    "content_overflow": [],
+    "errors": []
+  },
+  "disk_hash_consistency": "verified",
+  "candidate_gate": "16/16",
+  "profile_conversion_warning": true,
+  "renderer_version": "linkedin-carousel-factory-p00-v1",
+  "invocation_type": "controlled_p00_direct",
+  "qa_receipt": {
+    "specification_validation": "passed",
+    "content_binding_validation": "passed",
+    "proof_integrity": "verified",
+    "render_structure": "passed",
+    "disk_hash_consistency": "verified"
+  },
+  "security_receipt": {
+    "immutable_version_output": "enforced",
+    "path_containment": "verified",
+    "unknown_registry_keys": "fail_closed",
+    "governed_content_bindings": "verified",
+    "publication_authority": "not_granted"
+  }
+}

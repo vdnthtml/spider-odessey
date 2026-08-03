@@ -1,7 +1,7 @@
 import { readFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 
-const defaultRegistry = fileURLToPath(new URL('../../../Projects/Dystopia/Dystopia/05_Data/LinkedIn 1M Sprint/external-source-registry.json', import.meta.url))
+const defaultRegistry = fileURLToPath(new URL('../data/external-source-registry.json', import.meta.url))
 const registryPath = process.argv[2] ?? defaultRegistry
 const registry = JSON.parse(await readFile(registryPath, 'utf8'))
 const errors = []

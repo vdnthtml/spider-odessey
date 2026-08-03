@@ -4,14 +4,17 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "vite --host 127.0.0.1 --port 5173 --strictPort",
     "build": "tsc -b && vite build",
-    "preview": "vite preview",
+    "preview": "vite preview --host 127.0.0.1 --port 5173 --strictPort",
+    "start": "npm run preview",
     "test": "vitest run",
     "test:watch": "vitest",
     "validate:sources": "node scripts/validate-source-registry.mjs",
     "test:e2e": "npm run build && playwright test -g 'baseline.*export' && playwright test -g 'reference.*persists' && playwright test -g 'Evidence Radar inbox'",
-    "test:all": "npm test && npm run validate:sources && npm run build && npm run test:e2e",
+    "test:factory": "node scripts/run-counted-node-tests.mjs tools/carousel-factory/tests/*.test.mjs",
+    "test:security": "node scripts/run-counted-node-tests.mjs tools/carousel-factory/tests/security.test.mjs",
+    "test:all": "npm test && npm run test:factory && npm run test:security && npm run validate:sources && npm run build && npm run test:e2e",
     "carousel:build": "node tools/carousel-factory/bin/build-carousel.mjs"
   },
   "dependencies": {
@@ -21,7 +24,7 @@
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "react-markdown": "^10.1.0",
-    "react-router-dom": "^7.18.1",
+    "react-router-dom": "7.18.2",
     "read-excel-file": "^9.3.2",
     "remark-gfm": "^4.0.1"
   },

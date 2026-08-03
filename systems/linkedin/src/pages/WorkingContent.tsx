@@ -13,6 +13,7 @@ import {
 } from '../domain/contentGraph'
 import { importLinkData } from '../domain/linkImporter'
 import { deleteMediaBlob, getMediaBlob, mediaKind, putMediaBlob } from '../domain/mediaStore'
+import { sha256Hex } from '../domain/digest'
 import type { ContentFormat, ContentPattern, ContentPiece, MediaAsset, WorkingContentExample } from '../domain/types'
 import { canConnectVault, connectDystopiaFolder, syncDystopia } from '../domain/vaultSync'
 import { createId, useAppState } from '../state/AppStateContext'
@@ -120,8 +121,9 @@ export function WorkingContent() {
       let importedFormat: ContentFormat = imported.format
       if (mediaFile instanceof File && mediaFile.size > 0) {
         const id = createId('media')
+        const contentSha256 = sha256Hex(new Uint8Array(await mediaFile.arrayBuffer()))
         await putMediaBlob(id, mediaFile)
-        newAsset = { id, resourceId, name: mediaFile.name, mimeType: mediaFile.type || 'application/octet-stream', kind: mediaKind(mediaFile.type), size: mediaFile.size, createdAt: new Date().toISOString() }
+        newAsset = { id, resourceId, name: mediaFile.name, mimeType: mediaFile.type || 'application/octet-stream', kind: mediaKind(mediaFile.type), size: mediaFile.size, contentSha256, createdAt: new Date().toISOString() }
         if (newAsset.kind === 'image' || newAsset.kind === 'video' || newAsset.kind === 'document') importedFormat = newAsset.kind
       }
       const next = analyzeReference({

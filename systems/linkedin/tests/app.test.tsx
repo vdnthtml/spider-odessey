@@ -5,6 +5,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest'
 import { AppContent } from '../src/App'
 import { AppStateProvider } from '../src/state/AppStateContext'
 import { createDemoState } from '../src/domain/seed'
+import { APP_STORAGE_KEY } from '../src/domain/persistence'
 import type { AppState, KnowledgeItem } from '../src/domain/types'
 
 const renderAt = (path: string, initialState: AppState = createDemoState()) => render(
@@ -187,8 +188,8 @@ describe('critical product flows', () => {
   it('disables Posted when a previously approved post has a revoked imported source', () => {
     const state = createDemoState()
     const revoked: KnowledgeItem = {
-      id: 'owner-voice:ui:q01', kind: 'claim_allowed', title: 'Revoked answer', body: 'No longer authorized.', sourceUrl: '', proofStatus: 'not_applicable', label: 'real',
-      sourceOrigin: 'owner_voice_packet', sourcePacketId: 'ui', sourceQuestionNumber: 1, privacyClass: 'public_safe_source', evidenceStatus: 'not_applicable', coverage: 'strong', mappedAppQuestionIds: [],
+      id: 'owner-voice:ui:q01', kind: 'claim_allowed', title: 'Revoked answer', body: 'No longer authorized.', sourceUrl: '', proofStatus: 'not_applicable', label: 'demo',
+      sourceOrigin: 'owner_voice_packet', sourcePacketId: 'ui', sourceQuestionNumber: 1, privacyClass: 'public_safe_source', evidenceStatus: 'not_applicable', coverage: 'strong', mappedAppQuestionIds: [], environmentClass: 'demo',
       contentApproved: false, contentApprovedAt: null, contentApprovalDigest: null,
     }
     const blocked = {
@@ -322,7 +323,7 @@ describe('critical product flows', () => {
     expect(await screen.findByText('44/44 imported')).toBeInTheDocument()
     expect(screen.getByText('Q1 · Desired reputation')).toBeInTheDocument()
     expect(screen.getByText('0 approved for content')).toBeInTheDocument()
-    expect(screen.getByText('0/44 answered')).toBeInTheDocument()
+    expect(screen.getByText('0/0 answered')).toBeInTheDocument()
 
     expect(screen.queryByRole('button', { name: 'Approve public-safe answers' })).not.toBeInTheDocument()
     await user.click(screen.getByRole('button', { name: 'Approve Q1 · Desired reputation' }))
@@ -355,11 +356,11 @@ describe('critical product flows', () => {
     await user.click(screen.getByRole('button', { name: 'Import my 44 answers' }))
     await user.type(screen.getByLabelText('Interview answer'), 'This answer was saved while the packet fetch was pending.')
     await user.click(screen.getByRole('button', { name: 'Save to Vedant Brain' }))
-    expect(screen.getByText(/saved while the packet fetch was pending/)).toBeInTheDocument()
+    expect(localStorage.getItem(APP_STORAGE_KEY)).toContain('saved while the packet fetch was pending')
 
     resolveFetch?.({ ok: true, status: 200, json: async () => ownerVoicePacket() })
     expect(await screen.findByText('44/44 imported')).toBeInTheDocument()
-    expect(screen.getByText(/saved while the packet fetch was pending/)).toBeInTheDocument()
+    expect(localStorage.getItem(APP_STORAGE_KEY)).toContain('saved while the packet fetch was pending')
   })
 
   it('editing an approved imported answer visibly revokes its content approval', async () => {

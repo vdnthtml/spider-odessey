@@ -80,7 +80,7 @@ On Audience & ICP, add:
 - profile conversion surface with canonical URL;
 - indexed-observation boundary;
 - current-vs-proposed headline/About/Experience/Featured/CTA fields;
-- mismatch warning that indexed evidence foregrounds Helixar while governing positioning is AI-Native Systems Operator and Helixar is no longer operating.
+- authority boundary showing that indexed profile evidence is partial while the current owner-corrected authority is `Co-founder & CEO @ Helixar | Product Strategy, System Architecture`.
 
 Do not claim the full profile was fetched.
 

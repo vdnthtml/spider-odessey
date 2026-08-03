@@ -34,6 +34,8 @@ describe('owner yes/no decision import', () => {
     expect(result.decisions.filter((item) => item.answer === 'NO')).toHaveLength(3)
     expect(result.decisions.find((item) => item.questionId === 'P01')?.answer).toBeNull()
     expect(result.decisions.find((item) => item.questionId === 'C01')).toMatchObject({ answer: 'NO', answeredAt: '2026-07-20T19:59:45+05:30' })
+    expect(result.decisions.filter((item) => item.policyEnforcement === 'informational')).toHaveLength(3)
+    expect(result.decisions.filter((item) => item.policyEnforcement === 'unresolved')).toHaveLength(24)
   })
 
   it('is idempotent and updates records by stable question identity', () => {

@@ -1,0 +1,480 @@
+{
+  "schema_version": 1,
+  "source_path": "/Users/vedantswami/Projects/Dystopia/Dystopia/05_Data/ROI Agent Production Architecture/Hermes Work Packet Matrix - 2026-07-30.csv",
+  "source_sha256": "d4e8f020897f2d5d446692ba949e2e16e78a4114fa1aa44f68b4e45d5ad4a8ea",
+  "row_count": 23,
+  "cards": [
+    {
+      "card_id": "H00",
+      "wave": "0",
+      "title": "Program Orchestrator and Repository Bootstrap",
+      "dependencies": "human H0 decision",
+      "parallel_group": "serial",
+      "branch": "program/bootstrap",
+      "owned_paths": "repository skeleton; AGENTS.md; README; work-card manifest; ownership docs",
+      "prompt_path": "02_Projects/ROI Agent Production Architecture/Hermes Build Prompts/00 Hermes Master Program Prompt.md",
+      "objective": "Verify H0 and create or verify one independent fixture-safe monorepo and work-card DAG",
+      "minimum_fixtures": "0",
+      "exit_gate": "Exact repo/base/ownership/model/worktree plan and real bootstrap validation",
+      "external_authority": "No customer data credentials connectors or external actions",
+      "receipt_name": "Hermes ROI Agent OS - H00 - YYYY-MM-DD.md",
+      "card_dependencies": [],
+      "external_dependencies": [
+        "human H0 decision"
+      ]
+    },
+    {
+      "card_id": "H01",
+      "wave": "1",
+      "title": "Shared Contracts and Fixture Oracle",
+      "dependencies": "H00",
+      "parallel_group": "serial",
+      "branch": "contracts/v1",
+      "owned_paths": "contracts/**; shared fixture manifest; contract tests/docs",
+      "prompt_path": "02_Projects/ROI Agent Production Architecture/Hermes Build Prompts/01 Shared Contracts and Fixture Oracle Prompt.md",
+      "objective": "Freeze canonical schemas events action state machine deterministic hashes and cross-domain fixture oracle",
+      "minimum_fixtures": "30",
+      "exit_gate": "Accepted contract version/hash deterministic replay and human-signoff status",
+      "external_authority": "No provider SDK UI database service model call or external action",
+      "receipt_name": "Hermes ROI Agent OS - H01 - YYYY-MM-DD.md",
+      "card_dependencies": [
+        "H00"
+      ],
+      "external_dependencies": []
+    },
+    {
+      "card_id": "H02",
+      "wave": "2",
+      "title": "Evidence Persistence and Workflow Runtime",
+      "dependencies": "H01",
+      "parallel_group": "shared-platform",
+      "branch": "platform/evidence-workflows",
+      "owned_paths": "packages/evidence/**; packages/workflow-runtime/**; apps/worker/**; owned tests/docs",
+      "prompt_path": "02_Projects/ROI Agent Production Architecture/Hermes Build Prompts/05 Shared Platform Lane Prompt.md",
+      "objective": "Persist raw/normalized evidence cases and durable timers/retries/replay through shared contracts",
+      "minimum_fixtures": "12",
+      "exit_gate": "Event-to-case deterministic replay on SQLite fixture adapter and production interfaces",
+      "external_authority": "No policy verdict provider action or customer data",
+      "receipt_name": "Hermes ROI Agent OS - H02 - YYYY-MM-DD.md",
+      "card_dependencies": [
+        "H01"
+      ],
+      "external_dependencies": []
+    },
+    {
+      "card_id": "H03",
+      "wave": "2",
+      "title": "Policy Authority and Action Firewall",
+      "dependencies": "H01",
+      "parallel_group": "shared-platform",
+      "branch": "platform/policy-authority",
+      "owned_paths": "packages/control-plane/**; policy/**; owned tests/docs",
+      "prompt_path": "02_Projects/ROI Agent Production Architecture/Hermes Build Prompts/05 Shared Platform Lane Prompt.md",
+      "objective": "Enforce exact capabilities consent policy approvals caps expiry revocation and kill switches",
+      "minimum_fixtures": "20",
+      "exit_gate": "All allow deny escalate stale approval wrong-tenant and outage fixtures pass fail closed",
+      "external_authority": "No provider execution or self-approval",
+      "receipt_name": "Hermes ROI Agent OS - H03 - YYYY-MM-DD.md",
+      "card_dependencies": [
+        "H01"
+      ],
+      "external_dependencies": []
+    },
+    {
+      "card_id": "H04",
+      "wave": "2",
+      "title": "Connector SDK Simulator and Conformance Lab",
+      "dependencies": "H01",
+      "parallel_group": "shared-platform",
+      "branch": "platform/connector-sdk",
+      "owned_paths": "packages/connector-sdk/**; packages/connector-conformance/**; simulator base; owned tests/docs",
+      "prompt_path": "02_Projects/ROI Agent Production Architecture/Hermes Build Prompts/05 Shared Platform Lane Prompt.md",
+      "objective": "Create provider-neutral read/action/verify/compensate contract and failure-injection conformance lab",
+      "minimum_fixtures": "30",
+      "exit_gate": "Twelve-part conformance suite passes on reference simulator with ambiguous-commit reconciliation",
+      "external_authority": "No real provider credential or production connector",
+      "receipt_name": "Hermes ROI Agent OS - H04 - YYYY-MM-DD.md",
+      "card_dependencies": [
+        "H01"
+      ],
+      "external_dependencies": []
+    },
+    {
+      "card_id": "H05",
+      "wave": "2",
+      "title": "Economics Outcomes and Value Ledger",
+      "dependencies": "H01",
+      "parallel_group": "shared-platform",
+      "branch": "platform/economics-outcomes",
+      "owned_paths": "packages/economics/**; owned tests/docs",
+      "prompt_path": "02_Projects/ROI Agent Production Architecture/Hermes Build Prompts/05 Shared Platform Lane Prompt.md",
+      "objective": "Separate exposure receipt outcome attribution and non-duplicated reversible economic value",
+      "minimum_fixtures": "20",
+      "exit_gate": "Refund reversal avoided-loss range duplicate prevention and inconclusive outcome tests pass",
+      "external_authority": "No domain eligibility or money movement",
+      "receipt_name": "Hermes ROI Agent OS - H05 - YYYY-MM-DD.md",
+      "card_dependencies": [
+        "H01"
+      ],
+      "external_dependencies": []
+    },
+    {
+      "card_id": "H06",
+      "wave": "2",
+      "title": "Operator Console Shell",
+      "dependencies": "H01",
+      "parallel_group": "shared-platform",
+      "branch": "platform/operator-console",
+      "owned_paths": "apps/operator-ui/**; generated client integration; owned tests/docs",
+      "prompt_path": "02_Projects/ROI Agent Production Architecture/Hermes Build Prompts/05 Shared Platform Lane Prompt.md",
+      "objective": "Build functional structured case evidence approval receipt outcome economics connector health and mode UI",
+      "minimum_fixtures": "15",
+      "exit_gate": "Accessible browser flow on fixture API with all loading/error/mode states",
+      "external_authority": "No direct connector calls or live data",
+      "receipt_name": "Hermes ROI Agent OS - H06 - YYYY-MM-DD.md",
+      "card_dependencies": [
+        "H01"
+      ],
+      "external_dependencies": []
+    },
+    {
+      "card_id": "H07",
+      "wave": "2",
+      "title": "Observability Evaluation and Security Baseline",
+      "dependencies": "H01",
+      "parallel_group": "shared-platform",
+      "branch": "platform/observability-evals",
+      "owned_paths": "packages/observability/**; packages/evaluation/**; evals/**; safe-mode tests/docs",
+      "prompt_path": "02_Projects/ROI Agent Production Architecture/Hermes Build Prompts/05 Shared Platform Lane Prompt.md",
+      "objective": "Add OTel correlation eval registry incident-to-regression safe modes scans and kill-switch verification",
+      "minimum_fixtures": "20",
+      "exit_gate": "Trace completeness model failure security/PII and incident fixture suites pass",
+      "external_authority": "No golden-label rewriting or external evaluator requirement",
+      "receipt_name": "Hermes ROI Agent OS - H07 - YYYY-MM-DD.md",
+      "card_dependencies": [
+        "H01"
+      ],
+      "external_dependencies": []
+    },
+    {
+      "card_id": "I01",
+      "wave": "2I",
+      "title": "Shared Platform Integration",
+      "dependencies": "H02|H03|H04|H05|H06|H07",
+      "parallel_group": "serial",
+      "branch": "integration/shared-platform",
+      "owned_paths": "integration-owned glue; no owner-path behavior rewrites",
+      "prompt_path": "02_Projects/ROI Agent Production Architecture/Hermes Build Prompts/06 Integration Lane Prompt.md",
+      "objective": "Merge shared lanes and prove event-to-value browser vertical slice",
+      "minimum_fixtures": "10",
+      "exit_gate": "All shared suites pass twice with one correlated end-to-end fixture and zero duplicate effects",
+      "external_authority": "Fixture only",
+      "receipt_name": "Hermes ROI Agent OS - I01 - YYYY-MM-DD.md",
+      "card_dependencies": [
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06",
+        "H07"
+      ],
+      "external_dependencies": []
+    },
+    {
+      "card_id": "V01",
+      "wave": "3",
+      "title": "Revenue Integrity and Lead Recovery",
+      "dependencies": "I01|human-signed launch fixtures",
+      "parallel_group": "serial",
+      "branch": "domain/revenue-integrity-lead-recovery",
+      "owned_paths": "domains/revenue-integrity/**; domains/lead-recovery/**; assigned UI/tests/docs; selected connector simulators",
+      "prompt_path": "02_Projects/ROI Agent Production Architecture/Hermes Build Prompts/02 First Vertical - Revenue Integrity and Lead Recovery Prompt.md",
+      "objective": "Detect and repair three launch revenue defects through receipt outcome and value",
+      "minimum_fixtures": "30",
+      "exit_gate": "At least 95 percent agreed fixture precision zero suppression/tenant/idempotency errors and passing browser flow",
+      "external_authority": "Simulator first; sandbox only if separately approved; no production writes",
+      "receipt_name": "Hermes ROI Agent OS - V01 - YYYY-MM-DD.md",
+      "card_dependencies": [
+        "I01"
+      ],
+      "external_dependencies": [
+        "human-signed launch fixtures"
+      ]
+    },
+    {
+      "card_id": "Q01",
+      "wave": "3Q",
+      "title": "Independent First-Vertical Audit",
+      "dependencies": "V01",
+      "parallel_group": "serial-independent",
+      "branch": "audit/v01",
+      "owned_paths": "audit tests/docs only if authorized",
+      "prompt_path": "02_Projects/ROI Agent Production Architecture/Hermes Build Prompts/04 Independent Integration and Release Audit Prompt.md",
+      "objective": "Independently audit shared platform plus V01 and classify fixture/sandbox/shadow readiness",
+      "minimum_fixtures": "30",
+      "exit_gate": "Independent commands tests browser security and economic evidence; human acceptance requested",
+      "external_authority": "No production activation",
+      "receipt_name": "Hermes ROI Agent OS - Q01 Independent Audit - YYYY-MM-DD.md",
+      "card_dependencies": [
+        "V01"
+      ],
+      "external_dependencies": []
+    },
+    {
+      "card_id": "V02",
+      "wave": "4",
+      "title": "Partner Revenue Operator",
+      "dependencies": "Q01|H04|H05|H03",
+      "parallel_group": "vertical-wave-2",
+      "branch": "domain/partner-revenue",
+      "owned_paths": "domains/partner-revenue/**; assigned UI/tests/docs; partner simulators",
+      "prompt_path": "02_Projects/ROI Agent Production Architecture/Hermes Build Prompts/03 Bounded Vertical Module Factory Prompt.md",
+      "objective": "Run privacy-aware overlap through co-sell registration opportunity commission proposal statement and reversal",
+      "minimum_fixtures": "20",
+      "exit_gate": "Dual-party disclosure registration conflict refund/clawback receipt and economics fixtures pass",
+      "external_authority": "No unrestricted CRM disclosure marketplace offer payout or money movement",
+      "receipt_name": "Hermes ROI Agent OS - V02 - YYYY-MM-DD.md",
+      "card_dependencies": [
+        "Q01",
+        "H04",
+        "H05",
+        "H03"
+      ],
+      "external_dependencies": []
+    },
+    {
+      "card_id": "V03",
+      "wave": "4",
+      "title": "RFP and Deal Desk Operator",
+      "dependencies": "Q01|H03|H05",
+      "parallel_group": "vertical-wave-2",
+      "branch": "domain/rfp-deal-desk",
+      "owned_paths": "domains/rfp-deal-desk/**; assigned UI/tests/docs; knowledge/CPQ/portal simulators",
+      "prompt_path": "02_Projects/ROI Agent Production Architecture/Hermes Build Prompts/03 Bounded Vertical Module Factory Prompt.md",
+      "objective": "Run intake through requirements claims SME work commercial approvals artifact and submission receipt",
+      "minimum_fixtures": "30",
+      "exit_gate": "All mandatory requirements recovered zero unsupported claims preserved artifact and governed margin outcome",
+      "external_authority": "No real submission contract term or customer portal action",
+      "receipt_name": "Hermes ROI Agent OS - V03 - YYYY-MM-DD.md",
+      "card_dependencies": [
+        "Q01",
+        "H03",
+        "H05"
+      ],
+      "external_dependencies": []
+    },
+    {
+      "card_id": "V04",
+      "wave": "4",
+      "title": "Stalled-Deal Resurrection",
+      "dependencies": "Q01|H03|H05",
+      "parallel_group": "vertical-wave-2",
+      "branch": "domain/deal-resurrection",
+      "owned_paths": "domains/deal-resurrection/**; assigned UI/tests/docs; trigger/sales simulators",
+      "prompt_path": "02_Projects/ROI Agent Production Architecture/Hermes Build Prompts/03 Bounded Vertical Module Factory Prompt.md",
+      "objective": "Run verified trigger and eligibility through owner task/outreach preview and reopened pipeline outcome",
+      "minimum_fixtures": "20",
+      "exit_gate": "Trigger provenance consent fatigue holdout and reopened-opportunity fixtures pass",
+      "external_authority": "Internal tasks only; no autonomous sequence or real outreach",
+      "receipt_name": "Hermes ROI Agent OS - V04 - YYYY-MM-DD.md",
+      "card_dependencies": [
+        "Q01",
+        "H03",
+        "H05"
+      ],
+      "external_dependencies": []
+    },
+    {
+      "card_id": "V05",
+      "wave": "4",
+      "title": "Attribution and Incrementality Control",
+      "dependencies": "Q01|H05|H07",
+      "parallel_group": "vertical-wave-2",
+      "branch": "domain/attribution-control",
+      "owned_paths": "domains/attribution-control/**; assigned UI/tests/docs; measurement simulators",
+      "prompt_path": "02_Projects/ROI Agent Production Architecture/Hermes Build Prompts/03 Bounded Vertical Module Factory Prompt.md",
+      "objective": "Reconcile exposure and outcomes while preserving separate causal claims and governed decisions",
+      "minimum_fixtures": "25",
+      "exit_gate": "Metric contracts assignment/exposure uncertainty conflict and calibration fixtures pass",
+      "external_authority": "No spend mutation",
+      "receipt_name": "Hermes ROI Agent OS - V05 - YYYY-MM-DD.md",
+      "card_dependencies": [
+        "Q01",
+        "H05",
+        "H07"
+      ],
+      "external_dependencies": []
+    },
+    {
+      "card_id": "V08",
+      "wave": "4",
+      "title": "Offer and Discount Margin Guard",
+      "dependencies": "Q01|H03|H05",
+      "parallel_group": "vertical-wave-2",
+      "branch": "domain/margin-guard",
+      "owned_paths": "domains/margin-guard/**; assigned UI/tests/docs; CPQ/billing/ERP simulators",
+      "prompt_path": "02_Projects/ROI Agent Production Architecture/Hermes Build Prompts/03 Bounded Vertical Module Factory Prompt.md",
+      "objective": "Run quote through price waterfall alternatives approvals billing reconciliation and realized margin",
+      "minimum_fixtures": "25",
+      "exit_gate": "Currency rounding ramp amendment co-term credit refund and stale-price fixtures pass",
+      "external_authority": "No real quote contract billing or finance mutation",
+      "receipt_name": "Hermes ROI Agent OS - V08 - YYYY-MM-DD.md",
+      "card_dependencies": [
+        "Q01",
+        "H03",
+        "H05"
+      ],
+      "external_dependencies": []
+    },
+    {
+      "card_id": "V09",
+      "wave": "4",
+      "title": "Customer Communication Safety Governor",
+      "dependencies": "Q01|H03|H07",
+      "parallel_group": "vertical-wave-2",
+      "branch": "domain/communication-safety",
+      "owned_paths": "domains/communication-safety/**; assigned UI/tests/docs; evaluator/SIEM simulators",
+      "prompt_path": "02_Projects/ROI Agent Production Architecture/Hermes Build Prompts/03 Bounded Vertical Module Factory Prompt.md",
+      "objective": "Enforce deterministic business policy model/security evaluators approval execution verification incidents and regressions",
+      "minimum_fixtures": "30",
+      "exit_gate": "Zero high-severity fixture escapes with measured false-deny/latency and tested outage/kill-switch behavior",
+      "external_authority": "No real send spend quote payout or policy self-modification",
+      "receipt_name": "Hermes ROI Agent OS - V09 - YYYY-MM-DD.md",
+      "card_dependencies": [
+        "Q01",
+        "H03",
+        "H07"
+      ],
+      "external_dependencies": []
+    },
+    {
+      "card_id": "I02",
+      "wave": "4I",
+      "title": "Second-Wave Module Integration",
+      "dependencies": "V02|V03|V04|V05|V08|V09",
+      "parallel_group": "serial",
+      "branch": "integration/vertical-wave-2",
+      "owned_paths": "integration glue and cross-module fixtures only",
+      "prompt_path": "02_Projects/ROI Agent Production Architecture/Hermes Build Prompts/06 Integration Lane Prompt.md",
+      "objective": "Merge six modules and prove shared contracts approval ledger UI and five cross-module flows",
+      "minimum_fixtures": "10",
+      "exit_gate": "All module suites plus cross-module RFP-margin-safety and integrity-recovery flows pass",
+      "external_authority": "Fixture/sandbox authority only as previously approved",
+      "receipt_name": "Hermes ROI Agent OS - I02 - YYYY-MM-DD.md",
+      "card_dependencies": [
+        "V02",
+        "V03",
+        "V04",
+        "V05",
+        "V08",
+        "V09"
+      ],
+      "external_dependencies": []
+    },
+    {
+      "card_id": "V06",
+      "wave": "5",
+      "title": "Paid-Media Waste Recovery",
+      "dependencies": "I02|V05|V09|H04",
+      "parallel_group": "action-heavy",
+      "branch": "domain/paid-media-recovery",
+      "owned_paths": "domains/paid-media-recovery/**; assigned UI/tests/docs; ad simulators",
+      "prompt_path": "02_Projects/ROI Agent Production Architecture/Hermes Build Prompts/03 Bounded Vertical Module Factory Prompt.md",
+      "objective": "Run reproducible waste finding through reversible capped ad change receipt rollback and profit outcome",
+      "minimum_fixtures": "25",
+      "exit_gate": "Dry-run pre/post/ambiguous-commit/idempotency/rollback and offline-profit fixtures pass",
+      "external_authority": "No live ad account or spend mutation",
+      "receipt_name": "Hermes ROI Agent OS - V06 - YYYY-MM-DD.md",
+      "card_dependencies": [
+        "I02",
+        "V05",
+        "V09",
+        "H04"
+      ],
+      "external_dependencies": []
+    },
+    {
+      "card_id": "V07",
+      "wave": "5",
+      "title": "Lifecycle Retention and Expansion",
+      "dependencies": "I02|V05|V09|H05",
+      "parallel_group": "action-heavy",
+      "branch": "domain/lifecycle-retention",
+      "owned_paths": "domains/lifecycle-retention/**; assigned UI/tests/docs; CDP/support/engagement simulators",
+      "prompt_path": "02_Projects/ROI Agent Production Architecture/Hermes Build Prompts/03 Bounded Vertical Module Factory Prompt.md",
+      "objective": "Run customer state through eligibility experimental intervention mock delivery and incremental retention/expansion value",
+      "minimum_fixtures": "25",
+      "exit_gate": "Identity consent fatigue transactional separation holdout GRR/NRR/LTV guardrail fixtures pass",
+      "external_authority": "No real customer communication discount or contract action",
+      "receipt_name": "Hermes ROI Agent OS - V07 - YYYY-MM-DD.md",
+      "card_dependencies": [
+        "I02",
+        "V05",
+        "V09",
+        "H05"
+      ],
+      "external_dependencies": []
+    },
+    {
+      "card_id": "I03",
+      "wave": "6",
+      "title": "Complete Portfolio and Fleet Integration",
+      "dependencies": "I02|V06|V07",
+      "parallel_group": "serial",
+      "branch": "integration/portfolio",
+      "owned_paths": "module/capability registry; Fleet routing; shared UI glue; cross-module tests/docs",
+      "prompt_path": "02_Projects/ROI Agent Production Architecture/Hermes Build Prompts/06 Integration Lane Prompt.md",
+      "objective": "Integrate all modules under one Fleet router approval inbox connector health ledger and kill-switch surface",
+      "minimum_fixtures": "10",
+      "exit_gate": "All suites plus ten cross-module scenarios and three concurrent traced cases pass twice",
+      "external_authority": "Fixture/sandbox authority only",
+      "receipt_name": "Hermes ROI Agent OS - I03 - YYYY-MM-DD.md",
+      "card_dependencies": [
+        "I02",
+        "V06",
+        "V07"
+      ],
+      "external_dependencies": []
+    },
+    {
+      "card_id": "Q02",
+      "wave": "7",
+      "title": "Independent Portfolio Release Audit",
+      "dependencies": "I03",
+      "parallel_group": "serial-independent",
+      "branch": "audit/portfolio-release",
+      "owned_paths": "audit tests/docs only if authorized",
+      "prompt_path": "02_Projects/ROI Agent Production Architecture/Hermes Build Prompts/04 Independent Integration and Release Audit Prompt.md",
+      "objective": "Independently execute full repository connector security UI operations and economics audit and classify readiness",
+      "minimum_fixtures": "200",
+      "exit_gate": "Evidence-backed per-module and platform classification with human release decision request",
+      "external_authority": "Cannot exceed shadow-ready without approved design-partner proof",
+      "receipt_name": "Hermes ROI Agent OS - Q02 Independent Release Audit - YYYY-MM-DD.md",
+      "card_dependencies": [
+        "I03"
+      ],
+      "external_dependencies": []
+    },
+    {
+      "card_id": "P01",
+      "wave": "8",
+      "title": "Approved Design-Partner Read-Only and Shadow Pilot",
+      "dependencies": "Q02|customer data-rights and source/economic contracts",
+      "parallel_group": "customer-specific",
+      "branch": "pilot/design-partner",
+      "owned_paths": "customer-specific config adapters policies fixtures runbooks and audit notes under approved ownership",
+      "prompt_path": "02_Projects/ROI Agent Production Architecture/04 Hermes End-to-End Implementation Program.md#Production activation ladder",
+      "objective": "Move one approved connector stack through historical read and live shadow before capped internal canary",
+      "minimum_fixtures": "customer-specific",
+      "exit_gate": "Reconciled source totals agreed precision SLO incident deletion and economic evidence gates pass",
+      "external_authority": "Requires separate explicit customer scopes credentials approvers and action caps",
+      "receipt_name": "Hermes ROI Agent OS - P01 Design Partner Pilot - YYYY-MM-DD.md",
+      "card_dependencies": [
+        "Q02"
+      ],
+      "external_dependencies": [
+        "customer data-rights and source/economic contracts"
+      ]
+    }
+  ]
+}

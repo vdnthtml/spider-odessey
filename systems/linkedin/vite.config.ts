@@ -526,8 +526,18 @@ export const handler = async (request: RequestLike, response: ResponseLike, next
 
 const linkImporter = (): Plugin => ({
   name: 'local-link-importer',
-  configureServer: (server) => { server.middlewares.use(handler as never) },
-  configurePreviewServer: (server) => { server.middlewares.use(handler as never) },
+  configureServer: (server) => {
+    server.middlewares.use(((request: RequestLike, response: ResponseLike, next: () => void) => {
+      if (!(request.url ?? '').startsWith('/api/')) return next()
+      void handler(request, response, next)
+    }) as never)
+  },
+  configurePreviewServer: (server) => {
+    server.middlewares.use(((request: RequestLike, response: ResponseLike, next: () => void) => {
+      if (!(request.url ?? '').startsWith('/api/')) return next()
+      void handler(request, response, next)
+    }) as never)
+  },
 })
 
 export default {

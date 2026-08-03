@@ -3,6 +3,7 @@ import { createDemoState } from '../domain/seed'
 import { loadState, saveState } from '../domain/persistence'
 import { isDailySyncDue, measurementFromPostSnapshot, nextDailySync, postsDueForAnalytics, syncLinkedInPost, syncLinkedInProfile, upsertPostMeasurement, upsertProfileSnapshot } from '../domain/linkedinTracking'
 import type { AppState } from '../domain/types'
+import { assertEnvironmentReferences, assertImmutableEnvironment, mergeEnvironmentProjection, normalizeEnvironmentState, projectEnvironment, replaceDemoPartition } from '../domain/environment'
 
 interface AppStateContextValue {
   state: AppState
@@ -13,12 +14,16 @@ interface AppStateContextValue {
 const AppStateContext = createContext<AppStateContextValue | null>(null)
 
 export function AppStateProvider({ children, initialState }: { children: ReactNode; initialState?: AppState }) {
-  const [state, setStoredState] = useState<AppState>(() => initialState ?? loadState())
+  const [state, setStoredState] = useState<AppState>(() => normalizeEnvironmentState(initialState ?? loadState()))
   const syncingLinkedIn = useRef(false)
   const setState = useCallback<Dispatch<SetStateAction<AppState>>>((action) => {
     setStoredState((current) => {
-      const next = typeof action === 'function' ? action(current) : action
-      return { ...next, updatedAt: new Date().toISOString() }
+      const currentProjection = projectEnvironment(current)
+      const requested = typeof action === 'function' ? action(currentProjection) : action
+      const normalized = normalizeEnvironmentState(requested, currentProjection)
+      assertImmutableEnvironment(currentProjection, normalized)
+      assertEnvironmentReferences(normalized)
+      return { ...mergeEnvironmentProjection(current, normalized), workspaceMode: normalized.workspaceMode, updatedAt: new Date().toISOString() }
     })
   }, [])
 
@@ -27,16 +32,17 @@ export function AppStateProvider({ children, initialState }: { children: ReactNo
   }, [state])
 
   useEffect(() => {
-    if (syncingLinkedIn.current || !isDailySyncDue(state)) return
+    const activeState = projectEnvironment(state)
+    if (syncingLinkedIn.current || !isDailySyncDue(activeState)) return
     syncingLinkedIn.current = true
     const now = new Date()
-    const duePosts = postsDueForAnalytics(state, now)
+    const duePosts = postsDueForAnalytics(activeState, now)
     const sync = async () => {
-      const profileTask = syncLinkedInProfile(state.goal.startDate, state.goal.deadline).then((snapshot) => {
+      const profileTask = syncLinkedInProfile(activeState.goal.startDate, activeState.goal.deadline).then((snapshot) => {
         const nextSyncAt = nextDailySync(snapshot.capturedAt)
         setStoredState((current) => ({
           ...current,
-          profileAnalytics: upsertProfileSnapshot(current.profileAnalytics, snapshot),
+          profileAnalytics: upsertProfileSnapshot(current.profileAnalytics, { ...snapshot, environmentClass: activeState.workspaceMode }),
           goal: snapshot.followerCount === null ? current.goal : { ...current.goal, currentFollowerCount: snapshot.followerCount },
           linkedinConnection: { ...current.linkedinConnection, lastSyncedAt: snapshot.capturedAt, nextSyncAt, message: `Date-bound member analytics synced from LinkedIn${snapshot.followerCount === null ? '; follower count remains unavailable.' : ' with the current follower count.'}` },
           updatedAt: new Date().toISOString(),
@@ -50,7 +56,7 @@ export function AppStateProvider({ children, initialState }: { children: ReactNo
         setStoredState((current) => {
           const currentPiece = current.contentPieces.find((piece) => piece.id === duePiece.id)
           if (!currentPiece) return current
-          const measurement = measurementFromPostSnapshot(current, currentPiece, snapshot)
+          const measurement = measurementFromPostSnapshot(projectEnvironment(current, activeState.workspaceMode), currentPiece, snapshot)
           return {
             ...current,
             measurements: upsertPostMeasurement(current.measurements, measurement),
@@ -72,7 +78,7 @@ export function AppStateProvider({ children, initialState }: { children: ReactNo
   }, [state])
 
   return (
-    <AppStateContext.Provider value={{ state, setState, resetDemo: () => setStoredState(createDemoState()) }}>
+    <AppStateContext.Provider value={{ state: projectEnvironment(state), setState, resetDemo: () => setStoredState((current) => replaceDemoPartition(current, createDemoState())) }}>
       {children}
     </AppStateContext.Provider>
   )

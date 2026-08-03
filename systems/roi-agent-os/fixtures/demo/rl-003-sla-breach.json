@@ -1,0 +1,16 @@
+{
+  "id": "RL-003",
+  "tenant_id": "tenant-demo-001",
+  "subject_id": "lead-003",
+  "form_object": "wf-submission-1003",
+  "crm_object": "hs-contact-2003",
+  "region": "EAST",
+  "owner": "AE-East",
+  "qualified": true,
+  "elapsed_without_valid_activity_minutes": 120,
+  "outward_consent": "UNKNOWN",
+  "case_type": "QUALIFIED_LEAD_SLA_BREACH",
+  "allowed_actions": ["INTERNAL_TASK", "SLACK_SIMULATOR_ESCALATION"],
+  "outward_contact_allowed": false,
+  "exposure": {"currency": "USD", "min": "7500.00", "max": "20000.00"}
+}

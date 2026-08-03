@@ -118,6 +118,7 @@ export const importRadarPacket = (existing: ResearchPacket[], input: unknown, im
       connectedContentIds: prior?.connectedContentIds ?? [],
       status: reviewDate < importedAt.slice(0, 10) ? 'expired' : 'ready',
       label: 'real',
+      environmentClass: 'real',
     }
     if (priorIndex < 0) {
       next.push(packet)
@@ -146,6 +147,7 @@ export const importRadarPacket = (existing: ResearchPacket[], input: unknown, im
       sourcePath: SOURCE_PATH,
       provenance: 'local_radar_inbox',
       errors: [],
+      environmentClass: 'real',
     },
   }
 }

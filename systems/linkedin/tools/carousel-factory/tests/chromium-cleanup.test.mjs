@@ -6,7 +6,7 @@ import path from 'node:path';
 import { chromium } from '@playwright/test';
 import { renderAndQa } from '../bin/build-carousel.mjs';
 import { renderDeckHtml } from '../src/factory.mjs';
-import { validRegistry, validSpec } from './factory.test.mjs';
+import { validRegistry, validSpec } from './fixtures.mjs';
 
 test('render QA closes Chromium when artifact writing throws', async (t) => {
   const root = await fs.mkdtemp(path.join(os.tmpdir(), 'carousel-browser-cleanup-'));

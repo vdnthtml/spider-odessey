@@ -120,8 +120,12 @@ function sameStringSet(left = [], right = []) {
 function governedContentFields(spec) {
   const fields = [];
   const add = (fieldPath, value, claimIds) => fields.push({ path: fieldPath, value, claimIds });
+  const allClaimIds = (Array.isArray(spec?.claims) ? spec.claims : []).map((claim) => claim?.id).filter(Boolean);
+  add('meta.author', spec?.meta?.author, allClaimIds);
+  add('design.footer', spec?.design?.footer, allClaimIds);
   (Array.isArray(spec?.slides) ? spec.slides : []).forEach((slide, slideIndex) => {
     if (!isRecord(slide)) return;
+    if (slide.eyebrow !== undefined) add(`slides.${slideIndex}.eyebrow`, slide.eyebrow, slide.claimIds || []);
     if (slide.title !== undefined) add(`slides.${slideIndex}.title`, slide.title, slide.claimIds || []);
     if (slide.body !== undefined && slide.type !== 'cta') add(`slides.${slideIndex}.body`, slide.body, slide.claimIds || []);
     (Array.isArray(slide.bullets) ? slide.bullets : []).forEach((bullet, index) => add(`slides.${slideIndex}.bullets.${index}`, bullet, slide.claimIds || []));
@@ -131,8 +135,10 @@ function governedContentFields(spec) {
       add(`slides.${slideIndex}.stats.${index}.label`, stat.label, slide.claimIds || []);
     });
   });
-  add('publication.hook', spec?.publication?.hook, null);
-  add('publication.caption', spec?.publication?.caption, null);
+  add('publication.hook', spec?.publication?.hook, allClaimIds);
+  add('publication.coverBridge', spec?.publication?.coverBridge, allClaimIds);
+  add('publication.caption', spec?.publication?.caption, allClaimIds);
+  add('publication.altText', spec?.publication?.altText, allClaimIds);
   return fields;
 }
 
@@ -161,6 +167,12 @@ export function validateCarouselSpec(spec, trustedRegistry) {
   rejectUnknownKeys(report, root?.strategy?.measurementHypothesis, new Set(['checkpoint', 'primary', 'secondary']), 'strategy.measurementHypothesis');
   rejectUnknownKeys(report, root?.strategy?.conversionPath, new Set(['profileAuditStatus', 'desiredAction', 'destination']), 'strategy.conversionPath');
   rejectUnknownKeys(report, root?.strategy?.oneOneGate, new Set(['icpRecognition', 'consequentialProblem', 'authorityOrProof', 'curiosityWithoutBait', 'completePayoff']), 'strategy.oneOneGate');
+  rejectUnknownKeys(report, trustedRegistry, new Set(['schemaVersion', 'carousels']), 'trustedRegistry');
+  if (isRecord(trustedRegistry?.carousels)) {
+    for (const [carouselId, carousel] of Object.entries(trustedRegistry.carousels)) {
+      rejectUnknownKeys(report, carousel, new Set(['proofs', 'claims', 'contentBindings']), `trustedRegistry.carousels.${carouselId}`);
+    }
+  }
   for (const [key, code] of [
     ['meta', 'INVALID_META_SHAPE'],
     ['strategy', 'INVALID_STRATEGY_SHAPE'],
@@ -596,12 +608,12 @@ export function renderDeckHtml(spec, trustedRegistry) {
   const theme = { ...baseTheme, accent: spec.design.accent || baseTheme.accent };
   const slides = spec.slides.map((slide, index) => {
     const number = String(index + 1).padStart(2, '0');
+    const body = renderSlideBody(slide);
     return `<section class="slide ${escapeHtml(slide.type)}" data-slide-id="${escapeHtml(spec.meta.id)}-${number}">
       <div class="grain"></div>
       <header><span>${escapeHtml(slide.eyebrow || '')}</span><span>${number} / ${String(spec.slides.length).padStart(2, '0')}</span></header>
       <main>
-        <h1>${escapeHtml(slide.title)}</h1>
-        ${renderSlideBody(slide)}
+        <h1>${escapeHtml(slide.title)}</h1>${body ? `\n        ${body}` : ''}
       </main>
       <footer><span>${escapeHtml(spec.meta.author)}</span><span>${escapeHtml(spec.design.footer || 'SYSTEMS / JUDGMENT / CONSEQUENCE')}</span></footer>
     </section>`;

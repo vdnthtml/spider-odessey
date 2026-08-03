@@ -65,7 +65,7 @@ export function Knowledge() {
       if (!validation.ok) throw new Error(validation.errors.join(' '))
       setState((current) => {
         const result = importOwnerVoicePacketIntoState(current, payload)
-        return result.ok ? result.state : current
+        return result.ok ? { ...result.state, workspaceMode: 'real' } : current
       })
       setImportMessage('Imported the canonical 44-answer bank against the latest workspace state. Nothing was approved automatically.')
     } catch (error) {
@@ -86,7 +86,7 @@ export function Knowledge() {
         const result = importOwnerDecisionPacketIntoState(current, payload)
         if (!result.ok) { message = result.errors.join(' '); return current }
         message = `Synced ${result.decisions.filter((item) => item.answer !== null).length} explicit answers and preserved ${result.decisions.filter((item) => item.answer === null).length} unresolved questions.`
-        return result.state
+        return { ...result.state, workspaceMode: 'real' }
       })
       setDecisionImportMessage(message || 'Owner decision packet could not be imported.')
     } catch (error) {
@@ -108,7 +108,7 @@ export function Knowledge() {
       <div className="section-heading"><div><span className="eyebrow">Owner-maintained workbook → website</span><h2>Yes / no decision ledger</h2><p>Only explicit answers are treated as decisions. Unanswered rows stay visible and unresolved; they never become permission by inference.</p></div><div className="owner-answer-counts"><Badge tone={state.ownerDecisions.length === 27 ? 'positive' : 'warning'}>{state.ownerDecisions.length ? `${answeredDecisions}/27 answered` : '0/27 decisions synced'}</Badge>{state.ownerDecisions.length > 0 && <Badge tone={state.ownerDecisions.length - answeredDecisions ? 'warning' : 'positive'}>{state.ownerDecisions.length - answeredDecisions} unresolved</Badge>}</div></div>
       <div className="owner-answer-actions"><button className="button primary" disabled={importingDecisions} onClick={importOwnerDecisions}><RefreshCw size={15} /> {importingDecisions ? 'Syncing…' : 'Sync yes/no ledger'}</button><span>Sync the canonical owner ledger. Answer values are explicit permissions or operating decisions; they do not replace per-post final approval.</span></div>
       {decisionImportMessage && <div className="brain-boundary"><Check size={18} /><div><strong>Decision-ledger receipt</strong><span>{decisionImportMessage}</span></div></div>}
-      {state.ownerDecisions.length > 0 && <div className="owner-decision-list">{state.ownerDecisions.map((item) => <div className={`owner-decision-row ${item.answer ? 'answered' : 'unresolved'}`} key={item.id}><div className="owner-decision-id"><strong>{item.questionId}</strong><small>{item.category}</small></div><div><strong>{item.question}</strong><small>{item.answer ? item.consequence : item.whyNeeded}</small></div><Badge tone={item.answer === 'YES' ? 'positive' : item.answer === 'NO' ? 'danger' : 'neutral'}>{item.answer ?? 'UNRESOLVED'}</Badge></div>)}</div>}
+      {state.ownerDecisions.length > 0 && <div className="owner-decision-list">{state.ownerDecisions.map((item) => <div className={`owner-decision-row ${item.answer ? 'answered' : 'unresolved'}`} key={item.id}><div className="owner-decision-id"><strong>{item.questionId}</strong><small>{item.category}</small></div><div><strong>{item.question}</strong><small>{item.answer ? item.consequence : item.whyNeeded} · {item.policyEnforcement === 'executable' ? 'machine-enforced P02' : item.policyEnforcement === 'informational' ? 'informational only' : 'unresolved; no policy effect'}</small></div><Badge tone={item.answer === 'YES' ? 'positive' : item.answer === 'NO' ? 'danger' : 'neutral'}>{item.answer ?? 'UNRESOLVED'}</Badge></div>)}</div>}
     </Panel>
     <Panel className="interview-lab">
       <div className="section-heading"><div><span className="eyebrow">Thinking and voice model</span><h2>Interview Vedant</h2><p>Stories, decisions, worldview, ambition, proof and language—not a content-template questionnaire.</p></div><Badge tone={answered === state.interviewQuestions.length ? 'positive' : 'accent'}>{answered}/{state.interviewQuestions.length} answered</Badge></div>

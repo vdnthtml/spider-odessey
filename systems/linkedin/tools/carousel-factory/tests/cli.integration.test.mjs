@@ -85,7 +85,7 @@ function cliArgs(fixture, output) {
 }
 
 test('CLI validates malformed design and traversal ids before creating versioned output', async (t) => {
-  const root = await fs.mkdtemp(path.join(os.tmpdir(), 'carousel-cli-invalid-'));
+  const root = await fs.realpath(await fs.mkdtemp(path.join(os.tmpdir(), 'carousel-cli-invalid-')));
   t.after(() => cleanupRoot(root));
 
   const malformedFixture = await writeFixture(root, { mutateSpec: (spec) => { spec.design = null; } });
@@ -106,7 +106,7 @@ test('CLI validates malformed design and traversal ids before creating versioned
 });
 
 test('CLI atomically switches immutable versions, preserves the prior pointer on failure, and emits structurally verified artifacts', async (t) => {
-  const root = await fs.mkdtemp(path.join(os.tmpdir(), 'carousel-cli-output-'));
+  const root = await fs.realpath(await fs.mkdtemp(path.join(os.tmpdir(), 'carousel-cli-output-')));
   t.after(() => cleanupRoot(root));
   const output = path.join(root, 'deck');
   const fixture = await writeFixture(root);
@@ -129,6 +129,12 @@ test('CLI atomically switches immutable versions, preserves the prior pointer on
   const manifestBuffer = await fs.readFile(path.join(output, 'manifest.json'));
   const manifest = JSON.parse(manifestBuffer);
   assert.equal(manifest.qa_status, 'passed');
+  assert.equal(manifest.environment_class, 'real');
+  assert.equal(manifest.approval_state, 'candidate_unapproved');
+  assert.equal(manifest.renderer_version, 'linkedin-carousel-factory-p00-v1');
+  assert.equal(manifest.invocation_type, 'controlled_p00_direct');
+  assert.equal(manifest.qa_receipt.disk_hash_consistency, 'verified');
+  assert.equal(manifest.security_receipt.publication_authority, 'not_granted');
   assert.equal(manifest.trusted_registry_sha256, sha256(await fs.readFile(fixture.registryPath)));
   assert.equal(manifest.render_qa.expected_slide_count, expectedSlideCount);
   assert.equal(manifest.render_qa.actual_slide_count, expectedSlideCount);
@@ -143,6 +149,7 @@ test('CLI atomically switches immutable versions, preserves the prior pointer on
     assert.equal(sha256(buffer), entry.sha256, entry.name);
   }
   assert.equal(manifest.source_spec_sha256, sha256(await fs.readFile(path.join(output, 'source.spec.json'))));
+  assert.equal(await fs.readFile(path.join(output, 'caption.txt'), 'utf8'), fixture.spec.publication.caption);
   const pngNames = manifest.files.map((entry) => entry.name).filter((name) => name.endsWith('.png'));
   assert.equal(pngNames.length, expectedSlideCount);
   for (const name of pngNames) {
@@ -172,7 +179,7 @@ test('CLI atomically switches immutable versions, preserves the prior pointer on
 });
 
 test('CLI rejects trusted-registry proof hash drift before output', async (t) => {
-  const root = await fs.mkdtemp(path.join(os.tmpdir(), 'carousel-cli-proof-'));
+  const root = await fs.realpath(await fs.mkdtemp(path.join(os.tmpdir(), 'carousel-cli-proof-')));
   t.after(() => cleanupRoot(root));
   const fixture = await writeFixture(root, {
     mutateRegistry: (registry) => { registry.carousels['LP-002'].proofs[0].sha256 = 'f'.repeat(64); },
@@ -185,7 +192,7 @@ test('CLI rejects trusted-registry proof hash drift before output', async (t) =>
 });
 
 test('CLI refuses legacy directories and unsafe pre-existing pointers without clobbering them', async (t) => {
-  const root = await fs.mkdtemp(path.join(os.tmpdir(), 'carousel-cli-live-'));
+  const root = await fs.realpath(await fs.mkdtemp(path.join(os.tmpdir(), 'carousel-cli-live-')));
   t.after(() => cleanupRoot(root));
   const fixture = await writeFixture(root);
 

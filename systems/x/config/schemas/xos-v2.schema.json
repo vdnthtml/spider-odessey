@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.invalid/x-content-os/xos-v2.schema.json",
+  "title": "X Content OS P00 entity contracts",
+  "version": "2.0.0",
+  "$defs": {
+    "environmentClass": {"enum": ["demo", "real"]},
+    "timestamp": {"type": "string", "format": "date-time"},
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "source": {
+      "type": "object",
+      "required": ["id", "schema_version", "environment_class", "created_at", "title", "origin", "thesis", "proof", "audience", "pillar", "owner_approved", "provenance", "digest"]
+    },
+    "experiment": {
+      "type": "object",
+      "required": ["id", "schema_version", "environment_class", "created_at", "source_id", "source_digest", "routes", "primary_variable", "hypothesis", "status", "publication_id", "effective_publication_id", "record_digest"]
+    },
+    "publication": {
+      "type": "object",
+      "required": ["id", "schema_version", "environment_class", "created_at", "experiment_id", "selected_route_id", "route_input_hash", "x_post_id", "x_url", "published_at", "final_text", "copy_hash", "media_manifest", "media_manifest_hash", "approval_id", "approval_receipt_digest", "creative_digest"]
+    },
+    "analytics": {
+      "type": "object",
+      "required": ["id", "schema_version", "environment_class", "created_at", "publication_id", "checkpoint", "captured_at", "window", "scope", "source", "quality", "metrics", "observation_key", "record_digest"]
+    },
+    "outcomeReview": {
+      "type": "object",
+      "required": ["id", "schema_version", "environment_class", "created_at", "publication_id", "experiment_id", "analytics_ids", "distribution", "resonance", "audience_quality", "business_movement", "confounders", "worked", "failed", "unexpected", "reviewed_at", "reviewed_by", "record_digest"]
+    },
+    "decision": {
+      "type": "object",
+      "required": ["id", "schema_version", "environment_class", "created_at", "version", "experiment_id", "publication_id", "outcome_review_id", "analytics_evidence_ids", "analytics_evidence_digests", "evidence_ids", "confidence", "confidence_basis", "distinct_publication_count", "analytics_snapshot_count", "deduplicated_observation_count", "confidence_rationale", "record_digest"]
+    },
+    "approval": {
+      "type": "object",
+      "required": ["id", "schema_version", "environment_class", "created_at", "version", "experiment_id", "selected_route_id", "copy_hash", "media_manifest", "media_manifest_hash", "approver", "policy_version", "approved_at", "record_digest"]
+    },
+    "projectionReceipt": {
+      "type": "object",
+      "required": ["id", "schema_version", "environment_class", "created_at", "projection_version", "projection_semantics_version", "experiment_id", "projection_type", "projection_payload", "projection_inputs_digest", "source_entity_hashes", "allowed_fields", "omitted_private_fields", "output_path", "output_hash", "deterministic_timestamp_input", "terminal_status", "record_digest"]
+    },
+    "auditRun": {
+      "type": "object",
+      "required": ["id", "schema_version", "environment_class", "created_at", "audit_version", "audit_ok", "counts", "error_count", "error_digest", "coverage", "runtime_executed_at", "record_digest"]
+    }
+  }
+}

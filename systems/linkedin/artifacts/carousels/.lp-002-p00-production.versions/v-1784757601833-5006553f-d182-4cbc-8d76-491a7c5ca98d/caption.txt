@@ -1,0 +1,3 @@
+The more agent systems I build, the less impressed I am by autonomy.
+
+The more agent systems I build, the less impressed I am by autonomy. A demo rewards the agent for finishing the task. A business pays when the task is wrong. That changes the design question. Not: How smart is the agent? But: Can the action be reversed? How large is the blast radius? Who absorbs the cost when it fails? Read and draft can move fast. Send, spend, publish, delete, or change authoritative state should hit a human gate. Permission should scale with consequence. Not intelligence. What should your agent never be allowed to do alone?

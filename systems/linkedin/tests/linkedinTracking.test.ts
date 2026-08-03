@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { createDemoState } from '../src/domain/seed'
-import { exclusiveEndDate, isDailySyncDue, markContentPosted, measurementFromPostSnapshot, measurementsDue, nextDailySync, postsDueForAnalytics, syncLinkedInPost, syncLinkedInProfile, upsertPostMeasurement, upsertProfileSnapshot } from '../src/domain/linkedinTracking'
+import { correctConfirmedPublication, exclusiveEndDate, isDailySyncDue, markContentPosted, measurementFromPostSnapshot, measurementsDue, nextDailySync, postsDueForAnalytics, syncLinkedInPost, syncLinkedInProfile, upsertPostMeasurement, upsertProfileSnapshot } from '../src/domain/linkedinTracking'
 import { approveKnowledgeSource } from '../src/domain/sourceApproval'
 import type { KnowledgeItem, PostAnalyticsSnapshot, ProfileAnalyticsSnapshot } from '../src/domain/types'
 
@@ -30,15 +30,31 @@ describe('LinkedIn posted and tracking lifecycle', () => {
     expect(next.schedule.find((item) => item.contentPieceId === 'content-3')?.checklist.published).toBe(true)
   })
 
-  it('freezes the published creative once so later mutable copy cannot rewrite learning dimensions', () => {
+  it('rejects a second Posted action and preserves the immutable publication receipt', () => {
     const state = createDemoState()
     const first = markContentPosted(state, 'content-3', identity, new Date('2026-07-19T08:00:00.000Z'))
     const edited = { ...first, contentPieces: first.contentPieces.map((piece) => piece.id === 'content-3' ? { ...piece, finalCopy: 'Later mutable copy', ctaIntent: 'qualified_reply' as const } : piece) }
-    const second = markContentPosted(edited, 'content-3', identity, new Date('2026-07-20T08:00:00.000Z'))
-    const current = second.contentPieces.find((piece) => piece.id === 'content-3')!
-    expect(current.publishedCreativeSnapshot?.finalCopy).not.toBe('Later mutable copy')
-    expect(current.publishedCreativeSnapshot?.capturedAt).toBe('2026-07-19T08:00:00.000Z')
-    expect(current.publishedAt).toBe('2026-07-19T08:00:00.000Z')
+    expect(() => markContentPosted(edited, 'content-3', identity, new Date('2026-07-20T08:00:00.000Z'))).toThrow(/immutable|correction/i)
+    expect(first.publications).toHaveLength(1)
+    expect(first.publications[0].exactFinalCopy).not.toBe('Later mutable copy')
+    expect(first.publications[0].publishedAt).toBe('2026-07-19T08:00:00.000Z')
+  })
+
+  it('records a correction as a new receipt that supersedes without mutating history', () => {
+    const state = createDemoState()
+    const first = markContentPosted(state, 'content-3', identity, new Date('2026-07-19T08:00:00.000Z'))
+    const prior = first.publications[0]
+    const corrected = correctConfirmedPublication(first, prior.id, {
+      publicPostUrl: 'https://www.linkedin.com/posts/vedantswami_corrected-activity-456',
+      linkedinPostUrn: 'urn:li:activity:456',
+      publishedAt: '2026-07-19T08:01:00.000Z',
+      reason: 'Corrected the platform identity supplied by the owner.',
+      correctedAt: '2026-07-20T08:00:00.000Z',
+    })
+    expect(corrected.publications).toHaveLength(2)
+    expect(corrected.publications[0]).toEqual(prior)
+    expect(corrected.publications[1]).toMatchObject({ supersedesPublicationId: prior.id, platformPublicationId: 'urn:li:activity:456', correctionReason: 'Corrected the platform identity supplied by the owner.' })
+    expect(corrected.contentPieces.find((piece) => piece.id === prior.contentPieceId)).toMatchObject({ publicationReceiptId: corrected.publications[1].id, publicPostUrl: 'https://www.linkedin.com/posts/vedantswami_corrected-activity-456', linkedinPostUrn: 'urn:li:activity:456', publishedAt: '2026-07-19T08:01:00.000Z' })
   })
 
   it('schedules daily tracking when the approved profile connection is active', () => {
@@ -60,8 +76,8 @@ describe('LinkedIn posted and tracking lifecycle', () => {
   it('refuses Posted when an imported source was revoked after post approval', () => {
     const state = createDemoState()
     const revoked: KnowledgeItem = {
-      id: 'owner-voice:test:q01', kind: 'claim_allowed', title: 'Revoked owner answer', body: 'No longer authorized.', sourceUrl: '', proofStatus: 'not_applicable', label: 'real',
-      sourceOrigin: 'owner_voice_packet', sourcePacketId: 'test', sourceQuestionNumber: 1, privacyClass: 'public_safe_source', evidenceStatus: 'not_applicable', coverage: 'strong', mappedAppQuestionIds: [],
+      id: 'owner-voice:test:q01', kind: 'claim_allowed', title: 'Revoked owner answer', body: 'No longer authorized.', sourceUrl: '', proofStatus: 'not_applicable', label: 'demo',
+      sourceOrigin: 'owner_voice_packet', sourcePacketId: 'test', sourceQuestionNumber: 1, privacyClass: 'public_safe_source', evidenceStatus: 'not_applicable', coverage: 'strong', mappedAppQuestionIds: [], environmentClass: 'demo',
       contentApproved: false, contentApprovedAt: null, contentApprovalDigest: null,
     }
     const blocked = {
@@ -76,8 +92,8 @@ describe('LinkedIn posted and tracking lifecycle', () => {
   it('refuses Posted when an approved owner-source post no longer matches its final approval digest', () => {
     const state = createDemoState()
     const ownerSource = approveKnowledgeSource({
-      id: 'owner-voice:test:q01', kind: 'claim_allowed', title: 'Approved owner answer', body: 'Exact approved owner answer.', sourceUrl: '', proofStatus: 'not_applicable', label: 'real',
-      sourceOrigin: 'owner_voice_packet', sourcePacketId: 'test', sourceQuestionNumber: 1, privacyClass: 'public_safe_source', evidenceStatus: 'not_applicable', coverage: 'strong', mappedAppQuestionIds: [],
+      id: 'owner-voice:test:q01', kind: 'claim_allowed', title: 'Approved owner answer', body: 'Exact approved owner answer.', sourceUrl: '', proofStatus: 'not_applicable', label: 'demo',
+      sourceOrigin: 'owner_voice_packet', sourcePacketId: 'test', sourceQuestionNumber: 1, privacyClass: 'public_safe_source', evidenceStatus: 'not_applicable', coverage: 'strong', mappedAppQuestionIds: [], environmentClass: 'demo',
       contentApproved: false, contentApprovedAt: null, contentApprovalDigest: null,
     }, '2026-07-20T10:00:00.000Z')
     const blocked = {

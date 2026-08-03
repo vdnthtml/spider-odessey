@@ -48,6 +48,52 @@ async function assertNoSymlinkAbsoluteAncestors(absolutePath) {
   return finalStat;
 }
 
+export async function readAbsoluteRegularFile(absolutePath, { maxBytes = 1024 * 1024 } = {}) {
+  const resolved = path.resolve(absolutePath);
+  let pathStat;
+  try {
+    pathStat = await assertNoSymlinkAbsoluteAncestors(resolved);
+  } catch (error) {
+    if (error.code === 'ROOT_ANCESTOR_SYMLINK_REJECTED') error.code = 'UNSAFE_JSON_INPUT';
+    throw error;
+  }
+  if (!pathStat.isFile()) {
+    const error = new Error('Input must be a regular file, not a symbolic link');
+    error.code = 'UNSAFE_JSON_INPUT';
+    throw error;
+  }
+  if (pathStat.size > BigInt(maxBytes)) {
+    const error = new Error(`Input exceeds the ${maxBytes}-byte limit`);
+    error.code = 'JSON_INPUT_TOO_LARGE';
+    throw error;
+  }
+  const real = await fs.realpath(resolved);
+  if (real !== resolved) {
+    const error = new Error('Input path must not resolve through symbolic links');
+    error.code = 'UNSAFE_JSON_INPUT';
+    throw error;
+  }
+  let handle;
+  try {
+    handle = await fs.open(resolved, fsConstants.O_RDONLY | fsConstants.O_NONBLOCK | (fsConstants.O_NOFOLLOW || 0));
+    const before = await handle.stat({ bigint: true });
+    const buffer = await handle.readFile();
+    const after = await handle.stat({ bigint: true });
+    if (!before.isFile() || !sameIdentity(before, after) || before.size !== after.size || before.mtimeNs !== after.mtimeNs || BigInt(buffer.byteLength) !== after.size) {
+      const error = new Error('Input changed while being read');
+      error.code = 'UNSAFE_JSON_INPUT';
+      throw error;
+    }
+    await assertNoSymlinkAbsoluteAncestors(resolved);
+    return { buffer, stat: after, realPath: real };
+  } catch (error) {
+    if (error.code === 'ROOT_ANCESTOR_SYMLINK_REJECTED') error.code = 'UNSAFE_JSON_INPUT';
+    throw error;
+  } finally {
+    await handle?.close();
+  }
+}
+
 async function assertNoSymlinkComponents(root, relativePath) {
   let current = root;
   let finalStat;

@@ -11,12 +11,13 @@ const overlap = (query: string, value: string) => {
 
 const chooseSources = (state: AppState, prompt: string) => {
   const knowledge = state.knowledge
-    .filter((item) => item.kind !== 'claim_banned' && item.contentApproved !== false)
+    .filter((item) => (item.environmentClass ?? item.label) === state.workspaceMode && item.kind !== 'claim_banned' && item.contentApproved !== false)
     .map((item) => ({ item, score: overlap(prompt, `${item.title} ${item.body}`) }))
     .sort((a, b) => b.score - a.score)
     .slice(0, 2)
     .map(({ item }) => item)
   const reference = state.workingContent
+    .filter((item) => (item.environmentClass ?? item.label) === state.workspaceMode)
     .map((item) => ({ item, score: overlap(prompt, `${item.postText ?? ''} ${item.topics?.join(' ') ?? ''} ${item.analysisSummary ?? ''}`) }))
     .sort((a, b) => b.score - a.score)[0]?.item
   return { knowledge, reference }
@@ -174,6 +175,10 @@ export const artifactToContentPiece = (state: AppState, artifact: AgentArtifact,
   publishedAt: null,
   publicPostUrl: '',
   label: state.workspaceMode,
+  environmentClass: state.workspaceMode,
+  requiresClaimReview: true,
+  publicationApproval: null,
+  publicationReceiptId: null,
   trackingStatus: 'not_posted',
   funnelStage: 'mofu',
   brandPillarId: state.brandPillars[0]?.id ?? '',

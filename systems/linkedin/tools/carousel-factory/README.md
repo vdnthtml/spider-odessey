@@ -88,6 +88,9 @@ Outputs:
 - `caption.txt`
 - `alt-text.txt`
 - `qa-report.json`
+- `manifest.json` — hashes plus explicit `environment_class`, `approval_state`, and a QA/security receipt; generated candidates remain unapproved for publication
+
+The P00 command above is a `controlled_p00_direct` invocation. It does not claim that an application-to-factory adapter or background job exists.
 - `manifest.json`
 
 The `--out` path is an atomic relative symlink to a read-only immutable version under `.<name>.versions/`. A successful build creates and verifies a new version before switching the pointer. A failed build leaves the prior pointer continuously readable. Legacy mutable output directories are refused rather than deleted or silently migrated.

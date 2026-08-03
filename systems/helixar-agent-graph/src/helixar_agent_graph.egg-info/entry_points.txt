@@ -1,0 +1,2 @@
+[console_scripts]
+hgraph = helixar_graph.cli:main

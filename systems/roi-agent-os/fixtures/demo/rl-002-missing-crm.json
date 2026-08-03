@@ -1,0 +1,12 @@
+{
+  "id": "RL-002",
+  "tenant_id": "tenant-demo-001",
+  "subject_id": "lead-002",
+  "form_object": "wf-submission-1002",
+  "crm_object": null,
+  "qualified": true,
+  "case_type": "FORM_MISSING_FROM_CRM",
+  "allowed_action": "INTERNAL_INVESTIGATION_TASK",
+  "crm_create_allowed": false,
+  "exposure": {"currency": "USD", "min": "5000.00", "max": "15000.00"}
+}

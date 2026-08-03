@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "h0_decision_id": "H0-ROI-AGENT-OS-2026-07-30",
+  "release_acceptance_owner": "Vedant Swami",
+  "merge_owners": {
+    "shared-platform": "I01",
+    "vertical-wave-2": "I02",
+    "portfolio": "I03"
+  },
+  "shared_contract_change_control": {
+    "owner": "H01",
+    "path": "contracts/**",
+    "post_freeze_policy": "read-only outside H01 or a separately approved compatibility card"
+  },
+  "areas": [
+    {"name": "contracts", "cards": ["H01"], "paths": ["contracts/**"]},
+    {"name": "platform", "cards": ["H02"], "paths": ["packages/evidence/**", "packages/workflow-runtime/**", "apps/worker/**", "apps/api/**"]},
+    {"name": "policy", "cards": ["H03"], "paths": ["packages/control-plane/**", "policy/**"]},
+    {"name": "connectors", "cards": ["H04"], "paths": ["packages/connector-sdk/**", "packages/connector-conformance/**", "connectors/**"]},
+    {"name": "economics", "cards": ["H05"], "paths": ["packages/economics/**"]},
+    {"name": "ui", "cards": ["H06"], "paths": ["apps/operator-ui/**"]},
+    {"name": "observability", "cards": ["H07"], "paths": ["packages/observability/**", "packages/evaluation/**", "evals/**"]},
+    {"name": "revenue-integrity", "cards": ["V01"], "paths": ["domains/revenue-integrity/**"]},
+    {"name": "lead-recovery", "cards": ["V01"], "paths": ["domains/lead-recovery/**"]},
+    {"name": "partner-revenue", "cards": ["V02"], "paths": ["domains/partner-revenue/**"]},
+    {"name": "rfp-deal-desk", "cards": ["V03"], "paths": ["domains/rfp-deal-desk/**"]},
+    {"name": "deal-resurrection", "cards": ["V04"], "paths": ["domains/deal-resurrection/**"]},
+    {"name": "attribution-control", "cards": ["V05"], "paths": ["domains/attribution-control/**"]},
+    {"name": "paid-media-recovery", "cards": ["V06"], "paths": ["domains/paid-media-recovery/**"]},
+    {"name": "lifecycle-retention", "cards": ["V07"], "paths": ["domains/lifecycle-retention/**"]},
+    {"name": "margin-guard", "cards": ["V08"], "paths": ["domains/margin-guard/**"]},
+    {"name": "communication-safety", "cards": ["V09"], "paths": ["domains/communication-safety/**"]}
+  ]
+}

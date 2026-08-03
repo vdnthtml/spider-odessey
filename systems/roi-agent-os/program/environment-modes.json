@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "h0_decision_id": "H0-ROI-AGENT-OS-2026-07-30",
+  "default_mode": "FIXTURE",
+  "test_mode": "FIXTURE",
+  "modes": {
+    "FIXTURE": {
+      "data": "synthetic only",
+      "external_network": false,
+      "external_reads": false,
+      "external_writes": false,
+      "send": false,
+      "spend": false,
+      "money_movement": false
+    },
+    "SANDBOX": {
+      "data": "provider sandbox only after separate exact approval",
+      "authorized_now": false,
+      "action_cap": 0
+    },
+    "SHADOW": {
+      "data": "approved live read-only only after separate exact approval",
+      "authorized_now": false,
+      "action_cap": 0
+    },
+    "CANARY": {
+      "data": "approved narrow production scope only after separate exact approval",
+      "authorized_now": false,
+      "action_cap": 0
+    },
+    "LIVE": {
+      "data": "bounded production only after separate exact approval",
+      "authorized_now": false,
+      "action_cap": 0
+    }
+  },
+  "authorized_transitions": {
+    "FIXTURE": ["FIXTURE"],
+    "SANDBOX": ["FIXTURE"],
+    "SHADOW": ["FIXTURE"],
+    "CANARY": ["FIXTURE"],
+    "LIVE": ["FIXTURE"]
+  },
+  "future_progression_requires_new_decision": [
+    "FIXTURE->SANDBOX",
+    "SANDBOX->SHADOW",
+    "SHADOW->CANARY",
+    "CANARY->LIVE"
+  ],
+  "unknown_mode_policy": "DENY",
+  "unsupported_transition_policy": "DENY"
+}

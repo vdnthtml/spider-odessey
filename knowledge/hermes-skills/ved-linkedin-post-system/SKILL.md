@@ -1,6 +1,6 @@
 ---
 name: ved-linkedin-post-system
-description: "Use whenever writing or reviewing Vedant Swami's LinkedIn post copy, carousel copy, image-post caption, hook, CTA, or carousel template. Enforces asset-caption alignment, a five-to-six-word one-line hook, first-three-line retention, one idea, short dense paragraphs, simple language, direct CTA, aesthetic-preserving hierarchy, and curiosity-led slide sequencing."
+description: "Use whenever writing or reviewing Vedant Swami's LinkedIn post copy, carousel copy, image-post caption, hook, ending, or visual template. Enforces low-friction owner proof, reader relevance, a clear reason to follow, one-line hooks, first-three-line retention, one idea, short dense copy, simple language, aesthetic-preserving hierarchy, and curiosity-led sequencing."
 version: 1.1.0
 author: Hermes Agent
 license: MIT
@@ -20,11 +20,11 @@ The asset and caption are one unit:
 
 ```text
 caption hook stops the reader
-→ cover confirms the same promise
-→ each slide pays off one part
-→ each slide opens one question
-→ final slide gives a usable rule
-→ CTA asks for one direct response
+→ asset proves why Vedant is worth listening to
+→ each frame pays off one part
+→ each frame opens one useful question
+→ final frame gives a usable rule
+→ ending lands the same belief without begging for engagement
 ```
 
 Never optimize the caption and carousel separately. They must relay the same idea without repeating all the same words.
@@ -54,6 +54,36 @@ Completion test:
 - The post can be summarized in one plain sentence.
 - The cover, caption, slides, payoff, and CTA all serve that sentence.
 
+### Low-recognition authority contract
+
+Owner correction effective 2026-07-28:
+
+Vedant cannot publish as though the audience already cares who he is. A broad opinion, a borrowed statistic, or a polished market summary does not create authority by itself.
+
+Before drafting, answer:
+
+1. Why does this matter to the target reader now?
+2. Why is Vedant the useful person to say it?
+3. What does the reader receive: an artifact, lived failure/result, or usable mechanism?
+4. Why would this make the reader want the next post from Vedant?
+
+Default to low-friction owned proof. A publishable post should contain at least one of:
+
+- an owner-built artifact or receipt;
+- a specific lived result, failure, or decision;
+- an immediately usable mechanism the reader can copy.
+
+Reject:
+
+- generic opinion without owner proof;
+- research summaries whose authority belongs entirely to the source;
+- text-only copy used because no asset was prepared;
+- dense explanation that makes the reader work before receiving value;
+- agitation that is relevant only to a narrow group not named by the post;
+- any package with no clear reason to follow this specific creator.
+
+Current next-format prior after LP-001–LP-003: test a native three-image `1080×1080` gallery before another long document carousel or text-only post. Use image 1 for the promise/result, image 2 for the owner-built artifact, and image 3 for one copyable rule. Keep the caption to roughly 45–80 words. This is an account-local test decision, not a universal LinkedIn rule.
+
 ### Hook
 
 The opening hook must:
@@ -65,6 +95,8 @@ The opening hook must:
 - avoid generic promises such as “Here is what I learned.”
 
 Count the words before approval. If the first five words do not create attention, rewrite it.
+
+When one verified number contains the stakes, lead with the number instead of burying it under an abstract opinion. Make the reader place themselves against it, then show the consequence. Do not weaken a strong `4% / 96%` fact into a generic `activity versus outcomes` hook.
 
 Good mechanisms:
 - wrong lesson: `Everyone copied the wrong lesson.`
@@ -123,33 +155,55 @@ Prefer:
 
 Read every line aloud. If it sounds written for an internal strategy document, simplify it.
 
-### CTA
+### Belief collision
 
-End with one direct CTA that matches the post's job.
+Owner directive effective 2026-07-23:
+- every text, image, carousel, or video post must transfer one clear belief that a relevant reader can agree with or reject;
+- default text-post reading time is roughly 15–30 seconds;
+- the point must be understandable in one pass, without setup, jargon, or a forced explanation;
+- create tension through a concrete claim, tradeoff, consequence, or decision—not anger, exaggeration, or unsupported rage bait;
+- never ask readers to `agree or disagree`, like, comment, or react. The thought itself should create the response impulse;
+- a polarizing claim still needs a creator-owned basis, evidence boundary, and complete payoff.
 
-Good CTA jobs:
-- answer one specific question;
-- choose between two real options;
-- name the layer or problem the reader is building;
-- save the decision tool;
-- inspect the carousel and challenge the conclusion.
+A strong text post usually follows:
+
+```text
+short thesis
+→ concrete pattern or example
+→ distinction the market misses
+→ proof or mechanism
+→ hard conclusion
+```
+
+### Ending and CTA
+
+A CTA is optional. For short text posts, prefer a hard concluding line when the thesis naturally creates agreement or disagreement.
+
+Use a question only when the answer itself creates useful learning. Never bolt on a question merely to manufacture comments.
+
+Allowed endings:
+- one hard conclusion;
+- one decision rule;
+- one specific question tied to a genuine unknown.
 
 Avoid:
-- two CTAs;
-- vague “thoughts?” endings;
+- `Agree or disagree?`;
+- `Thoughts?`;
+- requests to like, comment, share, or follow;
+- two questions;
 - engagement bait unrelated to the argument;
-- “follow for more”; 
-- a CTA that introduces another theme.
+- an ending that introduces another theme.
 
 ## Carousel contract
 
 ### Format
 
-Use:
-- 3:4 portrait, normally `1080×1440`; or
-- 1:1 square, normally `1080×1080`, when the design benefits from it.
+Owner directive effective 2026-07-23:
+- all future LinkedIn carousel/document pages must be **1:1 square**, normally `1080×1080`;
+- do not create new 3:4 or 4:5 carousel pages unless Vedant explicitly reverses this directive for a named post;
+- confirm the actual pixel ratio after the final render.
 
-Do not treat 4:5 as 3:4. Confirm the actual pixel ratio.
+Historical 3:4 artifacts remain valid records of what was published; do not silently resize or rewrite them.
 
 ### Cover
 
@@ -261,7 +315,7 @@ Lock color, spacing, type scale, safe area, page mark, source treatment, and cur
 3. **Write five hook options.** Each must fit one line and target five to six words. Done when one option survives the asset-alignment and first-five-word test.
 4. **Write the first three lines.** Done when they contain event/belief, tension, and reason to continue.
 5. **Write the shortest complete body.** For carousels, keep the caption to two or three paragraphs. Done when no sentence can be removed without losing meaning.
-6. **Write one CTA.** Done when it asks for one direct response tied to the post idea.
+6. **Choose the ending.** Prefer a hard conclusion for short text posts. Use one question only when its answer creates useful learning. Done when the ending lands the same idea without begging for engagement.
 7. **Build slide hierarchy.** Done when each slide has one obvious focal point at thumbnail scale.
 8. **Add curiosity bridges.** Done when every bridge is specifically answered by the next slide.
 9. **Run the plain-language pass.** Replace internal jargon and long phrases with simple accurate words.
@@ -304,9 +358,9 @@ Reject the draft when any condition is true:
 - [ ] Carousel caption uses two to three short paragraphs.
 - [ ] Other post formats use no more than five short paragraphs by default.
 - [ ] Every paragraph adds information or consequence.
-- [ ] CTA is one direct question or action.
+- [ ] Ending is a hard conclusion, decision rule, or one genuine question; it does not beg for engagement.
 - [ ] Cover contains only hook, meaningful numbers, minimal context, and swipe cue.
-- [ ] Canvas is true 3:4 or true 1:1.
+- [ ] Carousel/document canvas is true 1:1 (`1080×1080`) unless Vedant explicitly approved a named exception.
 - [ ] Every slide has one dominant hierarchy.
 - [ ] Every non-final slide has a specific curiosity bridge answered next.
 - [ ] Words are simple and accurate.

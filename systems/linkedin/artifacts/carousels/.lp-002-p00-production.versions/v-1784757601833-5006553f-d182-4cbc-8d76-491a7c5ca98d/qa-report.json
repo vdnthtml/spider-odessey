@@ -1,0 +1,194 @@
+{
+  "carousel_id": "LP-002",
+  "generated_at": "2026-07-22T21:59:59.940Z",
+  "qa": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      {
+        "code": "PROFILE_CONVERSION_LAYER_PENDING",
+        "path": "strategy.conversionPath.profileAuditStatus",
+        "message": "Carousel may be explored, but profile conversion leakage remains unresolved"
+      }
+    ]
+  },
+  "candidate_gate": {
+    "criteria": [
+      {
+        "id": "profile_headline_present",
+        "passed": true,
+        "blocking": true
+      },
+      {
+        "id": "headline_topic_coherence",
+        "passed": true,
+        "blocking": true
+      },
+      {
+        "id": "icp_recognition",
+        "passed": true,
+        "blocking": true
+      },
+      {
+        "id": "know_like_trust_job",
+        "passed": true,
+        "blocking": true
+      },
+      {
+        "id": "funnel_job",
+        "passed": true,
+        "blocking": true
+      },
+      {
+        "id": "meaningful_problem",
+        "passed": true,
+        "blocking": true
+      },
+      {
+        "id": "authority_calibrated",
+        "passed": true,
+        "blocking": true
+      },
+      {
+        "id": "source_proof",
+        "passed": true,
+        "blocking": true
+      },
+      {
+        "id": "hook_mechanism",
+        "passed": true,
+        "blocking": true
+      },
+      {
+        "id": "complete_payoff",
+        "passed": true,
+        "blocking": true
+      },
+      {
+        "id": "voice_markers",
+        "passed": true,
+        "blocking": true
+      },
+      {
+        "id": "carousel_suitability",
+        "passed": true,
+        "blocking": true
+      },
+      {
+        "id": "cta_job",
+        "passed": true,
+        "blocking": true
+      },
+      {
+        "id": "measurement_hypothesis",
+        "passed": true,
+        "blocking": true
+      },
+      {
+        "id": "publication_hook_cover_coherence",
+        "passed": true,
+        "blocking": true
+      },
+      {
+        "id": "conversion_path_declared",
+        "passed": true,
+        "blocking": true
+      }
+    ],
+    "total": 16,
+    "maximum": 16,
+    "blockingFailures": []
+  },
+  "trusted_registry_sha256": "936b281038e8eb151562194654bf6bb81a6515f535dc9657bf131a1893f7b6c0",
+  "proof_receipts": [
+    {
+      "id": "OPENAI-AGENT-GUIDE",
+      "type": "external_source",
+      "relative_path": "OpenAI - A practical guide to building agents.pdf",
+      "sha256": "1903c2b1837b206d1951d8a3d1124515aee1bebebd8f2448c630c75a6b0aad86",
+      "bytes": 7335065,
+      "permitted_use": "claim_support",
+      "verified": true
+    },
+    {
+      "id": "ANTHROPIC-AUTONOMY-2026",
+      "type": "external_source",
+      "relative_path": "Anthropic - Measuring AI agent autonomy in practice.html",
+      "sha256": "ffef4076ebc4a41b2d1eef232d76b034beaf34e5975b7560e76d6d1a4c96481f",
+      "bytes": 263417,
+      "permitted_use": "claim_support",
+      "verified": true
+    },
+    {
+      "id": "OWASP-EXCESSIVE-AGENCY",
+      "type": "external_source",
+      "relative_path": "OWASP - LLM06 2025 Excessive Agency.html",
+      "sha256": "5bec6c1316ec6dba79dd153ca0d68c45f3f3a55f87e7b6cdadb24e8e6d169e0f",
+      "bytes": 357130,
+      "permitted_use": "claim_support",
+      "verified": true
+    },
+    {
+      "id": "VEDANT-OPERATOR-RECEIPT",
+      "type": "owner_document",
+      "relative_path": "README.md",
+      "sha256": "60f46d74e32a3a083134c9c4a42e4749ac5c9e67efa5a4fc93d85fc6d7e2926c",
+      "bytes": 5806,
+      "permitted_use": "claim_support",
+      "verified": true
+    }
+  ],
+  "render_qa": {
+    "expected_slide_count": 8,
+    "actual_slide_count": 8,
+    "png_dimensions": {
+      "width": 1080,
+      "height": 1350
+    },
+    "pdf_page_count": 8,
+    "pdf_pages": [
+      {
+        "page": 1,
+        "widthPt": 810,
+        "heightPt": 1013.03998
+      },
+      {
+        "page": 2,
+        "widthPt": 810,
+        "heightPt": 1013.03998
+      },
+      {
+        "page": 3,
+        "widthPt": 810,
+        "heightPt": 1013.03998
+      },
+      {
+        "page": 4,
+        "widthPt": 810,
+        "heightPt": 1013.03998
+      },
+      {
+        "page": 5,
+        "widthPt": 810,
+        "heightPt": 1013.03998
+      },
+      {
+        "page": 6,
+        "widthPt": 810,
+        "heightPt": 1013.03998
+      },
+      {
+        "page": 7,
+        "widthPt": 810,
+        "heightPt": 1013.03998
+      },
+      {
+        "page": 8,
+        "widthPt": 810,
+        "heightPt": 1013.03998
+      }
+    ],
+    "content_overflow": [],
+    "errors": []
+  }
+}

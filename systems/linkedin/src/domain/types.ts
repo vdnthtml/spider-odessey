@@ -1,6 +1,7 @@
-export const APP_STATE_VERSION = 11 as const
+export const APP_STATE_VERSION = 12 as const
 
 export type WorkspaceMode = 'demo' | 'real'
+export type EnvironmentClass = WorkspaceMode
 export type InputStatus = 'needs_input' | 'set'
 export type PaceStatus = 'ahead' | 'on_pace' | 'at_risk' | 'no_data'
 export type ExperimentStage = 'backlog' | 'planned' | 'drafting' | 'approved' | 'published' | 'measuring' | 'concluded'
@@ -107,8 +108,8 @@ export interface ProfileConversionAudit {
 }
 export interface BrandPillar { id: string; name: string; description: string; label: WorkspaceMode }
 export interface VoiceInterviewQuestion { id: string; dimension: string; prompt: string; answer: string | null; answerSourceId: string | null; correctedAt: string | null }
-export interface ChampionScoreBreakdown { sourceIntegrity: number; voiceCoverage: number; marketEvidence: number; funnelPillarFit: number; valueClarity: number; novelty: number; formatProofFit: number; riskClaimClarity: number; total: number; confidence: Confidence; missingEvidence: string[] }
-export interface CandidateBatch { id: string; referenceId: string; vedantSourceIds: string[]; brandPillarId: string; promisedValue: string; icpId: string | null; desiredFunnelMix: Record<FunnelStage, number>; candidateIds: string[]; championId: string | null; createdAt: string }
+export interface ChampionScoreBreakdown { sourceIntegrity: number; voiceCoverage: number; marketEvidence: number; funnelPillarFit: number; valueClarity: number; novelty: number; formatProofFit: number; riskClaimClarity: number; rawTotal: number; normalizedTotal: number; total: number; methodology: 'legacy_heuristic'; provisional: true; authoritative: false; confidence: Confidence; missingEvidence: string[] }
+export interface CandidateBatch { id: string; referenceId: string; vedantSourceIds: string[]; brandPillarId: string; promisedValue: string; icpId: string | null; desiredFunnelMix: Record<FunnelStage, number>; candidateIds: string[]; championId: string | null; createdAt: string; environmentClass?: EnvironmentClass }
 export interface AnalyticsImportReceipt {
   id: string
   fileName: string
@@ -123,6 +124,7 @@ export interface AnalyticsImportReceipt {
   createdPostCount?: number
   createdMeasurementCount?: number
   skippedCount?: number
+  environmentClass?: EnvironmentClass
 }
 export interface RadarImportReceipt {
   id: string
@@ -135,6 +137,7 @@ export interface RadarImportReceipt {
   sourcePath: 'data/inbox/latest-market-radar.json'
   provenance: 'local_radar_inbox'
   errors: string[]
+  environmentClass?: EnvironmentClass
 }
 
 export interface GoalConfig {
@@ -156,6 +159,7 @@ export interface Persona {
   name: string
   positioningContext: string
   label: WorkspaceMode
+  environmentClass?: EnvironmentClass
 }
 
 export interface ICP {
@@ -165,6 +169,7 @@ export interface ICP {
   description: string
   targetSignals: string[]
   label: WorkspaceMode
+  environmentClass?: EnvironmentClass
 }
 
 export interface Touchpoint {
@@ -173,6 +178,7 @@ export interface Touchpoint {
   description: string
   icpId: string
   label: WorkspaceMode
+  environmentClass?: EnvironmentClass
 }
 
 export interface ValueProposition {
@@ -181,6 +187,7 @@ export interface ValueProposition {
   promise: string
   icpId: string
   label: WorkspaceMode
+  environmentClass?: EnvironmentClass
 }
 
 export type KnowledgeKind = 'raw_thought' | 'proof' | 'claim_allowed' | 'claim_banned' | 'voice_principle' | 'feedback_decision'
@@ -204,6 +211,7 @@ export interface KnowledgeItem {
   contentApprovedAt?: string | null
   contentApprovalDigest?: string | null
   importedAt?: string
+  environmentClass?: EnvironmentClass
 }
 
 export interface WorkingContentExample {
@@ -250,6 +258,7 @@ export interface WorkingContentExample {
   visibleSaves?: number | null
   visibleVideoViews?: number | null
   metricSnapshots?: ReferenceMetricSnapshot[]
+  environmentClass?: EnvironmentClass
 }
 
 export interface ReferenceMetricSnapshot {
@@ -273,7 +282,9 @@ export interface MediaAsset {
   mimeType: string
   kind: 'image' | 'video' | 'document' | 'other'
   size: number
+  contentSha256?: string
   createdAt: string
+  environmentClass?: EnvironmentClass
 }
 
 export interface ContentPattern {
@@ -293,6 +304,7 @@ export interface ContentPattern {
   status?: 'emerging' | 'validated' | 'watch'
   createdAt: string
   updatedAt: string
+  environmentClass?: EnvironmentClass
 }
 
 export interface VaultSyncState {
@@ -312,6 +324,7 @@ export interface ResearchPacket {
   connectedContentIds: string[]
   status: 'open' | 'ready' | 'expired'
   label: WorkspaceMode
+  environmentClass?: EnvironmentClass
 }
 
 export interface ClaimCheck {
@@ -319,6 +332,44 @@ export interface ClaimCheck {
   claim: string
   evidence: string
   verified: boolean
+  supportingSourceIds?: string[]
+  entailmentResult?: 'entailed' | 'not_entailed' | 'uncertain'
+  confidence?: number
+  checkerVersion?: string
+  checkedAt?: string
+  blockers?: string[]
+  environmentClass?: EnvironmentClass
+}
+
+export interface PublicationApprovalBinding {
+  policyVersion: 'owner-p02-v1'
+  contentPieceId: string
+  finalTextHash: string
+  assetManifestHash: string
+  approvalScopeHash: string
+  approver: string
+  approvedAt: string
+  environmentClass: EnvironmentClass
+}
+
+export interface PublicationReceipt {
+  id: string
+  contentPieceId: string
+  platform: 'linkedin'
+  canonicalUrl: string
+  platformPublicationId: string | null
+  exactFinalCopy: string
+  finalTextHash: string
+  assetManifest: string[]
+  assetManifestHash: string
+  publishedAt: string
+  creativeFrozenAt: string
+  environmentClass: EnvironmentClass
+  approvalScopeHash: string
+  confirmedAt: string
+  supersedesPublicationId: string | null
+  correctionReason: string | null
+  correctionTimestamp: string | null
 }
 
 export interface RetentionAnchor {
@@ -412,6 +463,10 @@ export interface ContentPiece {
   humanityTells?: string[]
   humanizationProposal?: HumanizationProposal | null
   publishedCreativeSnapshot?: PublishedCreativeSnapshot | null
+  environmentClass?: EnvironmentClass
+  requiresClaimReview?: boolean
+  publicationApproval?: PublicationApprovalBinding | null
+  publicationReceiptId?: string | null
 }
 
 export interface LinkedInConnectionState {
@@ -443,6 +498,7 @@ export interface ProfileAnalyticsSnapshot {
   metricErrors: Record<string, string>
   provenance: 'official_api'
   apiVersion: string
+  environmentClass?: EnvironmentClass
 }
 
 export interface PostAnalyticsSnapshot extends Omit<ProfileAnalyticsSnapshot, 'followerCount' | 'scope'> {
@@ -478,6 +534,7 @@ export interface Experiment {
   learning: string
   nextExperimentId: string | null
   label: WorkspaceMode
+  environmentClass?: EnvironmentClass
 }
 
 export interface Measurement {
@@ -504,6 +561,7 @@ export interface Measurement {
   provenance: Provenance
   evidenceNote: string
   qualityFlag: 'verified' | 'unverified' | 'questionable'
+  environmentClass?: EnvironmentClass
 }
 
 export interface AudienceReaction {
@@ -521,6 +579,7 @@ export interface AudienceReaction {
   ownerAuthored?: boolean
   reviewedAt?: string | null
   label: WorkspaceMode
+  environmentClass?: EnvironmentClass
 }
 
 export interface ScheduleItem {
@@ -533,6 +592,7 @@ export interface ScheduleItem {
   checklist: { brief: boolean; draft: boolean; evidence: boolean; asset: boolean; approval: boolean; published: boolean }
   note: string
   label: WorkspaceMode
+  environmentClass?: EnvironmentClass
 }
 
 export type OwnerDecisionAnswer = 'YES' | 'NO'
@@ -551,11 +611,23 @@ export interface OwnerDecision {
   sourceBasis: string
   packetId: string
   importedAt: string
+  environmentClass?: EnvironmentClass
+  policyEnforcement?: 'executable' | 'informational' | 'unresolved'
+  policyKey?: 'exact-publication-approval' | null
+  policyVersion?: string | null
+  compiledDigest?: string | null
 }
+
+export type CapabilityStatus = 'verified' | 'implemented_unvalidated' | 'partial' | 'credential_blocked' | 'disabled_for_safety' | 'failing' | 'absent' | 'prohibited'
+export interface CapabilityRecord { id: string; label: string; status: CapabilityStatus; statement: string; environmentClass: EnvironmentClass | 'all' }
+export interface OwnerStateAuthority { version: string; effectiveDate: string; supersedesVersion: string | null; provenance: string; sourceDigest: string; currentPositioning: string; revokedClaims: string[] }
+export interface LegacyAliasRecord { legacyId: string; canonicalId: string; entityKind: 'candidate' | 'artifact' | 'publication' | 'platform_identity'; version: string; slideCount: number | null; status: 'historical' | 'candidate' | 'published'; sourceDigest: string }
+export interface EnvironmentWorkspaceSettings { goal: GoalConfig; profileAccount: ProfileAccountConfig; profileAudit: ProfileConversionAudit; funnelTargets: Record<FunnelStage, number> }
 
 export interface AppState {
   version: typeof APP_STATE_VERSION
   workspaceMode: WorkspaceMode
+  environmentSettings?: Record<EnvironmentClass, EnvironmentWorkspaceSettings>
   goal: GoalConfig
   personas: Persona[]
   icps: ICP[]
@@ -583,10 +655,14 @@ export interface AppState {
   researchPackets: ResearchPacket[]
   experiments: Experiment[]
   contentPieces: ContentPiece[]
+  publications: PublicationReceipt[]
   measurements: Measurement[]
   audienceReactions: AudienceReaction[]
   schedule: ScheduleItem[]
   notices: string[]
+  capabilities: CapabilityRecord[]
+  ownerStateAuthority: OwnerStateAuthority
+  legacyAliases: LegacyAliasRecord[]
   updatedAt: string
 }
 
