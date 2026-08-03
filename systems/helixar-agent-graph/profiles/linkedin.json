@@ -1,0 +1,16 @@
+{
+  "system": "linkedin",
+  "workflow": "content_learning_loop",
+  "graph_version": "helixar.content-learning.v1",
+  "formats": ["proof_gallery", "carousel", "image_text", "text"],
+  "quality_threshold": 0.75,
+  "approval_required": true,
+  "max_revisions": 2,
+  "authority_boundary": "LangGraph may prepare and evaluate proposals; exact publication approval, platform action, canonical outcomes, and durable lessons remain Helixar-owned.",
+  "source_entity_order": ["Source", "Experiment", "Publication", "Analytics", "OutcomeReview", "Decision"],
+  "context_sources": [
+    {"name": "market_radar", "path": "/Users/vedantswami/Documents/Linkedin-ved/data/inbox/latest-market-radar.json", "format": "json"},
+    {"name": "owner_decisions", "path": "/Users/vedantswami/Projects/Dystopia/Dystopia/05_Data/LinkedIn 1M Sprint/vedant-owner-decisions-2026-07-22.json", "format": "json"},
+    {"name": "source_registry", "path": "/Users/vedantswami/Projects/Dystopia/Dystopia/05_Data/LinkedIn 1M Sprint/external-source-registry.json", "format": "json"}
+  ]
+}
