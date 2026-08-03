@@ -1,0 +1,19 @@
+{
+  "system": "x",
+  "workflow": "content_learning_loop",
+  "graph_version": "helixar.content-learning.v1",
+  "formats": ["standalone", "thread", "reply"],
+  "quality_threshold": 0.75,
+  "approval_required": true,
+  "max_revisions": 2,
+  "authority_boundary": "LangGraph may prepare and evaluate proposals; X publication remains manual and P02-gated, while XOS JSONL records remain canonical platform evidence.",
+  "source_entity_order": ["Source", "Experiment", "Publication", "Analytics", "OutcomeReview", "Decision"],
+  "context_sources": [
+    {"name": "sources", "path": "../data/state/sources.jsonl", "format": "jsonl"},
+    {"name": "experiments", "path": "../data/state/experiments.jsonl", "format": "jsonl"},
+    {"name": "publications", "path": "../data/state/publications.jsonl", "format": "jsonl"},
+    {"name": "analytics", "path": "../data/state/analytics.jsonl", "format": "jsonl"},
+    {"name": "outcome_reviews", "path": "../data/state/outcome_reviews.jsonl", "format": "jsonl"},
+    {"name": "decisions", "path": "../data/state/decisions.jsonl", "format": "jsonl"}
+  ]
+}

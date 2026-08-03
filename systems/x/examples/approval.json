@@ -1,0 +1,27 @@
+{
+  "experiment_id": "REPLACE_WITH_XE_ID",
+  "selected_route_id": "route_2",
+  "final_text": "Exact approved root post text.",
+  "thread_segments": [
+    {
+      "position": 1,
+      "post_id": "REPLACE_WITH_ROOT_POST_ID",
+      "url": "https://x.com/ACCOUNT/status/REPLACE_WITH_ROOT_POST_ID",
+      "text": "Exact approved root post text."
+    },
+    {
+      "position": 2,
+      "post_id": "REPLACE_WITH_SECOND_POST_ID",
+      "url": "https://x.com/ACCOUNT/status/REPLACE_WITH_SECOND_POST_ID",
+      "text": "Exact approved second segment."
+    }
+  ],
+  "media_manifest": {
+    "kind": "no_media",
+    "media": []
+  },
+  "approver": "Vedant",
+  "policy_version": "P02-v1",
+  "approved_at": "2026-07-22T09:55:00+05:30",
+  "publication_intent": "primary"
+}

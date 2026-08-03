@@ -1,0 +1,3 @@
+#!/bin/sh
+set -eu
+exec env -u PYTHONPATH -u VIRTUAL_ENV "/Users/vedantswami/Projects/helixar-web-access/.venv/bin/helixar-web" "$@" --system x-agentic-system

@@ -17,6 +17,11 @@
     "LI-LP-001-REVIEW",
     "LI-LP-002-PUBLICATION"
   ],
-  "owner_approved": true
+  "owner_approved": true,
+  "environment_class": "demo",
+  "created_at": "2026-07-22T09:00:00+05:30",
+  "provenance": {
+    "kind": "owner_observation",
+    "source_ref": "REPLACE_WITH_APPROVED_OWNER_SOURCE"
+  }
 }
-

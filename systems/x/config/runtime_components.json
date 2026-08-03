@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0.0",
+  "components": [
+    {
+      "component_id": "core-x-content-os",
+      "path": "src/x_content_os",
+      "classification": "canonical",
+      "build_allowed": true,
+      "import_allowed": true,
+      "service_allowed": false,
+      "credential_allowed": false,
+      "adapter_registration_allowed": false
+    },
+    {
+      "component_id": "automatax-main",
+      "path": "AutomataX-main",
+      "classification": "quarantined",
+      "build_allowed": false,
+      "import_allowed": false,
+      "service_allowed": false,
+      "credential_allowed": false,
+      "adapter_registration_allowed": false,
+      "prohibited_capabilities": [
+        "browser_session_extraction",
+        "unsupported_scraping",
+        "auto_post",
+        "reply",
+        "quote_post",
+        "follow",
+        "engagement_automation",
+        "anti_detection"
+      ],
+      "adapter_candidate": false
+    },
+    {
+      "component_id": "ved-viral-os",
+      "path": "/Users/vedantswami/ved-viral-os",
+      "classification": "external_noncanonical_inventory_only",
+      "import_allowed": false,
+      "rows_observed": 308,
+      "unique_urls_observed": 170,
+      "observation_window": "2026-07-18/2026-07-22",
+      "blocked_on": [
+        "rights_handling",
+        "cross_day_deduplication",
+        "retention_rules",
+        "canonical_integration"
+      ]
+    }
+  ]
+}

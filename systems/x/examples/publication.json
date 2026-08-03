@@ -1,5 +1,6 @@
 {
   "experiment_id": "REPLACE_WITH_XE_ID",
+  "selected_route_id": "route_2",
   "x_post_id": "REPLACE_WITH_ROOT_POST_ID",
   "x_url": "https://x.com/ACCOUNT/status/REPLACE_WITH_ROOT_POST_ID",
   "published_at": "2026-07-22T10:00:00+05:30",
@@ -19,10 +20,12 @@
       "text": "Exact approved second segment."
     }
   ],
-  "media_hash": null,
+  "media_manifest": {
+    "kind": "no_media",
+    "media": []
+  },
   "conversation_id": "REPLACE_WITH_CONVERSATION_ID",
   "in_reply_to_post_id": null,
-  "version": 1,
-  "manual_approved": true
+  "publication_intent": "primary",
+  "approval_id": "REPLACE_WITH_XAP_ID"
 }
-
