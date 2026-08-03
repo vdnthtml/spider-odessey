@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0.0",
+  "environment_lineage": "enforced_demo_real",
+  "x_route_generation": "fixed_template_cardinality_not_semantic_strategic_differentiation",
+  "official_publication_adapter": "absent",
+  "official_analytics_adapter": "absent",
+  "usable_production_credentials": "unavailable",
+  "real_publications": 0,
+  "real_closed_loops": 0,
+  "autonomous_publication": "prohibited_by_P02",
+  "automated_replies": "prohibited",
+  "quote_post_automation": "prohibited",
+  "follow_automation": "prohibited",
+  "browser_session_automation": "prohibited",
+  "dystopia_projection": "implemented_pending_final_verification",
+  "audit": "full_six_entity_structural_audit",
+  "strategic_learning": "unvalidated",
+  "repeatable_service_claim": "prohibited_until_10_real_closed_loops",
+  "auto_publish_consideration": "prohibited_until_20_supervised_low_risk_publications_and_separate_policy_change"
+}

@@ -4,7 +4,10 @@
   "captured_at": "2026-07-23T10:00:00+05:30",
   "source": "owner_export",
   "quality": "verified",
-  "window": "publication_to_24h",
+  "window": {
+    "start_at": "2026-07-22T10:00:00+05:30",
+    "end_at": "2026-07-23T10:00:00+05:30"
+  },
   "scope": "root_post",
   "segment_post_id": null,
   "organic_only": true,
@@ -14,8 +17,16 @@
   "reposts": null,
   "quotes": null,
   "bookmarks": null,
+  "shares": null,
   "detail_expands": null,
   "user_profile_clicks": null,
+  "url_clicks": null,
   "follows": null,
+  "unfollows": null,
+  "media_views": null,
+  "video_25": null,
+  "video_50": null,
+  "video_75": null,
+  "video_100": null,
   "evidence_note": "Unknown fields remain null; do not turn missing metrics into zeros."
 }

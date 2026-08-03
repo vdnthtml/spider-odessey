@@ -2,6 +2,45 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.coverage
+htmlcov/
 *.egg-info/
 .venv/
+venv/
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Mutable and private runtime state is never source.
 data/state/
+*.jsonl
+*.log
+logs/
+tmp/
+temp/
+exports/
+generated/
+analytics-output/
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Credentials, browser state, and session material are prohibited.
+*.pem
+*.key
+*.p12
+*.pfx
+credentials/
+secrets/
+cookies/
+sessions/
+browser-profile/
+browser_profiles/
+
+# Quarantined or external systems are outside governed XOS source.
+/AutomataX-main/
+/references/
