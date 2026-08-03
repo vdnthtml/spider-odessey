@@ -12,6 +12,8 @@ Initial branches created from the same baseline:
 - `work/content-distribution`
 - `work/dm-integration`
 - `work/shared-contracts`
+- `work/agent-graph`
+- `work/roi-agent-os`
 
 ## Ownership
 
@@ -23,6 +25,8 @@ Initial branches created from the same baseline:
 | `work/linkedin` | LinkedIn-specific experiments/publications/analytics | DM state or X rules |
 | `work/x` | X-specific experiments/publications/replies/analytics | LinkedIn cadence/formats |
 | `work/content-distribution` | packaging/repurposing previews | live sends without an adapter gate |
+| `work/agent-graph` | bounded execution, checkpoints, exact approvals, manual action packets, reversible learning | domain truth or live external-effect authority |
+| `work/roi-agent-os` | synthetic Revenue Leak Recovery demo and versioned ROI contracts | customer data, live connectors, deployment, or revenue claims |
 
 ## Merge order
 

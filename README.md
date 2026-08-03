@@ -13,6 +13,8 @@ This repository is a sanitized handoff of Vedant Swami's current content and dem
 | `systems/helixar-agents/content-distribution` | Athena + Narayan content/distribution workbench | Fixture-only verified; no live send/post/schedule |
 | `systems/helixar-agents/organic-authority` | Organic authority workbench | Fixture-only; not an Ultron/Oracle migration |
 | `systems/helixar-agents/revenue-pipeline` | Kuber + Janus + Dhan pipeline/attribution/economics | Fixture-only; no CRM/outbound/customer data |
+| `systems/helixar-agent-graph` | Bounded LangGraph execution, exact approvals, checkpoints, and reversible learning | Working local runtime; manual action packets only, zero live effects |
+| `systems/roi-agent-os` | Revenue Leak Recovery control plane, contracts, API, UI, and buyer demo | Accepted synthetic fixture demo; no customer data, live connector, deployment, or revenue claim |
 | `knowledge/dystopia-specs` | Sanitized operating specs and research | Context, not runtime state |
 | `knowledge/hermes-skills` | Reusable procedural contracts | Prompts/guardrails, not credentials or Hermes runtime |
 | `prompts` | Exact implementation prompts for each workstream | Start here when assigning branches |
@@ -44,6 +46,27 @@ The DMing system should join this spine at **Demand Bet → Target/Message Exper
 5. Choose a workstream from [`docs/FORKING_AND_BRANCHES.md`](docs/FORKING_AND_BRANCHES.md).
 6. Use the matching prompt in [`prompts/`](prompts/).
 7. Run the source system's own tests before changing contracts.
+
+## Run it
+
+The repository root has one command surface. Start with the dependency-free integrity gate:
+
+```bash
+make verify
+make help
+```
+
+Run the accepted synthetic Revenue Leak Recovery demo:
+
+```bash
+make setup-roi
+make test-roi
+make run-roi
+```
+
+It binds to localhost and remains `FIXTURE`-only. It has no customer-data path, provider credentials, live connector, outbound action, deployment authority, or revenue claim.
+
+Other local systems have explicit setup/test/run targets in the root `Makefile`. Dependencies stay inside each system rather than creating an unsafe shared runtime.
 
 ## Non-negotiable boundaries
 
